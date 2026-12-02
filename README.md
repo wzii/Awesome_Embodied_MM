@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-01 · **Tracked:** 2633 core · 1853 adjacent ·
-807 news · **45399** benchmark rows across **19320** model
+**Last updated:** 2026-12-02 · **Tracked:** 2633 core · 1853 adjacent ·
+812 news · **45878** benchmark rows across **19504** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6156 results_
+#### LIBERO  ·  _6210 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -102,7 +102,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | VLA-0 _(LIBERO-10)_ | — | median end-to-end latency | 6300.0 | authors |
 | OpenVLA-7B _(LIBERO)_ | — | I(X; X~) (attack channel capacity) | 5000.0 | authors |
 
-#### CALVIN  ·  _258 results_
+#### CALVIN  ·  _272 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1545 results_
+#### RoboTwin  ·  _1568 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _430 results_
+#### SimplerEnv  ·  _431 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -177,7 +177,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | DINO-WM _(Metaworld (JEPA-WMs study))_ | new tasks (all 42 families) | full success | 127.0 | authors |
 | VICX _(Meta-World (drawer-open, reach, basketball))_ | coffee-button | success rate | 100.0 | authors |
 
-#### ManiSkill  ·  _184 results_
+#### ManiSkill  ·  _186 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FM policy _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 93.14 | authors |
 | πRL | — | success rate | 90.9 | authors |
 
-#### RoboCasa  ·  _672 results_
+#### RoboCasa  ·  _681 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 | GRPO w/ PaW _(on-policy RL rollouts)_ | — | success rate | 77.9 | authors |
 
-#### VBench  ·  _1852 results_
+#### VBench  ·  _1856 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Grounding DINO alone | person detection and masking | people covered at ≤3.3% false-box frames | 71.0 | authors |
 | RetinaFace | person detection and masking | people with face detected | 66.0 | authors |
 
-#### nuScenes  ·  _542 results_
+#### nuScenes  ·  _550 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -327,7 +327,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | VIS-WM | — | success rate | 98.0 | authors |
 | SA+IDM | — | success rate | 98.0 | authors |
 
-#### Bench2Drive  ·  _217 results_
+#### Bench2Drive  ·  _226 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -402,7 +402,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | QPILOTS-U _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 89.0 | authors |
 | GradPlan _(OGBench play data)_ | cube-single | success rate | 88.9 | authors |
 
-#### Real-world  ·  _156 results_
+#### Real-world  ·  _157 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -432,20 +432,20 @@ _Model identity = (model, training data); same name on different data is a disti
 | ALeWM _(TwoRoom)_ | — | success rate | 100.0 | authors |
 | LeWM + NGC (Oracle Predictor) | offset 75 | success rate | 100.0 | authors |
 
-#### RoboMME  ·  _153 results_
+#### RoboMME  ·  _154 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
 | Three-tier Astra | Permanence | success rate | 94.0 | authors |
 | Human | — | success rate | 90.5 | 3rd-party |
 | Human Performance | — | average success rate | 90.5 | 3rd-party |
+| X-Harness | — | success rate | 89.7 | authors |
 | TacitVLA | Counting | success rate | 89.5 | authors |
 | SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
 | SimpleMemVLA | — | success rate | 88.3 | authors |
 | LTM-pi (CD-LAM) _(RoboMME-10x)_ | — | success rate | 87.5 | authors |
 | Tracker _(RoboMME demonstrations)_ | Permanence suite | success rate | 87.2 | authors |
 | LEDGER _(RoboMME demonstrations)_ | Permanence suite | success rate | 86.7 | authors |
-| Explicit Reasoning | Counting | success rate | 86.7 | authors |
 
 #### DAVIS  ·  _145 results_
 
@@ -462,7 +462,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SEA-RAFT | — | DCAavg | 47.39 | 3rd-party |
 | LPA-CWM _(MOVi-F)_ | — | AJ | 45.29 | authors |
 
-#### Push-T  ·  _137 results_
+#### Push-T  ·  _140 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -538,6 +538,11 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [Top 10 robotics stories of November 2026](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/) — _The Robot Report_
+- [Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/) — _The Robot Report_
+- [How Generative Bionics built a humanoid robot in six months](https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/) — _The Robot Report_
+- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) — _Hugging Face - Blog_
+- [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) — _Hugging Face - Blog_
 - [MassRobotics, AWS, NVIDIA seeking physical AI startups](https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/) — _The Robot Report_
 - [China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/) — _The Robot Report_
 - [Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/) — _The Robot Report_
@@ -548,11 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa) — _Hugging Face - Blog_
 - [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) — _Hugging Face - Blog_
 - [GXO doubling down on robotics in 2027](https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/) — _The Robot Report_
-- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) — _Hugging Face - Blog_
-- [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) — _Hugging Face - Blog_
-- [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) — _Hugging Face - Blog_
-- [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms) — _Hugging Face - Blog_
-- [How Vention is cutting factory programming from weeks to minutes](https://www.therobotreport.com/how-vention-is-cutting-factory-programming-from-weeks-to-minutes/) — _The Robot Report_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
