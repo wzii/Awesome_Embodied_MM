@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-03 · **Tracked:** 2790 core · 1974 adjacent ·
-820 news · **46234** benchmark rows across **19633** model
+**Last updated:** 2026-12-04 · **Tracked:** 2840 core · 2005 adjacent ·
+827 news · **46681** benchmark rows across **19813** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -79,7 +79,7 @@ variants · **30** authors
 | **7.74** | VioLA: Learning Generalist Humanoid Control Policies from Human Data | 2026-10-08 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.12435) · [pdf](https://arxiv.org/pdf/2610.12435v1) |
 | **7.74** | Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling | 2026-11-02 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.02474) · [pdf](https://arxiv.org/pdf/2611.02474v1) |
 | **7.74** | PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations | 2026-11-03 | spd 5 · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.04870) · [pdf](https://arxiv.org/pdf/2611.04870v1) |
-| **7.73** | BLUE: Toward Better Language Use in Efficient Vision-Language-Action Models for Autonomous Driving | 2026-06-07 | spd 8 · gen 3 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2606.08684) · [pdf](https://arxiv.org/pdf/2606.08684v1) · [code](https://github.com/George-Ling3/BLUE) |
+| **7.74** | RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos | 2026-12-02 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2612.03019) · [pdf](https://arxiv.org/pdf/2612.03019v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6232 results_
+#### LIBERO  ·  _6267 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _431 results_
+#### SimplerEnv  ·  _437 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | LaST0 _(Open X-Embodiment)_ | — | success rate | 82.0 | 3rd-party |
 | FASA (3D-DA) | — | average success rate | 77.48 | authors |
 
-#### Meta-World  ·  _255 results_
+#### Meta-World  ·  _260 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -177,7 +177,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | DINO-WM _(Metaworld (JEPA-WMs study))_ | new tasks (all 42 families) | full success | 127.0 | authors |
 | VICX _(Meta-World (drawer-open, reach, basketball))_ | coffee-button | success rate | 100.0 | authors |
 
-#### ManiSkill  ·  _186 results_
+#### ManiSkill  ·  _196 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
-#### VBench  ·  _1880 results_
+#### VBench  ·  _1893 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Grounding DINO alone | person detection and masking | people covered at ≤3.3% false-box frames | 71.0 | authors |
 
-#### nuScenes  ·  _572 results_
+#### nuScenes  ·  _575 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -326,6 +326,21 @@ _Model identity = (model, training data); same name on different data is a disti
 | DA-LeWM | — | success rate | 98.7 | authors |
 | VIS-WM | — | success rate | 98.0 | authors |
 | SA+IDM | — | success rate | 98.0 | authors |
+
+#### NAVSIM  ·  _228 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| Ours† _(OpenScene (NAVSIM train split))_ | planning | Comf. | 100.0 | authors |
+| WCog-VLA-2B _(NAVSIM + 158k open-source driving VQA samples + 170k NAVSIM-tailored samples (85k trajectory-specific VQA + 85k Game-CoT))_ | — | NC (no at-fault collision) | 99.4 | authors |
+| Ours† _(OpenScene (NAVSIM train split))_ | planning | NC | 98.7 | authors |
+| SafeAlign-VLA _(NAVSIM navtrain)_ | trajectory planning | NC | 98.6 | authors |
+| WCog-VLA-2B _(NAVSIM + 158k open-source driving VQA samples + 170k NAVSIM-tailored samples (85k trajectory-specific VQA + 85k Game-CoT))_ | — | TTC (time-to-collision) | 98.5 | authors |
+| S2-VLA _(ReCogDrive VQA + NAVSIM)_ | — | NC | 98.4 | authors |
+| GeoCoTDrive _(NAVSIM + PlanningGrounding)_ | — | NC | 98.4 | authors |
+| ReactDrive _(Waymo Open Dataset + nuPlan)_ | — | NC | 98.4 | authors |
+| ReactDrive _(Waymo Open Dataset + nuPlan)_ | — | DDC | 98.4 | authors |
+| Ours† _(OpenScene (NAVSIM train split))_ | planning | DAC | 98.2 | authors |
 
 #### Bench2Drive  ·  _226 results_
 
@@ -372,21 +387,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
 
-#### NAVSIM  ·  _205 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| Ours† _(OpenScene (NAVSIM train split))_ | planning | Comf. | 100.0 | authors |
-| WCog-VLA-2B _(NAVSIM + 158k open-source driving VQA samples + 170k NAVSIM-tailored samples (85k trajectory-specific VQA + 85k Game-CoT))_ | — | NC (no at-fault collision) | 99.4 | authors |
-| Ours† _(OpenScene (NAVSIM train split))_ | planning | NC | 98.7 | authors |
-| SafeAlign-VLA _(NAVSIM navtrain)_ | trajectory planning | NC | 98.6 | authors |
-| WCog-VLA-2B _(NAVSIM + 158k open-source driving VQA samples + 170k NAVSIM-tailored samples (85k trajectory-specific VQA + 85k Game-CoT))_ | — | TTC (time-to-collision) | 98.5 | authors |
-| S2-VLA _(ReCogDrive VQA + NAVSIM)_ | — | NC | 98.4 | authors |
-| GeoCoTDrive _(NAVSIM + PlanningGrounding)_ | — | NC | 98.4 | authors |
-| ReactDrive _(Waymo Open Dataset + nuPlan)_ | — | NC | 98.4 | authors |
-| ReactDrive _(Waymo Open Dataset + nuPlan)_ | — | DDC | 98.4 | authors |
-| Ours† _(OpenScene (NAVSIM train split))_ | planning | DAC | 98.2 | authors |
-
 #### OGBench  ·  _177 results_
 
 | Model (training data) | Task | Metric | Value | Source |
@@ -417,7 +417,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | InSight _(50 human pick-and-place demonstrations + 20 successful twist primitives)_ | twist cap open | success rate | 92.0 | authors |
 | π0.5 | Nut Pouring | final success rate | 91.3 | authors |
 
-#### TwoRoom  ·  _154 results_
+#### TwoRoom  ·  _156 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -462,7 +462,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SEA-RAFT | — | DCAavg | 47.39 | 3rd-party |
 | LPA-CWM _(MOVi-F)_ | — | AJ | 45.29 | authors |
 
-#### Push-T  ·  _140 results_
+#### Push-T  ·  _142 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -506,9 +506,9 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action** — A large-scale, artist-curated dataset of 6,499 photorealistic 3D scenes with physically based materials, detailed geometry, and crucially object- and part-level semantic annotations, paired with a mobile manipulation benchmark that scores VLA models not only on task success but also on grasp location quality using… _(→ WAM: World Action Models must predict how actions alter scene state and reason about object affordances. The part-level annotations provide exactly the granularity needed for WAMs to learn action-conditioned part dynamics (e.g., how grasping a handle vs. a door…)_ [abs](https://arxiv.org/abs/2611.33137) · [pdf](https://arxiv.org/pdf/2611.33137v1)
 - **A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models** — A failure-driven data flywheel for post-training VLA models that closes the loop between scenario generation, evaluation, and data allocation. Target scenarios absent from real data are synthesized by inserting task-relevant entities into reconstructed real-world scenes. The model is evaluated against per-task… _(→ WAM: World Action Models must predict future world states conditioned on actions, and their weakest predictions typically occur in rare, safety-critical, or structurally complex scenarios that are underrepresented in real data. The failure-driven flywheel…)_ [abs](https://arxiv.org/abs/2611.34698) · [pdf](https://arxiv.org/pdf/2611.34698v1)
 - **RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation** — RoboExpand is an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse trajectories and visual conditions through three coordinated components: (1) a reconstruction agent that replays recorded actions and uses contact/object-motion discrepancies as feedback to iteratively refine… _(→ WAM: The multi-view video transfer model is directly relevant to WAMs: it generates future observations conditioned on actions and states while maintaining temporal and semantic alignment—precisely the action-conditioned world-dynamics prediction that WAMs…)_ [abs](https://arxiv.org/abs/2611.36418) · [pdf](https://arxiv.org/pdf/2611.36418v1) · [code](https://github.com/RoboExpand/RoboExpand)
+- **JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models** — A training-free visual pruning framework that exploits temporal continuity in robotic manipulation: LLM attention maps from the previous observation are used to predict patch- and token-level importance maps for the current observation via inter-observation visual matching, enabling joint pruning at both the visual… _(→ WAM: World Action Models generate or predict future world states from sequential visual observations and actions, so they share the same bottleneck of processing dense visual tokens across timesteps. JPT-Pruner's core insight—that attention relevance persists…)_ [abs](https://arxiv.org/abs/2612.05108) · [pdf](https://arxiv.org/pdf/2612.05108v1)
 - **World Models Dream of Success: Diagnosing and Repairing Failure Insensitivity in Robot World Models** — CureWM introduces execution-verified counterfactual replay for post-hoc repair of world models' failure insensitivity (optimism bias). It constructs alternative actions from successful demonstrations across a severity grid, verifies their outcomes through actual execution in simulation or on hardware, and fine-tunes… _(→ WAM: World Action Models must predict action consequences and support planning/action selection, making failure insensitivity equally damaging. The counterfactual construction method transfers directly: take successful trajectories, perturb actions to create…)_ [abs](https://arxiv.org/abs/2610.09134) · [pdf](https://arxiv.org/pdf/2610.09134v1) · [code](https://github.com/jiuyixu25/CureWM)
 - **World Models: A Comprehensive Survey of Architectures, Methodologies, Reasoning Paradigms, and Applications** — A unifying multi-axis taxonomy for world models that integrates architecture, methodological families, reasoning strategies (particularly the convergence of chain-of-thought reasoning with world-model imagination), and applications, providing a structured framework to map the fragmented landscape of world model… _(→ WAM: The taxonomy's explicit categorization of reasoning strategies (imagination-based planning, latent policy learning, counterfactual reasoning) directly informs how WAMs can be architected to generate actions rather than just passive predictions. Specifically…)_ [abs](https://arxiv.org/abs/2606.00133) · [pdf](https://arxiv.org/pdf/2606.00133v1)
-- **PhAIL: A Real-Robot VLA Benchmark and Distributional Methodology** — Replacing binary success rate metrics with a distributional evaluation methodology based on the time-to-success cumulative distribution function (CDF), scored via Human-Relative Throughput (HRT) and compared using macro-averaged Kolmogorov-Smirnov significance tests to resolve close model comparisons with small sample… _(→ WAM: Evaluating World Action Models often relies on binary task completion metrics, which fail to capture the speed-efficiency trade-offs of different policies. By adopting the time-to-success CDF and HRT scoring, WAM evaluations can distinguish between models…)_ [abs](https://arxiv.org/abs/2605.29710) · [pdf](https://arxiv.org/pdf/2605.29710v1) · [code](https://github.com/Positronic-Robotics/phail-paper)
 
 ## 👥 Influential Authors & Groups
 - **[Xi-Hui Liu](https://www.semanticscholar.org/author/2233227802)** (5 papers) — 研究视频世界模型中的记忆和动作表示，包括诊断内存故障、通过翻译动作转移技能、自适应上下文查询记忆、多智能体世界模型生成以及世界模型与动作模型的统一因果训练。
@@ -538,7 +538,14 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [Inbolt 3D vision runs on Universal Robots’ Gen 7 controller](https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/) — _The Robot Report_
+- [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot) — _IEEE Spectrum_
+- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — _Hugging Face - Blog_
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — _Hugging Face - Blog_
 - [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — _Hugging Face - Blog_
+- [U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/) — _The Robot Report_
+- [e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/) — _The Robot Report_
+- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — _Hugging Face - Blog_
 - [SafeWorld collaborates with NVIDIA to further safety testing for robotics](https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/) — _The Robot Report_
 - [Enchanted Tools enters liquidation, seeks buyer](https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/) — _The Robot Report_
 - [RealSense left one big company. Why is it joining another?](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/) — _The Robot Report_
@@ -546,13 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) — _Hugging Face - Blog_
 - [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) — _Hugging Face - Blog_
 - [Top 10 robotics stories of November 2026](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/) — _The Robot Report_
-- [Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/) — _The Robot Report_
-- [How Generative Bionics built a humanoid robot in six months](https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/) — _The Robot Report_
-- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) — _Hugging Face - Blog_
-- [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) — _Hugging Face - Blog_
-- [MassRobotics, AWS, NVIDIA seeking physical AI startups](https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/) — _The Robot Report_
-- [China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/) — _The Robot Report_
-- [Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/) — _The Robot Report_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
