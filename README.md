@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-04 · **Tracked:** 2840 core · 2005 adjacent ·
-827 news · **46681** benchmark rows across **19813** model
+**Last updated:** 2026-12-05 · **Tracked:** 2840 core · 2005 adjacent ·
+829 news · **47072** benchmark rows across **19993** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -54,6 +54,7 @@ variants · **30** authors
 | **7.94** | SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model | 2026-10-20 | spd – · gen 5 · spec 9 · cost – | [abs](https://arxiv.org/abs/2610.28480) · [pdf](https://arxiv.org/pdf/2610.28480v1) |
 | **7.92** | SplatWAM: Splatting World Action Models for Real-Time 3D Imagination | 2026-11-24 | spd 8 · gen 7 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2611.33467) · [pdf](https://arxiv.org/pdf/2611.33467v1) |
 | **7.91** | Parvulus: A 10M-Scale World Action Model for Robot Manipulation | 2026-11-27 | spd 8 · gen 4 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2611.37870) · [pdf](https://arxiv.org/pdf/2611.37870v1) · [code](https://github.com/aasivas/Parvulus) |
+| **7.91** | SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs | 2026-11-30 | spd 9 · gen 4 · spec 7 · cost 9 | [abs](https://arxiv.org/abs/2611.41225) · [pdf](https://arxiv.org/pdf/2611.41225v1) |
 | **7.87** | Reinforced Planning with Latent World Models | 2026-08-19 | spd 8 · gen 6 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2608.18669) · [pdf](https://arxiv.org/pdf/2608.18669v1) |
 | **7.87** | RealtimeWAM: One-Step Asynchronous World Action Models | 2026-10-05 | spd 8 · gen 6 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2610.06617) · [pdf](https://arxiv.org/pdf/2610.06617v1) · [code](https://github.com/ModelTC/LightX2V) |
 | **7.87** | Self-Improving Video-to-Action Models | 2026-10-16 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.24177) · [pdf](https://arxiv.org/pdf/2610.24177v1) |
@@ -79,7 +80,6 @@ variants · **30** authors
 | **7.74** | VioLA: Learning Generalist Humanoid Control Policies from Human Data | 2026-10-08 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.12435) · [pdf](https://arxiv.org/pdf/2610.12435v1) |
 | **7.74** | Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling | 2026-11-02 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.02474) · [pdf](https://arxiv.org/pdf/2611.02474v1) |
 | **7.74** | PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations | 2026-11-03 | spd 5 · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.04870) · [pdf](https://arxiv.org/pdf/2611.04870v1) |
-| **7.74** | RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos | 2026-12-02 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2612.03019) · [pdf](https://arxiv.org/pdf/2612.03019v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6267 results_
+#### LIBERO  ·  _6286 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | LaST0 _(Open X-Embodiment)_ | — | success rate | 82.0 | 3rd-party |
 | FASA (3D-DA) | — | average success rate | 77.48 | authors |
 
-#### Meta-World  ·  _260 results_
+#### Meta-World  ·  _268 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
-#### VBench  ·  _1893 results_
+#### VBench  ·  _1894 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -312,7 +312,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | OpenDriveVLA + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 996.0 | authors |
 | R&B-EnCoRe + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 862.0 | authors |
 
-#### PushT  ·  _265 results_
+#### PushT  ·  _288 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -447,6 +447,21 @@ _Model identity = (model, training data); same name on different data is a disti
 | Tracker _(RoboMME demonstrations)_ | Permanence suite | success rate | 87.2 | authors |
 | LEDGER _(RoboMME demonstrations)_ | Permanence suite | success rate | 86.7 | authors |
 
+#### Push-T  ·  _151 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| PPO-3K+AIM500 _(3k expert episodes + 500 AIM actively collected episodes)_ | BC (H=33) | BC Arena Elo | 1190.0 | authors |
+| PPO-3K _(3k expert episodes (PPO))_ | BC (H=33) | BC Arena Elo | 732.0 | authors |
+| C-JEPA _(Push-T)_ | — | successes | 133.0 | authors |
+| straightened model _(Wall, UMaze, Push-T)_ | — | successes | 101.0 | authors |
+| FactorWorld _(Push-T)_ | — | success rate | 99.67 | authors |
+| Traj-LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 99.0 | authors |
+| SD-JEPA _(offline datasets (LEWM protocol))_ | — | success rate | 97.3 | authors |
+| LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
+| LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
+| F-JEPA | — | success rate | 96.0 | authors |
+
 #### DAVIS  ·  _145 results_
 
 | Model (training data) | Task | Metric | Value | Source |
@@ -461,21 +476,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | RAFT | — | DCAavg | 49.0 | 3rd-party |
 | SEA-RAFT | — | DCAavg | 47.39 | 3rd-party |
 | LPA-CWM _(MOVi-F)_ | — | AJ | 45.29 | authors |
-
-#### Push-T  ·  _142 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| PPO-3K+AIM500 _(3k expert episodes + 500 AIM actively collected episodes)_ | BC (H=33) | BC Arena Elo | 1190.0 | authors |
-| PPO-3K _(3k expert episodes (PPO))_ | BC (H=33) | BC Arena Elo | 732.0 | authors |
-| FactorWorld _(Push-T)_ | — | success rate | 99.67 | authors |
-| Traj-LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 99.0 | authors |
-| SD-JEPA _(offline datasets (LEWM protocol))_ | — | success rate | 97.3 | authors |
-| LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
-| LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
-| F-JEPA | — | success rate | 96.0 | authors |
-| LeWM | — | success rate | 96.0 | 3rd-party |
-| LRC-JEPA _(simulated environments)_ | — | success rate | 96.0 | authors |
 
 ## 🔬 Innovation Watch — adjacent fields (VLA / world models / video generation)
 _Not scored; surfaced for techniques transferable to WAM._
@@ -538,10 +538,12 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [How to choose the right perception for mobile robots](https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/) — _The Robot Report_
 - [Inbolt 3D vision runs on Universal Robots’ Gen 7 controller](https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/) — _The Robot Report_
 - [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot) — _IEEE Spectrum_
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — _Hugging Face - Blog_
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — _Hugging Face - Blog_
+- [Put the right intelligence in the right place](https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/) — _The Robot Report_
 - [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — _Hugging Face - Blog_
 - [U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/) — _The Robot Report_
 - [e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/) — _The Robot Report_
@@ -551,8 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [RealSense left one big company. Why is it joining another?](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/) — _The Robot Report_
 - [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — _Hugging Face - Blog_
 - [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) — _Hugging Face - Blog_
-- [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) — _Hugging Face - Blog_
-- [Top 10 robotics stories of November 2026](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/) — _The Robot Report_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
