@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-05 · **Tracked:** 2840 core · 2005 adjacent ·
-829 news · **47072** benchmark rows across **19993** model
+**Last updated:** 2026-12-06 · **Tracked:** 2840 core · 2005 adjacent ·
+829 news · **47546** benchmark rows across **20182** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6286 results_
+#### LIBERO  ·  _6311 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1572 results_
+#### RoboTwin  ·  _1591 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _437 results_
+#### SimplerEnv  ·  _438 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | LaST0 _(Open X-Embodiment)_ | — | success rate | 82.0 | 3rd-party |
 | FASA (3D-DA) | — | average success rate | 77.48 | authors |
 
-#### Meta-World  ·  _268 results_
+#### Meta-World  ·  _272 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FM policy _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 93.14 | authors |
 | πRL | — | success rate | 90.9 | authors |
 
-#### RoboCasa  ·  _681 results_
+#### RoboCasa  ·  _684 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
-#### VBench  ·  _1894 results_
+#### VBench  ·  _1931 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -247,10 +247,10 @@ _Model identity = (model, training data); same name on different data is a disti
 | Wan2.1-14B | — | latency | 948.0 | authors |
 | Self-Forcing _(Wan 2.1)_ | — | latency | 717.0 | 3rd-party |
 | CausVid _(Wan 2.1)_ | — | latency | 662.0 | 3rd-party |
+| SVDQuant | — | FVD | 638.2 | 3rd-party |
 | RoPeSLR _(OpenVid-1M (subset))_ | — | Latency | 598.3 | authors |
-| RoLA _(OpenVid-1M (subset))_ | — | Latency | 409.3 | authors |
-| MDD | — | latency | 321.0 | authors |
-| Causal Forcing++ _(Wan 2.1)_ | — | latency | 272.0 | 3rd-party |
+| ViDiT-Q | — | FVD | 556.9 | 3rd-party |
+| Ours _(SVDQuant calibration prompts (128 prompts, 75% for update, 25% for selection))_ | — | FVD | 535.9 | authors |
 
 #### AgiBot / GENIE  ·  _141 results_
 
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Grounding DINO alone | person detection and masking | people covered at ≤3.3% false-box frames | 71.0 | authors |
 
-#### nuScenes  ·  _575 results_
+#### nuScenes  ·  _590 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -327,7 +327,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | VIS-WM | — | success rate | 98.0 | authors |
 | SA+IDM | — | success rate | 98.0 | authors |
 
-#### NAVSIM  ·  _228 results_
+#### NAVSIM  ·  _233 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -447,7 +447,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Tracker _(RoboMME demonstrations)_ | Permanence suite | success rate | 87.2 | authors |
 | LEDGER _(RoboMME demonstrations)_ | Permanence suite | success rate | 86.7 | authors |
 
-#### Push-T  ·  _151 results_
+#### Push-T  ·  _153 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
