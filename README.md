@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-06 · **Tracked:** 2840 core · 2005 adjacent ·
-829 news · **47546** benchmark rows across **20182** model
+**Last updated:** 2026-12-08 · **Tracked:** 2886 core · 2032 adjacent ·
+833 news · **47757** benchmark rows across **20285** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -34,6 +34,7 @@ variants · **30** authors
 | **8.31** | IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies | 2026-09-10 | spd 9 · gen 7 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2609.10915) · [pdf](https://arxiv.org/pdf/2609.10915v1) |
 | **8.31** | Open-HumanScale: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models | 2026-11-04 | spd – · gen 8 · spec 9 · cost – | [abs](https://arxiv.org/abs/2611.06817) · [pdf](https://arxiv.org/pdf/2611.06817v1) · [code](https://github.com/DAGroup-PKU/HumanNet) |
 | **8.31** | DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation | 2026-12-01 | spd 8 · gen 6 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2612.01719) · [pdf](https://arxiv.org/pdf/2612.01719v1) |
+| **8.31** | EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation | 2026-12-05 | spd 9 · gen 6 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2612.08581) · [pdf](https://arxiv.org/pdf/2612.08581v1) |
 | **8.23** | Flash-WAM: Modality-Aware Distillation for World Action Models | 2026-06-03 | spd 9 · gen 6 · spec 7 · cost 8 | [abs](https://arxiv.org/abs/2606.05254) · [pdf](https://arxiv.org/pdf/2606.05254v1) |
 | **8.23** | VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models | 2026-09-03 | spd 8 · gen 6 · spec 9 · cost 7 | [abs](https://arxiv.org/abs/2609.04355) · [pdf](https://arxiv.org/pdf/2609.04355v1) |
 | **8.23** | Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models | 2026-11-23 | spd – · gen 7 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2611.30178) · [pdf](https://arxiv.org/pdf/2611.30178v1) · [code](https://github.com/ForeverBlue816/LoopQ) |
@@ -48,6 +49,7 @@ variants · **30** authors
 | **8.09** | Keep the Future, Drop the Rollout: RIFT for World Action Models | 2026-08-12 | spd 8 · gen 6 · spec 9 · cost 7 | [abs](https://arxiv.org/abs/2608.11521) · [pdf](https://arxiv.org/pdf/2608.11521v1) |
 | **8.09** | Action Jets: Learning the Local Shape of the Action-conditioned Data Manifold | 2026-10-13 | spd 9 · gen 5 · spec 7 · cost 8 | [abs](https://arxiv.org/abs/2610.19007) · [pdf](https://arxiv.org/pdf/2610.19007v1) |
 | **8.09** | G0.7: Scaling Up a Fast World Action Model with Long Context | 2026-11-24 | spd 9 · gen 8 · spec 7 · cost 6 | [abs](https://arxiv.org/abs/2611.31822) · [pdf](https://arxiv.org/pdf/2611.31822v1) |
+| **8.09** | CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving | 2026-12-04 | spd 9 · gen 2 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2612.07204) · [pdf](https://arxiv.org/pdf/2612.07204v1) · [code](https://github.com/Tsinghua-MARS-Lab/Occ3D) |
 | **8.01** | RealtimeWAM: How Fast Can I Run My World Action Model? | 2026-10-07 | spd 9 · gen 7 · spec 7 · cost 7 | [abs](https://arxiv.org/abs/2610.10079) · [pdf](https://arxiv.org/pdf/2610.10079v1) |
 | **8.01** | 1Step-WAM: Your World Action Model but Faster using 1-Step Action Generation | 2026-10-11 | spd 9 · gen 6 · spec 6 · cost 8 | [abs](https://arxiv.org/abs/2610.15625) · [pdf](https://arxiv.org/pdf/2610.15625v1) · [code](https://github.com/changdong1687/1Step-WAM) |
 | **7.96** | VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge | 2026-09-16 | spd 9 · gen 5 · spec 7 · cost 8 | [abs](https://arxiv.org/abs/2609.18663) · [pdf](https://arxiv.org/pdf/2609.18663v1) |
@@ -78,8 +80,6 @@ variants · **30** authors
 | **7.79** | SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation | 2026-12-01 | spd 8 · gen 7 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2612.02556) · [pdf](https://arxiv.org/pdf/2612.02556v1) |
 | **7.74** | Video Prediction Policy 2: Predict Better, Act Better | 2026-10-07 | spd – · gen 8 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2610.10270) · [pdf](https://arxiv.org/pdf/2610.10270v1) |
 | **7.74** | VioLA: Learning Generalist Humanoid Control Policies from Human Data | 2026-10-08 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.12435) · [pdf](https://arxiv.org/pdf/2610.12435v1) |
-| **7.74** | Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling | 2026-11-02 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.02474) · [pdf](https://arxiv.org/pdf/2611.02474v1) |
-| **7.74** | PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations | 2026-11-03 | spd 5 · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.04870) · [pdf](https://arxiv.org/pdf/2611.04870v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6311 results_
+#### LIBERO  ·  _6345 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1591 results_
+#### RoboTwin  ·  _1593 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -507,8 +507,8 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models** — A failure-driven data flywheel for post-training VLA models that closes the loop between scenario generation, evaluation, and data allocation. Target scenarios absent from real data are synthesized by inserting task-relevant entities into reconstructed real-world scenes. The model is evaluated against per-task… _(→ WAM: World Action Models must predict future world states conditioned on actions, and their weakest predictions typically occur in rare, safety-critical, or structurally complex scenarios that are underrepresented in real data. The failure-driven flywheel…)_ [abs](https://arxiv.org/abs/2611.34698) · [pdf](https://arxiv.org/pdf/2611.34698v1)
 - **RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation** — RoboExpand is an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse trajectories and visual conditions through three coordinated components: (1) a reconstruction agent that replays recorded actions and uses contact/object-motion discrepancies as feedback to iteratively refine… _(→ WAM: The multi-view video transfer model is directly relevant to WAMs: it generates future observations conditioned on actions and states while maintaining temporal and semantic alignment—precisely the action-conditioned world-dynamics prediction that WAMs…)_ [abs](https://arxiv.org/abs/2611.36418) · [pdf](https://arxiv.org/pdf/2611.36418v1) · [code](https://github.com/RoboExpand/RoboExpand)
 - **JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models** — A training-free visual pruning framework that exploits temporal continuity in robotic manipulation: LLM attention maps from the previous observation are used to predict patch- and token-level importance maps for the current observation via inter-observation visual matching, enabling joint pruning at both the visual… _(→ WAM: World Action Models generate or predict future world states from sequential visual observations and actions, so they share the same bottleneck of processing dense visual tokens across timesteps. JPT-Pruner's core insight—that attention relevance persists…)_ [abs](https://arxiv.org/abs/2612.05108) · [pdf](https://arxiv.org/pdf/2612.05108v1)
+- **Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models** — A training-free token compression framework (PCP) that prunes visual tokens based on a physical consistency proxy—estimated via multi-order action-conditioned covariance between projected robot actions and visual tokens—rather than visual saliency or text-image alignment, ensuring retained tokens are relevant to… _(→ WAM: World Action Models must predict future world states conditioned on actions, so retaining visual tokens most relevant to physical dynamics is critical. PCP's action-conditioned covariance metric can be directly applied to WAM visual token compression: instead…)_ [abs](https://arxiv.org/abs/2612.06518) · [pdf](https://arxiv.org/pdf/2612.06518v1)
 - **World Models Dream of Success: Diagnosing and Repairing Failure Insensitivity in Robot World Models** — CureWM introduces execution-verified counterfactual replay for post-hoc repair of world models' failure insensitivity (optimism bias). It constructs alternative actions from successful demonstrations across a severity grid, verifies their outcomes through actual execution in simulation or on hardware, and fine-tunes… _(→ WAM: World Action Models must predict action consequences and support planning/action selection, making failure insensitivity equally damaging. The counterfactual construction method transfers directly: take successful trajectories, perturb actions to create…)_ [abs](https://arxiv.org/abs/2610.09134) · [pdf](https://arxiv.org/pdf/2610.09134v1) · [code](https://github.com/jiuyixu25/CureWM)
-- **World Models: A Comprehensive Survey of Architectures, Methodologies, Reasoning Paradigms, and Applications** — A unifying multi-axis taxonomy for world models that integrates architecture, methodological families, reasoning strategies (particularly the convergence of chain-of-thought reasoning with world-model imagination), and applications, providing a structured framework to map the fragmented landscape of world model… _(→ WAM: The taxonomy's explicit categorization of reasoning strategies (imagination-based planning, latent policy learning, counterfactual reasoning) directly informs how WAMs can be architected to generate actions rather than just passive predictions. Specifically…)_ [abs](https://arxiv.org/abs/2606.00133) · [pdf](https://arxiv.org/pdf/2606.00133v1)
 
 ## 👥 Influential Authors & Groups
 - **[Xi-Hui Liu](https://www.semanticscholar.org/author/2233227802)** (5 papers) — 研究视频世界模型中的记忆和动作表示，包括诊断内存故障、通过翻译动作转移技能、自适应上下文查询记忆、多智能体世界模型生成以及世界模型与动作模型的统一因果训练。
@@ -538,7 +538,11 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/) — _The Robot Report_
+- [Inside Motional’s road to driverless robotaxis with Uber](https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/) — _The Robot Report_
+- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — _Hugging Face - Blog_
 - [How to choose the right perception for mobile robots](https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/) — _The Robot Report_
+- [The Ups and Downs of Robot Sounds](https://spectrum.ieee.org/robot-sounds) — _IEEE Spectrum_
 - [Inbolt 3D vision runs on Universal Robots’ Gen 7 controller](https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/) — _The Robot Report_
 - [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot) — _IEEE Spectrum_
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — _Hugging Face - Blog_
@@ -549,10 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/) — _The Robot Report_
 - [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — _Hugging Face - Blog_
 - [SafeWorld collaborates with NVIDIA to further safety testing for robotics](https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/) — _The Robot Report_
-- [Enchanted Tools enters liquidation, seeks buyer](https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/) — _The Robot Report_
-- [RealSense left one big company. Why is it joining another?](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/) — _The Robot Report_
-- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — _Hugging Face - Blog_
-- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) — _Hugging Face - Blog_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
