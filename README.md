@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-11 · **Tracked:** 3048 core · 2154 adjacent ·
-853 news · **48624** benchmark rows across **20622** model
+**Last updated:** 2026-12-12 · **Tracked:** 3048 core · 2154 adjacent ·
+857 news · **48969** benchmark rows across **20789** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6475 results_
+#### LIBERO  ·  _6526 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -102,7 +102,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | VLA-0 _(LIBERO-10)_ | — | median end-to-end latency | 6300.0 | authors |
 | OpenVLA-7B _(LIBERO)_ | — | I(X; X~) (attack channel capacity) | 5000.0 | authors |
 
-#### CALVIN  ·  _272 results_
+#### CALVIN  ·  _276 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1604 results_
+#### RoboTwin  ·  _1634 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _442 results_
+#### SimplerEnv  ·  _443 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -312,7 +312,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | OpenDriveVLA + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 996.0 | authors |
 | R&B-EnCoRe + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 862.0 | authors |
 
-#### PushT  ·  _296 results_
+#### PushT  ·  _302 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -402,22 +402,22 @@ _Model identity = (model, training data); same name on different data is a disti
 | QPILOTS-U _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 89.0 | authors |
 | GradPlan _(OGBench play data)_ | cube-single | success rate | 88.9 | authors |
 
-#### TwoRoom  ·  _161 results_
+#### Push-T  ·  _169 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
-| LeWM + CEM | — | eval time | 224.78 | 3rd-party |
-| LeWM | — | planning time per CEM call | 118.92 | 3rd-party |
-| DINO-WM | — | success rate | 100.0 | 3rd-party |
-| LeFlow _(offline trajectory data from LeWM benchmarks)_ | — | success rate | 100.0 | authors |
-| GCBC | — | success rate | 100.0 | 3rd-party |
-| GCIVL | — | success rate | 100.0 | 3rd-party |
-| GCIQL | — | success rate | 100.0 | 3rd-party |
-| SA+IDM | — | success rate | 100.0 | authors |
-| ALeWM _(TwoRoom)_ | — | success rate | 100.0 | authors |
-| LeWM + NGC (Oracle Predictor) | offset 75 | success rate | 100.0 | authors |
+| PPO-3K+AIM500 _(3k expert episodes + 500 AIM actively collected episodes)_ | BC (H=33) | BC Arena Elo | 1190.0 | authors |
+| PPO-3K _(3k expert episodes (PPO))_ | BC (H=33) | BC Arena Elo | 732.0 | authors |
+| C-JEPA _(Push-T)_ | — | successes | 133.0 | authors |
+| straightened model _(Wall, UMaze, Push-T)_ | — | successes | 101.0 | authors |
+| FactorWorld _(Push-T)_ | — | success rate | 99.67 | authors |
+| Traj-LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 99.0 | authors |
+| SD-JEPA _(offline datasets (LEWM protocol))_ | — | success rate | 97.3 | authors |
+| LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
+| LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
+| F-JEPA | — | success rate | 96.0 | authors |
 
-#### Real-world  ·  _157 results_
+#### Real-world  ·  _161 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -432,20 +432,20 @@ _Model identity = (model, training data); same name on different data is a disti
 | InSight _(50 human pick-and-place demonstrations + 20 successful twist primitives)_ | twist cap open | success rate | 92.0 | authors |
 | π0.5 | Nut Pouring | final success rate | 91.3 | authors |
 
-#### Push-T  ·  _156 results_
+#### TwoRoom  ·  _161 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
-| PPO-3K+AIM500 _(3k expert episodes + 500 AIM actively collected episodes)_ | BC (H=33) | BC Arena Elo | 1190.0 | authors |
-| PPO-3K _(3k expert episodes (PPO))_ | BC (H=33) | BC Arena Elo | 732.0 | authors |
-| C-JEPA _(Push-T)_ | — | successes | 133.0 | authors |
-| straightened model _(Wall, UMaze, Push-T)_ | — | successes | 101.0 | authors |
-| FactorWorld _(Push-T)_ | — | success rate | 99.67 | authors |
-| Traj-LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 99.0 | authors |
-| SD-JEPA _(offline datasets (LEWM protocol))_ | — | success rate | 97.3 | authors |
-| LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
-| LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
-| F-JEPA | — | success rate | 96.0 | authors |
+| LeWM + CEM | — | eval time | 224.78 | 3rd-party |
+| LeWM | — | planning time per CEM call | 118.92 | 3rd-party |
+| DINO-WM | — | success rate | 100.0 | 3rd-party |
+| LeFlow _(offline trajectory data from LeWM benchmarks)_ | — | success rate | 100.0 | authors |
+| GCBC | — | success rate | 100.0 | 3rd-party |
+| GCIVL | — | success rate | 100.0 | 3rd-party |
+| GCIQL | — | success rate | 100.0 | 3rd-party |
+| SA+IDM | — | success rate | 100.0 | authors |
+| ALeWM _(TwoRoom)_ | — | success rate | 100.0 | authors |
+| LeWM + NGC (Oracle Predictor) | offset 75 | success rate | 100.0 | authors |
 
 #### RoboMME  ·  _156 results_
 
@@ -538,6 +538,10 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [The hidden data problem holding back physical AI](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/) — _The Robot Report_
+- [Why cataract surgery is an eye-opening challenge for robots](https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/) — _The Robot Report_
+- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — _Hugging Face - Blog_
+- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) — _Hugging Face - Blog_
 - [How Hai Robotics doubled its contracted robots in three months](https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/) — _The Robot Report_
 - [Black Forest Labs acquires mimic robotics](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/) — _The Robot Report_
 - [Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/) — _The Robot Report_
@@ -549,10 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) — _Hugging Face - Blog_
 - [ARLOG turns AutoStore ports into 24/7 automated picking stations](https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/) — _The Robot Report_
 - [Inside Neuralink’s brain-controlled robot arm](https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/) — _The Robot Report_
-- [A surgeon’s take on J&J’s Monarch robot for kidney stones](https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/) — _The Robot Report_
-- [Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/) — _The Robot Report_
-- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — _Hugging Face - Blog_
-- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) — _Hugging Face - Blog_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
