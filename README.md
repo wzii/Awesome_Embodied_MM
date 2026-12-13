@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-12 · **Tracked:** 3048 core · 2154 adjacent ·
-857 news · **48969** benchmark rows across **20789** model
+**Last updated:** 2026-12-13 · **Tracked:** 3048 core · 2154 adjacent ·
+857 news · **49385** benchmark rows across **20948** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -74,12 +74,12 @@ variants · **30** authors
 | **7.83** | Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control | 2026-12-07 | spd 8 · gen 6 · spec 9 · cost 7 | [abs](https://arxiv.org/abs/2612.10340) · [pdf](https://arxiv.org/pdf/2612.10340v1) |
 | **7.81** | Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models | 2026-11-18 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.24938) · [pdf](https://arxiv.org/pdf/2611.24938v1) |
 | **7.8** | Staircase Policy: Streaming Inference for World-Action Models with Large Action Chunks | 2026-09-29 | spd 8 · gen 6 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2609.36471) · [pdf](https://arxiv.org/pdf/2609.36471v1) |
+| **7.8** | Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models | 2026-11-30 | spd 7 · gen 4 · spec 6 · cost 9 | [abs](https://arxiv.org/abs/2611.41603) · [pdf](https://arxiv.org/pdf/2611.41603v2) · [code](https://github.com/Qiuxu00/TwoBitOneDemo) |
 | **7.79** | Causal-rCM: A Unified Teacher-Forcing and Self-Forcing Open Recipe for Autoregressive Diffusion Distillation in Streaming Video Generation and Interactive World Models | 2026-06-24 | spd 8 · gen 4 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2606.25473) · [pdf](https://arxiv.org/pdf/2606.25473v1) · [code](https://github.com/NVlabs/rcm) |
 | **7.79** | OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining | 2026-09-07 | spd – · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2609.07398) · [pdf](https://arxiv.org/pdf/2609.07398v1) · [code](https://github.com/OpenWAM-Official/OpenWAM) |
 | **7.79** | Recovering Aggressively Pruned Vision-Language-Action Models with Offline Hidden-State Distillation | 2026-09-17 | spd 8 · gen 5 · spec 7 · cost 8 | [abs](https://arxiv.org/abs/2609.19579) · [pdf](https://arxiv.org/pdf/2609.19579v1) |
 | **7.79** | What Makes World Action Models Generalize? An Empirical Study of Test-Time Future Modeling | 2026-09-28 | spd 8 · gen 7 · spec 6 · cost 8 | [abs](https://arxiv.org/abs/2609.34981) · [pdf](https://arxiv.org/pdf/2609.34981v1) |
 | **7.79** | TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency | 2026-10-13 | spd 8 · gen 7 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2610.17540) · [pdf](https://arxiv.org/pdf/2610.17540v1) · [code](https://github.com/NVlabs/alpasim) |
-| **7.79** | ODE Policy: Robot Learning via Action Dynamics, Not Actions | 2026-11-01 | spd 8 · gen 7 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2611.01729) · [pdf](https://arxiv.org/pdf/2611.01729v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6526 results_
+#### LIBERO  ·  _6611 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -102,7 +102,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | VLA-0 _(LIBERO-10)_ | — | median end-to-end latency | 6300.0 | authors |
 | OpenVLA-7B _(LIBERO)_ | — | I(X; X~) (attack channel capacity) | 5000.0 | authors |
 
-#### CALVIN  ·  _276 results_
+#### CALVIN  ·  _283 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1634 results_
+#### RoboTwin  ·  _1665 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _443 results_
+#### SimplerEnv  ·  _449 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -143,26 +143,26 @@ _Model identity = (model, training data); same name on different data is a disti
 | S2-VLA | Eggplant in Basket | success rate | 100.0 | authors |
 | actuation-slack refresh | pick-coke | serve latency p50 | 100.0 | authors |
 | ForeAct _(SimplerEnv-Bridge)_ | Eggplant in Basket | success rate | 100.0 | authors |
+| AAPT _(HouseCat6D, GraspNet-1Billion (500K examples))_ | Eggplant | success rate | 100.0 | authors |
 | H-VLA _(FractalData (fine-tuned))_ | Google Robot (VM), Drawer+Apple | success rate | 98.0 | authors |
 | OpenVLA-7b | Pick up | failure rate (FR) | 97.5 | authors |
-| GR00T-N1.6 | Pick up | failed object coverage (FOC) | 97.1 | authors |
 
-#### RLBench  ·  _99 results_
+#### RLBench  ·  _105 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
 | PointACT _(RLBench (10 tasks))_ | Close laptop lid | success rate | 99.0 | authors |
+| GateWAM-B + GT† _(RLBench)_ | — | average success rate | 95.19 | authors |
+| GateWAM _(RLBench)_ | — | average success rate | 94.67 | authors |
+| MFP K=4 Only _(RLBench)_ | — | average success rate | 92.44 | authors |
 | LaST1.0 _(AGIBot, GenRobot, Simplexity Robotics i7)_ | — | success rate | 92.0 | authors |
+| ActiveVLA _(RLBench)_ | — | average success rate | 91.8 | 3rd-party |
+| Goal OFF _(RLBench)_ | — | average success rate | 91.44 | authors |
 | Hi3R-VLA _(DROID)_ | 10-task evaluation | success rate | 90.6 | authors |
+| BridgeVLA _(RLBench)_ | — | average success rate | 88.2 | 3rd-party |
 | LaST0.5 _(14k hours of heterogeneous robotic data)_ | — | success rate | 88.0 | authors |
-| Uni-LaDiR | — | success rate | 87.0 | authors |
-| LaST0.5 w/o AWAT _(14k hours of heterogeneous robotic data)_ | — | success rate | 85.0 | authors |
-| PointACT | 10-task evaluation | success rate | 82.3 | 3rd-party |
-| LaST0 | — | success rate | 82.0 | 3rd-party |
-| LaST0 _(Open X-Embodiment)_ | — | success rate | 82.0 | 3rd-party |
-| FASA (3D-DA) | — | average success rate | 77.48 | authors |
 
-#### Meta-World  ·  _277 results_
+#### Meta-World  ·  _278 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FM policy _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 93.14 | authors |
 | πRL | — | success rate | 90.9 | authors |
 
-#### RoboCasa  ·  _738 results_
+#### RoboCasa  ·  _744 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -357,7 +357,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | AutoVLA _(Bench2Drive)_ | closed-loop driving | Efficiency | 146.93 | 3rd-party |
 | UniAD-Base _(Bench2Drive)_ | closed-loop driving | Efficiency | 129.21 | 3rd-party |
 
-#### NAVSIM v1  ·  _216 results_
+#### NAVSIM v1  ·  _219 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -402,7 +402,37 @@ _Model identity = (model, training data); same name on different data is a disti
 | QPILOTS-U _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 89.0 | authors |
 | GradPlan _(OGBench play data)_ | cube-single | success rate | 88.9 | authors |
 
-#### Push-T  ·  _169 results_
+#### Real-world  ·  _173 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| BiCAT _(Real-world demonstrations (SO-101, G1, YAM))_ | All six tasks | successful trials / total trials | 113.0 | authors |
+| InSight _(50 human scooping demonstrations + acquired lateral-push primitive)_ | sweeping | success rate | 100.0 | authors |
+| SAGE-SFT _(π0.5)_ | Place the green cube on the plate | Success rate | 100.0 | authors |
+| OASIS | Goal | success rate | 98.6 | authors |
+| SGMR _(LIBERO)_ | nominal conditions | success rate | 97.8 | authors |
+| MambaAct | Nut Pouring | final success rate | 96.9 | authors |
+| InSight _(50 human pick-and-place demonstrations + 20 successful pour primitives)_ | pour beans into bowl | success rate | 96.0 | authors |
+| π0.5 _(LIBERO)_ | nominal conditions | success rate | 95.6 | authors |
+| 3DThinkVLA (Ours) _(VLA data + 3D reasoning data (co-training))_ | Transparent container placement | success rate | 93.3 | authors |
+| Seer + FlowVLA _(Real-world 40 demos per task)_ | Stack Cups | success rate | 93.3 | authors |
+
+#### RoboMME  ·  _173 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| Three-tier Astra | Permanence | success rate | 94.0 | authors |
+| Human | — | success rate | 90.5 | 3rd-party |
+| Human Performance | — | average success rate | 90.5 | 3rd-party |
+| X-Harness | — | success rate | 89.7 | authors |
+| TacitVLA | Counting | success rate | 89.5 | authors |
+| SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
+| SimpleMemVLA | — | success rate | 88.3 | authors |
+| LTM-pi (CD-LAM) _(RoboMME-10x)_ | — | success rate | 87.5 | authors |
+| Tracker _(RoboMME demonstrations)_ | Permanence suite | success rate | 87.2 | authors |
+| LEDGER _(RoboMME demonstrations)_ | Permanence suite | success rate | 86.7 | authors |
+
+#### Push-T  ·  _171 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -416,21 +446,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
 | LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
 | F-JEPA | — | success rate | 96.0 | authors |
-
-#### Real-world  ·  _161 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| BiCAT _(Real-world demonstrations (SO-101, G1, YAM))_ | All six tasks | successful trials / total trials | 113.0 | authors |
-| InSight _(50 human scooping demonstrations + acquired lateral-push primitive)_ | sweeping | success rate | 100.0 | authors |
-| SAGE-SFT _(π0.5)_ | Place the green cube on the plate | Success rate | 100.0 | authors |
-| OASIS | Goal | success rate | 98.6 | authors |
-| MambaAct | Nut Pouring | final success rate | 96.9 | authors |
-| InSight _(50 human pick-and-place demonstrations + 20 successful pour primitives)_ | pour beans into bowl | success rate | 96.0 | authors |
-| 3DThinkVLA (Ours) _(VLA data + 3D reasoning data (co-training))_ | Transparent container placement | success rate | 93.3 | authors |
-| Seer + FlowVLA _(Real-world 40 demos per task)_ | Stack Cups | success rate | 93.3 | authors |
-| InSight _(50 human pick-and-place demonstrations + 20 successful twist primitives)_ | twist cap open | success rate | 92.0 | authors |
-| π0.5 | Nut Pouring | final success rate | 91.3 | authors |
 
 #### TwoRoom  ·  _161 results_
 
@@ -446,21 +461,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | SA+IDM | — | success rate | 100.0 | authors |
 | ALeWM _(TwoRoom)_ | — | success rate | 100.0 | authors |
 | LeWM + NGC (Oracle Predictor) | offset 75 | success rate | 100.0 | authors |
-
-#### RoboMME  ·  _156 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| Three-tier Astra | Permanence | success rate | 94.0 | authors |
-| Human | — | success rate | 90.5 | 3rd-party |
-| Human Performance | — | average success rate | 90.5 | 3rd-party |
-| X-Harness | — | success rate | 89.7 | authors |
-| TacitVLA | Counting | success rate | 89.5 | authors |
-| SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
-| SimpleMemVLA | — | success rate | 88.3 | authors |
-| LTM-pi (CD-LAM) _(RoboMME-10x)_ | — | success rate | 87.5 | authors |
-| Tracker _(RoboMME demonstrations)_ | Permanence suite | success rate | 87.2 | authors |
-| LEDGER _(RoboMME demonstrations)_ | Permanence suite | success rate | 86.7 | authors |
 
 #### DAVIS  ·  _145 results_
 
