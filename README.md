@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-14 · **Tracked:** 3064 core · 2165 adjacent ·
-857 news · **49711** benchmark rows across **21069** model
+**Last updated:** 2026-12-15 · **Tracked:** 3117 core · 2206 adjacent ·
+859 news · **50043** benchmark rows across **21228** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -39,6 +39,7 @@ variants · **30** authors
 | **8.23** | VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models | 2026-09-03 | spd 8 · gen 6 · spec 9 · cost 7 | [abs](https://arxiv.org/abs/2609.04355) · [pdf](https://arxiv.org/pdf/2609.04355v1) |
 | **8.23** | Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models | 2026-11-23 | spd – · gen 7 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2611.30178) · [pdf](https://arxiv.org/pdf/2611.30178v1) · [code](https://github.com/ForeverBlue816/LoopQ) |
 | **8.18** | GreenWAM: A World Foundation Model for Robotics | 2026-10-13 | spd 5 · gen 9 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.18774) · [pdf](https://arxiv.org/pdf/2610.18774v1) |
+| **8.17** | Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs | 2026-12-14 | spd 8 · gen 6 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2612.22954) · [pdf](https://arxiv.org/pdf/2612.22954v1) · [code](https://github.com/RLinf/RPent) |
 | **8.15** | Kinematic MeanFlow: One-Step Action Generation Policy for Robotic Foundation Models | 2026-10-01 | spd 9 · gen 6 · spec 7 · cost 7 | [abs](https://arxiv.org/abs/2610.00864) · [pdf](https://arxiv.org/pdf/2610.00864v1) · [code](https://github.com/IntelChina-AI/K-MF) |
 | **8.15** | Let LiDAR Decide Where to Look: Geometry-Measured Token Selection for Efficient Sparse Latent World Models | 2026-10-29 | spd 6 · gen 3 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2610.40935) · [pdf](https://arxiv.org/pdf/2610.40935v1) |
 | **8.12** | TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM | 2026-07-29 | spd 9 · gen 3 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2607.27205) · [pdf](https://arxiv.org/pdf/2607.27205v1) · [code](https://github.com/H-EmbodVis/TurboVLA) |
@@ -72,14 +73,13 @@ variants · **30** authors
 | **7.84** | CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents | 2026-10-29 | spd – · gen 7 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2610.40799) · [pdf](https://arxiv.org/pdf/2610.40799v1) |
 | **7.83** | Deltoris: Enabling Real-time VLA Inference in Embodied AI via Bit-level Sparsity and Speculative Inference | 2026-08-05 | spd 9 · gen – · spec 4 · cost 7 | [abs](https://arxiv.org/abs/2608.04428) · [pdf](https://arxiv.org/pdf/2608.04428v1) |
 | **7.83** | Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control | 2026-12-07 | spd 8 · gen 6 · spec 9 · cost 7 | [abs](https://arxiv.org/abs/2612.10340) · [pdf](https://arxiv.org/pdf/2612.10340v1) |
+| **7.83** | DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models | 2026-12-14 | spd 9 · gen 5 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2612.21380) · [pdf](https://arxiv.org/pdf/2612.21380v1) |
 | **7.81** | Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models | 2026-11-18 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.24938) · [pdf](https://arxiv.org/pdf/2611.24938v1) |
 | **7.8** | Staircase Policy: Streaming Inference for World-Action Models with Large Action Chunks | 2026-09-29 | spd 8 · gen 6 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2609.36471) · [pdf](https://arxiv.org/pdf/2609.36471v1) |
 | **7.8** | Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models | 2026-11-30 | spd 7 · gen 4 · spec 6 · cost 9 | [abs](https://arxiv.org/abs/2611.41603) · [pdf](https://arxiv.org/pdf/2611.41603v2) · [code](https://github.com/Qiuxu00/TwoBitOneDemo) |
 | **7.79** | Causal-rCM: A Unified Teacher-Forcing and Self-Forcing Open Recipe for Autoregressive Diffusion Distillation in Streaming Video Generation and Interactive World Models | 2026-06-24 | spd 8 · gen 4 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2606.25473) · [pdf](https://arxiv.org/pdf/2606.25473v1) · [code](https://github.com/NVlabs/rcm) |
 | **7.79** | OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining | 2026-09-07 | spd – · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2609.07398) · [pdf](https://arxiv.org/pdf/2609.07398v1) · [code](https://github.com/OpenWAM-Official/OpenWAM) |
 | **7.79** | Recovering Aggressively Pruned Vision-Language-Action Models with Offline Hidden-State Distillation | 2026-09-17 | spd 8 · gen 5 · spec 7 · cost 8 | [abs](https://arxiv.org/abs/2609.19579) · [pdf](https://arxiv.org/pdf/2609.19579v1) |
-| **7.79** | What Makes World Action Models Generalize? An Empirical Study of Test-Time Future Modeling | 2026-09-28 | spd 8 · gen 7 · spec 6 · cost 8 | [abs](https://arxiv.org/abs/2609.34981) · [pdf](https://arxiv.org/pdf/2609.34981v1) |
-| **7.79** | TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency | 2026-10-13 | spd 8 · gen 7 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2610.17540) · [pdf](https://arxiv.org/pdf/2610.17540v1) · [code](https://github.com/NVlabs/alpasim) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6668 results_
+#### LIBERO  ·  _6712 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1693 results_
+#### RoboTwin  ·  _1698 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _467 results_
+#### SimplerEnv  ·  _470 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
-#### VBench  ·  _1970 results_
+#### VBench  ·  _2002 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -387,6 +387,21 @@ _Model identity = (model, training data); same name on different data is a disti
 | MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
 
+#### Push-T  ·  _187 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| PPO-3K+AIM500 _(3k expert episodes + 500 AIM actively collected episodes)_ | BC (H=33) | BC Arena Elo | 1190.0 | authors |
+| PPO-3K _(3k expert episodes (PPO))_ | BC (H=33) | BC Arena Elo | 732.0 | authors |
+| C-JEPA _(Push-T)_ | — | successes | 133.0 | authors |
+| straightened model _(Wall, UMaze, Push-T)_ | — | successes | 101.0 | authors |
+| FactorWorld _(Push-T)_ | — | success rate | 99.67 | authors |
+| Traj-LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 99.0 | authors |
+| SD-JEPA _(offline datasets (LEWM protocol))_ | — | success rate | 97.3 | authors |
+| LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
+| LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
+| F-JEPA | — | success rate | 96.0 | authors |
+
 #### RoboMME  ·  _182 results_
 
 | Model (training data) | Task | Metric | Value | Source |
@@ -431,21 +446,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | π0.5 _(LIBERO)_ | nominal conditions | success rate | 95.6 | authors |
 | 3DThinkVLA (Ours) _(VLA data + 3D reasoning data (co-training))_ | Transparent container placement | success rate | 93.3 | authors |
 | Seer + FlowVLA _(Real-world 40 demos per task)_ | Stack Cups | success rate | 93.3 | authors |
-
-#### Push-T  ·  _171 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| PPO-3K+AIM500 _(3k expert episodes + 500 AIM actively collected episodes)_ | BC (H=33) | BC Arena Elo | 1190.0 | authors |
-| PPO-3K _(3k expert episodes (PPO))_ | BC (H=33) | BC Arena Elo | 732.0 | authors |
-| C-JEPA _(Push-T)_ | — | successes | 133.0 | authors |
-| straightened model _(Wall, UMaze, Push-T)_ | — | successes | 101.0 | authors |
-| FactorWorld _(Push-T)_ | — | success rate | 99.67 | authors |
-| Traj-LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 99.0 | authors |
-| SD-JEPA _(offline datasets (LEWM protocol))_ | — | success rate | 97.3 | authors |
-| LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
-| LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
-| F-JEPA | — | success rate | 96.0 | authors |
 
 #### TwoRoom  ·  _161 results_
 
@@ -538,10 +538,12 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference) — _Hugging Face - Blog_
 - [The hidden data problem holding back physical AI](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/) — _The Robot Report_
 - [Why cataract surgery is an eye-opening challenge for robots](https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/) — _The Robot Report_
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — _Hugging Face - Blog_
 - [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) — _Hugging Face - Blog_
+- [Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo) — _IEEE Spectrum_
 - [How Hai Robotics doubled its contracted robots in three months](https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/) — _The Robot Report_
 - [Black Forest Labs acquires mimic robotics](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/) — _The Robot Report_
 - [Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/) — _The Robot Report_
@@ -551,8 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages) — _Hugging Face - Blog_
 - [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) — _Hugging Face - Blog_
 - [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) — _Hugging Face - Blog_
-- [ARLOG turns AutoStore ports into 24/7 automated picking stations](https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/) — _The Robot Report_
-- [Inside Neuralink’s brain-controlled robot arm](https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/) — _The Robot Report_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
