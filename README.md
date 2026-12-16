@@ -5,7 +5,7 @@
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
 **Last updated:** 2026-12-16 · **Tracked:** 3152 core · 2224 adjacent ·
-865 news · **50448** benchmark rows across **21390** model
+874 news · **50837** benchmark rows across **21562** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6771 results_
+#### LIBERO  ·  _6852 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1737 results_
+#### RoboTwin  ·  _1756 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -147,7 +147,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | H-VLA _(FractalData (fine-tuned))_ | Google Robot (VM), Drawer+Apple | success rate | 98.0 | authors |
 | OpenVLA-7b | Pick up | failure rate (FR) | 97.5 | authors |
 
-#### RLBench  ·  _105 results_
+#### RLBench  ·  _112 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FM policy _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 93.14 | authors |
 | πRL | — | success rate | 90.9 | authors |
 
-#### RoboCasa  ·  _771 results_
+#### RoboCasa  ·  _778 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -387,7 +387,22 @@ _Model identity = (model, training data); same name on different data is a disti
 | MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
 
-#### Push-T  ·  _187 results_
+#### RoboMME  ·  _201 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| LATCH-VLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 95.0 | authors |
+| Three-tier Astra | Permanence | success rate | 94.0 | authors |
+| SimpleMemVLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 93.75 | 3rd-party |
+| Human | — | success rate | 90.5 | 3rd-party |
+| Human Performance | — | average success rate | 90.5 | 3rd-party |
+| X-Harness | — | success rate | 89.7 | authors |
+| TacitVLA | Counting | success rate | 89.5 | authors |
+| SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
+| SimpleMemVLA | — | success rate | 88.3 | authors |
+| LTM-pi (CD-LAM) _(RoboMME-10x)_ | — | success rate | 87.5 | authors |
+
+#### Push-T  ·  _193 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -401,21 +416,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | LeWM _(offline datasets)_ | — | success rate | 96.0 | 3rd-party |
 | LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
 | F-JEPA | — | success rate | 96.0 | authors |
-
-#### RoboMME  ·  _182 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| Three-tier Astra | Permanence | success rate | 94.0 | authors |
-| Human | — | success rate | 90.5 | 3rd-party |
-| Human Performance | — | average success rate | 90.5 | 3rd-party |
-| X-Harness | — | success rate | 89.7 | authors |
-| TacitVLA | Counting | success rate | 89.5 | authors |
-| SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
-| SimpleMemVLA | — | success rate | 88.3 | authors |
-| LTM-pi (CD-LAM) _(RoboMME-10x)_ | — | success rate | 87.5 | authors |
-| Tracker _(RoboMME demonstrations)_ | Permanence suite | success rate | 87.2 | authors |
-| LEDGER _(RoboMME demonstrations)_ | Permanence suite | success rate | 86.7 | authors |
 
 #### OGBench  ·  _177 results_
 
@@ -538,21 +538,21 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) — _The Robot Report_
+- [Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT](https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/) — _The Robot Report_
+- [Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot) — _IEEE Spectrum_
+- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — _Hugging Face - Blog_
+- [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) — _Hugging Face - Blog_
 - [How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots) — _IEEE Spectrum_
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — _Hugging Face - Blog_
 - [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) — _Hugging Face - Blog_
 - [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) — _Hugging Face - Blog_
 - [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) — _Hugging Face - Blog_
 - [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) — _Hugging Face - Blog_
+- [Human delivery drivers are showing Spot the way](https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/) — _The Robot Report_
+- [ABB wants AI developers to put its robots to work](https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/) — _The Robot Report_
+- [From trailer to pallet, Pixmo robots pull double duty at Saddle Creek](https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/) — _The Robot Report_
 - [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference) — _Hugging Face - Blog_
-- [The hidden data problem holding back physical AI](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/) — _The Robot Report_
-- [Why cataract surgery is an eye-opening challenge for robots](https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/) — _The Robot Report_
-- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — _Hugging Face - Blog_
-- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) — _Hugging Face - Blog_
-- [Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo) — _IEEE Spectrum_
-- [How Hai Robotics doubled its contracted robots in three months](https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/) — _The Robot Report_
-- [Black Forest Labs acquires mimic robotics](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/) — _The Robot Report_
-- [Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/) — _The Robot Report_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
