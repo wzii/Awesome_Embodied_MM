@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-15 · **Tracked:** 3117 core · 2206 adjacent ·
-859 news · **50043** benchmark rows across **21228** model
+**Last updated:** 2026-12-16 · **Tracked:** 3152 core · 2224 adjacent ·
+865 news · **50448** benchmark rows across **21390** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -40,6 +40,7 @@ variants · **30** authors
 | **8.23** | Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models | 2026-11-23 | spd – · gen 7 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2611.30178) · [pdf](https://arxiv.org/pdf/2611.30178v1) · [code](https://github.com/ForeverBlue816/LoopQ) |
 | **8.18** | GreenWAM: A World Foundation Model for Robotics | 2026-10-13 | spd 5 · gen 9 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.18774) · [pdf](https://arxiv.org/pdf/2610.18774v1) |
 | **8.17** | Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs | 2026-12-14 | spd 8 · gen 6 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2612.22954) · [pdf](https://arxiv.org/pdf/2612.22954v1) · [code](https://github.com/RLinf/RPent) |
+| **8.17** | Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies | 2026-12-12 | spd 9 · gen 7 · spec 7 · cost 9 | [abs](https://arxiv.org/abs/2612.19947) · [pdf](https://arxiv.org/pdf/2612.19947v1) |
 | **8.15** | Kinematic MeanFlow: One-Step Action Generation Policy for Robotic Foundation Models | 2026-10-01 | spd 9 · gen 6 · spec 7 · cost 7 | [abs](https://arxiv.org/abs/2610.00864) · [pdf](https://arxiv.org/pdf/2610.00864v1) · [code](https://github.com/IntelChina-AI/K-MF) |
 | **8.15** | Let LiDAR Decide Where to Look: Geometry-Measured Token Selection for Efficient Sparse Latent World Models | 2026-10-29 | spd 6 · gen 3 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2610.40935) · [pdf](https://arxiv.org/pdf/2610.40935v1) |
 | **8.12** | TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM | 2026-07-29 | spd 9 · gen 3 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2607.27205) · [pdf](https://arxiv.org/pdf/2607.27205v1) · [code](https://github.com/H-EmbodVis/TurboVLA) |
@@ -61,10 +62,12 @@ variants · **30** authors
 | **7.91** | SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs | 2026-11-30 | spd 9 · gen 4 · spec 7 · cost 9 | [abs](https://arxiv.org/abs/2611.41225) · [pdf](https://arxiv.org/pdf/2611.41225v1) |
 | **7.91** | LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation | 2026-12-04 | spd 9 · gen 3 · spec 7 · cost 9 | [abs](https://arxiv.org/abs/2612.07734) · [pdf](https://arxiv.org/pdf/2612.07734v1) · [code](https://github.com/aitu-tech/LiteVA) |
 | **7.91** | Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot | 2026-12-06 | spd 9 · gen 3 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2612.09601) · [pdf](https://arxiv.org/pdf/2612.09601v1) · [code](https://github.com/Huy-Quang-Dao/instantTrack) |
+| **7.91** | STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs | 2026-12-15 | spd 8 · gen 2 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2612.23995) · [pdf](https://arxiv.org/pdf/2612.23995v1) |
 | **7.87** | Reinforced Planning with Latent World Models | 2026-08-19 | spd 8 · gen 6 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2608.18669) · [pdf](https://arxiv.org/pdf/2608.18669v1) |
 | **7.87** | RealtimeWAM: One-Step Asynchronous World Action Models | 2026-10-05 | spd 8 · gen 6 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2610.06617) · [pdf](https://arxiv.org/pdf/2610.06617v1) · [code](https://github.com/ModelTC/LightX2V) |
 | **7.87** | Self-Improving Video-to-Action Models | 2026-10-16 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.24177) · [pdf](https://arxiv.org/pdf/2610.24177v1) |
 | **7.87** | W2A: Distilling World Priors into Action Models for Real-Time Robotic Control | 2026-11-02 | spd 8 · gen 4 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2611.02600) · [pdf](https://arxiv.org/pdf/2611.02600v1) |
+| **7.87** | Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space | 2026-12-15 | spd 7 · gen 8 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2612.23913) · [pdf](https://arxiv.org/pdf/2612.23913v1) · [code](https://github.com/NVIDIA/Isaac-GR00T) |
 | **7.86** | AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data | 2026-11-02 | spd – · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2611.03815) · [pdf](https://arxiv.org/pdf/2611.03815v1) |
 | **7.85** | RoboJEPA: Scaling Robotic Latent World Models | 2026-10-07 | spd – · gen 8 · spec 6 · cost – | [abs](https://arxiv.org/abs/2610.10515) · [pdf](https://arxiv.org/pdf/2610.10515v1) · [code](https://github.com/facebookresearch/robo_jepa) |
 | **7.85** | On Agentic Manipulation Policies | 2026-11-06 | spd – · gen 9 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.09892) · [pdf](https://arxiv.org/pdf/2611.09892v1) |
@@ -77,9 +80,6 @@ variants · **30** authors
 | **7.81** | Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models | 2026-11-18 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.24938) · [pdf](https://arxiv.org/pdf/2611.24938v1) |
 | **7.8** | Staircase Policy: Streaming Inference for World-Action Models with Large Action Chunks | 2026-09-29 | spd 8 · gen 6 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2609.36471) · [pdf](https://arxiv.org/pdf/2609.36471v1) |
 | **7.8** | Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models | 2026-11-30 | spd 7 · gen 4 · spec 6 · cost 9 | [abs](https://arxiv.org/abs/2611.41603) · [pdf](https://arxiv.org/pdf/2611.41603v2) · [code](https://github.com/Qiuxu00/TwoBitOneDemo) |
-| **7.79** | Causal-rCM: A Unified Teacher-Forcing and Self-Forcing Open Recipe for Autoregressive Diffusion Distillation in Streaming Video Generation and Interactive World Models | 2026-06-24 | spd 8 · gen 4 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2606.25473) · [pdf](https://arxiv.org/pdf/2606.25473v1) · [code](https://github.com/NVlabs/rcm) |
-| **7.79** | OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining | 2026-09-07 | spd – · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2609.07398) · [pdf](https://arxiv.org/pdf/2609.07398v1) · [code](https://github.com/OpenWAM-Official/OpenWAM) |
-| **7.79** | Recovering Aggressively Pruned Vision-Language-Action Models with Offline Hidden-State Distillation | 2026-09-17 | spd 8 · gen 5 · spec 7 · cost 8 | [abs](https://arxiv.org/abs/2609.19579) · [pdf](https://arxiv.org/pdf/2609.19579v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _6712 results_
+#### LIBERO  ·  _6771 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1698 results_
+#### RoboTwin  ·  _1737 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,20 +192,20 @@ _Model identity = (model, training data); same name on different data is a disti
 | FM policy _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 93.14 | authors |
 | πRL | — | success rate | 90.9 | authors |
 
-#### RoboCasa  ·  _750 results_
+#### RoboCasa  ·  _771 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
 | RoboJEPA | Push | Plan time | 25728.4 | 3rd-party |
 | CompACT | Obstacle | Plan time | 8424.0 | 3rd-party |
 | Always train | Composite-Unseen | GPU minutes (training) | 3411.0 | authors |
+| OpenWAM | — | TFLOPs per episode | 1690.6 | 3rd-party |
+| Cosmos Policy | — | TFLOPs per episode | 1012.1 | 3rd-party |
+| OpenWAM | — | latency per action chunk | 788.2 | 3rd-party |
+| Official cache _(OpenWAM)_ | — | TFLOPs per episode | 693.1 | 3rd-party |
 | Joint-WAM _(RoboCasa)_ | — | inference latency | 593.1 | authors |
 | ProbeShare _(DROID and RoboCasa)_ | Obstacle | Plan time | 569.0 | authors |
-| LAWA _(RoboCasa + egocentric videos)_ | — | inference latency | 338.5 | authors |
-| Fast-WAM _(RoboCasa)_ | — | inference latency | 196.5 | authors |
-| Axiom-0 _(pretrain_human300)_ | — | mean generation latency | 135.55 | authors |
-| Xiaomi-Robotics-1 | — | mean generation latency | 133.25 | authors |
-| Cosmos Policy _(Cosmos Policy pretrained checkpoint (evaluated on RoboCasa))_ | direct policy, paired bug vs render-fixed | successes (count) | 105.0 | authors |
+| Cosmos Policy | — | latency per action chunk | 479.1 | 3rd-party |
 
 #### Open-X / RT  ·  _137 results_
 
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
-#### VBench  ·  _2002 results_
+#### VBench  ·  _2025 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -538,6 +538,12 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots) — _IEEE Spectrum_
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — _Hugging Face - Blog_
+- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) — _Hugging Face - Blog_
+- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) — _Hugging Face - Blog_
+- [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) — _Hugging Face - Blog_
+- [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) — _Hugging Face - Blog_
 - [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference) — _Hugging Face - Blog_
 - [The hidden data problem holding back physical AI](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/) — _The Robot Report_
 - [Why cataract surgery is an eye-opening challenge for robots](https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/) — _The Robot Report_
@@ -547,12 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [How Hai Robotics doubled its contracted robots in three months](https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/) — _The Robot Report_
 - [Black Forest Labs acquires mimic robotics](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/) — _The Robot Report_
 - [Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/) — _The Robot Report_
-- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — _Hugging Face - Blog_
-- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — _Hugging Face - Blog_
-- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — _Hugging Face - Blog_
-- [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages) — _Hugging Face - Blog_
-- [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) — _Hugging Face - Blog_
-- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) — _Hugging Face - Blog_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
