@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-19 · **Tracked:** 3217 core · 2271 adjacent ·
-885 news · **52090** benchmark rows across **22094** model
+**Last updated:** 2026-12-20 · **Tracked:** 3217 core · 2271 adjacent ·
+885 news · **52523** benchmark rows across **22282** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7050 results_
+#### LIBERO  ·  _7117 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -102,7 +102,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | VLA-0 _(LIBERO-10)_ | — | median end-to-end latency | 6300.0 | authors |
 | ECoT | — | inference latency | 6070.0 | 3rd-party |
 
-#### CALVIN  ·  _295 results_
+#### CALVIN  ·  _298 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1791 results_
+#### RoboTwin  ·  _1830 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _477 results_
+#### SimplerEnv  ·  _479 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -177,7 +177,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | DINO-WM _(Metaworld (JEPA-WMs study))_ | new tasks (all 42 families) | full success | 127.0 | authors |
 | VICX _(Meta-World (drawer-open, reach, basketball))_ | coffee-button | success rate | 100.0 | authors |
 
-#### ManiSkill  ·  _210 results_
+#### ManiSkill  ·  _223 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | anytime success rate | 98.68 | authors |
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 97.44 | authors |
 
-#### RoboCasa  ·  _790 results_
+#### RoboCasa  ·  _809 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Ours (prompt-based) _(takeover records)_ | All | success rate | 78.0 | authors |
 
-#### nuScenes  ·  _641 results_
+#### nuScenes  ·  _644 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -312,22 +312,22 @@ _Model identity = (model, training data); same name on different data is a disti
 | OpenDriveVLA + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 996.0 | authors |
 | R&B-EnCoRe + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 862.0 | authors |
 
-#### PushT  ·  _312 results_
+#### PushT  ·  _318 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
 | LeWM _(offline demonstrations)_ | short-horizon goal reaching | complete-plan latency | 1047.36 | 3rd-party |
+| SmolVLA (default recipe) _(lerobot/pusht (206 demonstrations))_ | — | latency per action chunk | 685.0 | authors |
 | DINO-WM _(PushT (JEPA-WMs study))_ | new episodes | full success | 678.0 | authors |
 | LeWM _(LeWM offline datasets)_ | — | planning time | 669.6 | 3rd-party |
+| Diffusion Policy (pretrained) _(lerobot/diffusion_pusht)_ | — | latency per action chunk | 212.0 | authors |
 | LeWM + CEM | — | eval time | 198.92 | 3rd-party |
 | Teacher (canonical encoding) _(canonical encoding)_ | — | retrieval rank (held-out) | 169.8 | authors |
 | Beam Search (D=4, C=8, BW=4) _(PushT)_ | PushT | average cumulative reward | 103.2 | authors |
 | LeWM + AITS | — | success rate | 100.0 | authors |
 | ResNet-18 behavior-cloning policy _(PushT)_ | — | exact recovery rate (state, actions, image feature) | 100.0 | authors |
-| DA-LeWM | — | success rate | 98.7 | authors |
-| VIS-WM | — | success rate | 98.0 | authors |
 
-#### NAVSIM  ·  _233 results_
+#### NAVSIM  ·  _236 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -432,7 +432,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | π0.5 _(LIBERO)_ | nominal conditions | success rate | 95.6 | authors |
 | 3DThinkVLA (Ours) _(VLA data + 3D reasoning data (co-training))_ | Transparent container placement | success rate | 93.3 | authors |
 
-#### RoboDojo  ·  _184 results_
+#### RoboDojo  ·  _193 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
