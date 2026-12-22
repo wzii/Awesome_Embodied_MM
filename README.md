@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-21 · **Tracked:** 3253 core · 2289 adjacent ·
-888 news · **52977** benchmark rows across **22457** model
+**Last updated:** 2026-12-22 · **Tracked:** 3309 core · 2338 adjacent ·
+888 news · **53360** benchmark rows across **22598** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -73,13 +73,13 @@ variants · **30** authors
 | **7.87** | Self-Improving Video-to-Action Models | 2026-10-16 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.24177) · [pdf](https://arxiv.org/pdf/2610.24177v1) |
 | **7.87** | W2A: Distilling World Priors into Action Models for Real-Time Robotic Control | 2026-11-02 | spd 8 · gen 4 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2611.02600) · [pdf](https://arxiv.org/pdf/2611.02600v1) |
 | **7.87** | Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space | 2026-12-15 | spd 7 · gen 8 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2612.23913) · [pdf](https://arxiv.org/pdf/2612.23913v1) · [code](https://github.com/NVIDIA/Isaac-GR00T) |
+| **7.87** | DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation | 2026-12-21 | spd 8 · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2612.35449) · [pdf](https://arxiv.org/pdf/2612.35449v1) |
 | **7.86** | AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data | 2026-11-02 | spd – · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2611.03815) · [pdf](https://arxiv.org/pdf/2611.03815v1) |
 | **7.85** | RoboJEPA: Scaling Robotic Latent World Models | 2026-10-07 | spd – · gen 8 · spec 6 · cost – | [abs](https://arxiv.org/abs/2610.10515) · [pdf](https://arxiv.org/pdf/2610.10515v1) · [code](https://github.com/facebookresearch/robo_jepa) |
 | **7.85** | On Agentic Manipulation Policies | 2026-11-06 | spd – · gen 9 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.09892) · [pdf](https://arxiv.org/pdf/2611.09892v1) |
 | **7.85** | Cloning Atari Worlds: Learning Games in the Weights | 2026-12-08 | spd – · gen 4 · spec 9 · cost – | [abs](https://arxiv.org/abs/2612.13841) · [pdf](https://arxiv.org/pdf/2612.13841v1) |
 | **7.84** | Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience | 2026-10-19 | spd 7 · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2610.26855) · [pdf](https://arxiv.org/pdf/2610.26855v1) |
 | **7.84** | CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents | 2026-10-29 | spd – · gen 7 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2610.40799) · [pdf](https://arxiv.org/pdf/2610.40799v1) |
-| **7.83** | Deltoris: Enabling Real-time VLA Inference in Embodied AI via Bit-level Sparsity and Speculative Inference | 2026-08-05 | spd 9 · gen – · spec 4 · cost 7 | [abs](https://arxiv.org/abs/2608.04428) · [pdf](https://arxiv.org/pdf/2608.04428v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7142 results_
+#### LIBERO  ·  _7149 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1868 results_
+#### RoboTwin  ·  _1873 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,10 +237,11 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
-#### VBench  ·  _2112 results_
+#### VBench  ·  _2144 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
+| Oracle (upper bound) | — | gap | 2312.4 | authors |
 | Krea-Realtime _(Wan 2.1)_ | — | latency | 1675.0 | 3rd-party |
 | HunyuanVideo (no caching) | 33 prompts from VBench | Latency | 1359.0 | authors |
 | Full | — | Latency | 1075.7 | authors |
@@ -250,9 +251,8 @@ _Model identity = (model, training data); same name on different data is a disti
 | SVDQuant | — | FVD | 638.2 | 3rd-party |
 | RoPeSLR _(OpenVid-1M (subset))_ | — | Latency | 598.3 | authors |
 | ViDiT-Q | — | FVD | 556.9 | 3rd-party |
-| Ours _(SVDQuant calibration prompts (128 prompts, 75% for update, 25% for selection))_ | — | FVD | 535.9 | authors |
 
-#### AgiBot / GENIE  ·  _143 results_
+#### AgiBot / GENIE  ·  _144 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -282,7 +282,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Qwen3.5-4B+SVA | — | success rate | 53.06 | authors |
 | Qwen3.5-27B | — | success rate | 47.22 | 3rd-party |
 
-#### BEHAVIOR  ·  _122 results_
+#### BEHAVIOR  ·  _123 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -312,7 +312,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | OpenDriveVLA + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 996.0 | authors |
 | R&B-EnCoRe + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 862.0 | authors |
 
-#### PushT  ·  _326 results_
+#### PushT  ·  _329 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -462,7 +462,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | QPILOTS-U _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 89.0 | authors |
 | GradPlan _(OGBench play data)_ | cube-single | success rate | 88.9 | authors |
 
-#### TwoRoom  ·  _161 results_
+#### TwoRoom  ·  _162 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
