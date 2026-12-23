@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-22 · **Tracked:** 3309 core · 2338 adjacent ·
-888 news · **53360** benchmark rows across **22598** model
+**Last updated:** 2026-12-23 · **Tracked:** 3341 core · 2369 adjacent ·
+889 news · **53868** benchmark rows across **22745** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -51,6 +51,7 @@ variants · **30** authors
 | **8.12** | MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO? | 2026-09-03 | spd 9 · gen 3 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2609.03715) · [pdf](https://arxiv.org/pdf/2609.03715v1) · [code](https://github.com/k1000dai/MINERVA) |
 | **8.11** | Think at 5 Hz, Act at 20 Hz: Asynchronous Fast-Slow Vision-Language-Action Inference for Closed-Loop Driving | 2026-07-17 | spd 9 · gen 4 · spec 8 · cost 6 | [abs](https://arxiv.org/abs/2607.15621) · [pdf](https://arxiv.org/pdf/2607.15621v1) |
 | **8.1** | CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators | 2026-08-27 | spd – · gen 9 · spec 7 · cost – | [abs](https://arxiv.org/abs/2608.27406) · [pdf](https://arxiv.org/pdf/2608.27406v1) · [code](https://github.com/omni-CLAP/clap) |
+| **8.1** | Parallelizing Flows for One-Pass Action Generation | 2026-12-22 | spd 9 · gen 7 · spec 6 · cost 4 | [abs](https://arxiv.org/abs/2612.37079) · [pdf](https://arxiv.org/pdf/2612.37079v1) |
 | **8.09** | DriftWorld: Fast World Modeling through Drifting | 2026-07-16 | spd 9 · gen 6 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2607.15065) · [pdf](https://arxiv.org/pdf/2607.15065v1) · [code](https://github.com/Susie-Lu/driftworld) |
 | **8.09** | Keep the Future, Drop the Rollout: RIFT for World Action Models | 2026-08-12 | spd 8 · gen 6 · spec 9 · cost 7 | [abs](https://arxiv.org/abs/2608.11521) · [pdf](https://arxiv.org/pdf/2608.11521v1) |
 | **8.09** | Action Jets: Learning the Local Shape of the Action-conditioned Data Manifold | 2026-10-13 | spd 9 · gen 5 · spec 7 · cost 8 | [abs](https://arxiv.org/abs/2610.19007) · [pdf](https://arxiv.org/pdf/2610.19007v1) |
@@ -79,7 +80,6 @@ variants · **30** authors
 | **7.85** | On Agentic Manipulation Policies | 2026-11-06 | spd – · gen 9 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.09892) · [pdf](https://arxiv.org/pdf/2611.09892v1) |
 | **7.85** | Cloning Atari Worlds: Learning Games in the Weights | 2026-12-08 | spd – · gen 4 · spec 9 · cost – | [abs](https://arxiv.org/abs/2612.13841) · [pdf](https://arxiv.org/pdf/2612.13841v1) |
 | **7.84** | Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience | 2026-10-19 | spd 7 · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2610.26855) · [pdf](https://arxiv.org/pdf/2610.26855v1) |
-| **7.84** | CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents | 2026-10-29 | spd – · gen 7 · spec 8 · cost 7 | [abs](https://arxiv.org/abs/2610.40799) · [pdf](https://arxiv.org/pdf/2610.40799v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7149 results_
+#### LIBERO  ·  _7184 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1873 results_
+#### RoboTwin  ·  _1879 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
 | GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
-#### VBench  ·  _2144 results_
+#### VBench  ·  _2190 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -538,6 +538,7 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [The Top 5 Robotics Stories of 2026](https://spectrum.ieee.org/top-robots-stories-2026) — _IEEE Spectrum_
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — _Hugging Face - Blog_
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — _Hugging Face - Blog_
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — _Hugging Face - Blog_
@@ -552,7 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [Intel’s VP of robotics on how physical AI can move from demos to deployments](https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/) — _The Robot Report_
 - [How to win your first customers in robotics](https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/) — _The Robot Report_
 - [The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) — _The Robot Report_
-- [Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT](https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/) — _The Robot Report_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
