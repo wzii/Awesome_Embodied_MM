@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-24 · **Tracked:** 3365 core · 2388 adjacent ·
-890 news · **54201** benchmark rows across **22854** model
+**Last updated:** 2026-12-25 · **Tracked:** 3393 core · 2405 adjacent ·
+890 news · **54501** benchmark rows across **23005** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -45,6 +45,7 @@ variants · **30** authors
 | **8.17** | Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies | 2026-12-12 | spd 9 · gen 7 · spec 7 · cost 9 | [abs](https://arxiv.org/abs/2612.19947) · [pdf](https://arxiv.org/pdf/2612.19947v1) |
 | **8.17** | DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising | 2026-12-17 | spd 9 · gen 5 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2612.29037) · [pdf](https://arxiv.org/pdf/2612.29037v1) |
 | **8.17** | Masked Video-Action Prediction | 2026-12-18 | spd 8 · gen 5 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2612.29977) · [pdf](https://arxiv.org/pdf/2612.29977v1) · [code](https://github.com/Zihan-Zoe/VA-Joint-Predictor) |
+| **8.16** | SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining | 2026-12-23 | spd 9 · gen 5 · spec 7 · cost 7 | [abs](https://arxiv.org/abs/2612.39884) · [pdf](https://arxiv.org/pdf/2612.39884v1) · [code](https://github.com/Anyverse-Dynamics/Phoenix-MWA) |
 | **8.15** | Kinematic MeanFlow: One-Step Action Generation Policy for Robotic Foundation Models | 2026-10-01 | spd 9 · gen 6 · spec 7 · cost 7 | [abs](https://arxiv.org/abs/2610.00864) · [pdf](https://arxiv.org/pdf/2610.00864v1) · [code](https://github.com/IntelChina-AI/K-MF) |
 | **8.15** | Let LiDAR Decide Where to Look: Geometry-Measured Token Selection for Efficient Sparse Latent World Models | 2026-10-29 | spd 6 · gen 3 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2610.40935) · [pdf](https://arxiv.org/pdf/2610.40935v1) |
 | **8.12** | TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM | 2026-07-29 | spd 9 · gen 3 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2607.27205) · [pdf](https://arxiv.org/pdf/2607.27205v1) · [code](https://github.com/H-EmbodVis/TurboVLA) |
@@ -70,6 +71,7 @@ variants · **30** authors
 | **7.91** | LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation | 2026-12-04 | spd 9 · gen 3 · spec 7 · cost 9 | [abs](https://arxiv.org/abs/2612.07734) · [pdf](https://arxiv.org/pdf/2612.07734v1) · [code](https://github.com/aitu-tech/LiteVA) |
 | **7.91** | Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot | 2026-12-06 | spd 9 · gen 3 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2612.09601) · [pdf](https://arxiv.org/pdf/2612.09601v1) · [code](https://github.com/Huy-Quang-Dao/instantTrack) |
 | **7.91** | STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs | 2026-12-15 | spd 8 · gen 2 · spec 8 · cost 9 | [abs](https://arxiv.org/abs/2612.23995) · [pdf](https://arxiv.org/pdf/2612.23995v1) |
+| **7.91** | PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models | 2026-12-24 | spd 9 · gen 3 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2612.41052) · [pdf](https://arxiv.org/pdf/2612.41052v1) |
 | **7.87** | Reinforced Planning with Latent World Models | 2026-08-19 | spd 8 · gen 6 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2608.18669) · [pdf](https://arxiv.org/pdf/2608.18669v1) |
 | **7.87** | RealtimeWAM: One-Step Asynchronous World Action Models | 2026-10-05 | spd 8 · gen 6 · spec 8 · cost 8 | [abs](https://arxiv.org/abs/2610.06617) · [pdf](https://arxiv.org/pdf/2610.06617v1) · [code](https://github.com/ModelTC/LightX2V) |
 | **7.87** | Self-Improving Video-to-Action Models | 2026-10-16 | spd – · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2610.24177) · [pdf](https://arxiv.org/pdf/2610.24177v1) |
@@ -78,8 +80,6 @@ variants · **30** authors
 | **7.87** | DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation | 2026-12-21 | spd 8 · gen 8 · spec 8 · cost – | [abs](https://arxiv.org/abs/2612.35449) · [pdf](https://arxiv.org/pdf/2612.35449v1) |
 | **7.86** | AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data | 2026-11-02 | spd – · gen 8 · spec 7 · cost – | [abs](https://arxiv.org/abs/2611.03815) · [pdf](https://arxiv.org/pdf/2611.03815v1) |
 | **7.85** | RoboJEPA: Scaling Robotic Latent World Models | 2026-10-07 | spd – · gen 8 · spec 6 · cost – | [abs](https://arxiv.org/abs/2610.10515) · [pdf](https://arxiv.org/pdf/2610.10515v1) · [code](https://github.com/facebookresearch/robo_jepa) |
-| **7.85** | On Agentic Manipulation Policies | 2026-11-06 | spd – · gen 9 · spec 8 · cost – | [abs](https://arxiv.org/abs/2611.09892) · [pdf](https://arxiv.org/pdf/2611.09892v1) |
-| **7.85** | Cloning Atari Worlds: Learning Games in the Weights | 2026-12-08 | spd – · gen 4 · spec 9 · cost – | [abs](https://arxiv.org/abs/2612.13841) · [pdf](https://arxiv.org/pdf/2612.13841v1) |
 
 ## 📊 Benchmark Leaderboard
 _Model identity = (name, training dataset); the same name on different data is a distinct row.
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7197 results_
+#### LIBERO  ·  _7235 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1879 results_
+#### RoboTwin  ·  _1889 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -147,7 +147,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | H-VLA _(FractalData (fine-tuned))_ | Google Robot (VM), Drawer+Apple | success rate | 98.0 | authors |
 | OpenVLA-7b | Pick up | failure rate (FR) | 97.5 | authors |
 
-#### RLBench  ·  _123 results_
+#### RLBench  ·  _127 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | BridgeVLA _(RLBench)_ | — | average success rate | 88.2 | 3rd-party |
 | LaST0.5 _(14k hours of heterogeneous robotic data)_ | — | success rate | 88.0 | authors |
 
-#### Meta-World  ·  _297 results_
+#### Meta-World  ·  _298 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | anytime success rate | 98.68 | authors |
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 97.44 | authors |
 
-#### RoboCasa  ·  _839 results_
+#### RoboCasa  ·  _862 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -387,7 +387,22 @@ _Model identity = (model, training data); same name on different data is a disti
 | CoPhy _(NAVSIM v1+v2)_ | — | C | 100.0 | authors |
 | PGSD (FCRS) _(NAVSIM v1 navtrain)_ | — | Comf. | 100.0 | authors |
 
-#### Real-world  ·  _206 results_
+#### RoboDojo  ·  _218 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| GPT-6 Astra (GAP Direct) | — | CPS | 110.8271 | 3rd-party |
+| FastHarness | Bottle disposal | success rate | 100.0 | authors |
+| GPT-as-Policy | Fold clothes | success rate | 100.0 | 3rd-party |
+| ResWAM _(RoboDojo)_ | — | latency | 99.7 | authors |
+| Streaming-history _(RoboDojo)_ | Cover Blocks | success rate | 98.0 | authors |
+| FastHarness | — | mean success rate | 97.19 | authors |
+| AMP1 (Opus 5.5) | — | success rate | 84.1 | authors |
+| RoboIntervene-Base Monitor | intervention judgment (held-out test) | F1 | 81.9 | authors |
+| GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
+| ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
+
+#### Real-world  ·  _209 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -431,21 +446,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
 | SimpleMemVLA | — | success rate | 88.3 | authors |
 | LTM-pi (CD-LAM) _(RoboMME-10x)_ | — | success rate | 87.5 | authors |
-
-#### RoboDojo  ·  _193 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| GPT-6 Astra (GAP Direct) | — | CPS | 110.8271 | 3rd-party |
-| FastHarness | Bottle disposal | success rate | 100.0 | authors |
-| GPT-as-Policy | Fold clothes | success rate | 100.0 | 3rd-party |
-| ResWAM _(RoboDojo)_ | — | latency | 99.7 | authors |
-| Streaming-history _(RoboDojo)_ | Cover Blocks | success rate | 98.0 | authors |
-| FastHarness | — | mean success rate | 97.19 | authors |
-| AMP1 (Opus 5.5) | — | success rate | 84.1 | authors |
-| RoboIntervene-Base Monitor | intervention judgment (held-out test) | F1 | 81.9 | authors |
-| GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
-| ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
 
 #### OGBench  ·  _177 results_
 
