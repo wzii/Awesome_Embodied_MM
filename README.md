@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-26 · **Tracked:** 3393 core · 2405 adjacent ·
-891 news · **54971** benchmark rows across **23176** model
+**Last updated:** 2026-12-27 · **Tracked:** 3393 core · 2405 adjacent ·
+891 news · **55414** benchmark rows across **23411** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7309 results_
+#### LIBERO  ·  _7378 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1919 results_
+#### RoboTwin  ·  _1936 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _479 results_
+#### SimplerEnv  ·  _480 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -147,7 +147,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | H-VLA _(FractalData (fine-tuned))_ | Google Robot (VM), Drawer+Apple | success rate | 98.0 | authors |
 | OpenVLA-7b | Pick up | failure rate (FR) | 97.5 | authors |
 
-#### RLBench  ·  _127 results_
+#### RLBench  ·  _132 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | BridgeVLA _(RLBench)_ | — | average success rate | 88.2 | 3rd-party |
 | LaST0.5 _(14k hours of heterogeneous robotic data)_ | — | success rate | 88.0 | authors |
 
-#### Meta-World  ·  _306 results_
+#### Meta-World  ·  _308 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -177,7 +177,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | DINO-WM _(Metaworld (JEPA-WMs study))_ | new tasks (all 42 families) | full success | 127.0 | authors |
 | VICX _(Meta-World (drawer-open, reach, basketball))_ | coffee-button | success rate | 100.0 | authors |
 
-#### ManiSkill  ·  _234 results_
+#### ManiSkill  ·  _240 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | anytime success rate | 98.68 | authors |
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 97.44 | authors |
 
-#### RoboCasa  ·  _872 results_
+#### RoboCasa  ·  _880 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -222,11 +222,13 @@ _Model identity = (model, training data); same name on different data is a disti
 | PointAction _(BridgeData V2 + DROID (filtered ~75K clips))_ | 300 held-out trajectories | FVD | 320.0 | authors |
 | SD-VAE _(RT-1)_ | — | FVD | 120.4 | authors |
 
-#### ALFWorld  ·  _74 results_
+#### ALFWorld  ·  _80 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
+| GRPO+OSCP (Qwen3-8B) _(ALFWorld)_ | — | overall success rate | 97.5 | authors |
 | CONMAN _(ALFWorld trajectories)_ | ALFWorld-A | TSR@50 | 95.8 | authors |
+| GiGPO+OSCP (Qwen2.5-7B-Instruct) _(ALFWorld)_ | — | overall success rate | 92.5 | authors |
 | GIGPO w/ PaW _(on-policy RL rollouts)_ | — | success rate | 90.4 | authors |
 | Online WMSFT _(ALFWorld)_ | — | success rate | 90.4 | authors |
 | KnOTS(V) _(ALFWorld)_ | — | success rate | 87.8 | authors |
@@ -234,8 +236,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | GRPO-COIN _(ALFWorld)_ | — | pass@64 | 87.23 | authors |
 | WMRL->PRL _(ALFWorld)_ | — | success rate | 87.0 | authors |
 | PRL _(ALFWorld)_ | — | success rate | 84.6 | authors |
-| GRPO-GT _(ALFWorld)_ | — | pass@64 | 83.94 | authors |
-| GRPO-MIS _(ALFWorld)_ | — | pass@64 | 83.21 | authors |
 
 #### VBench  ·  _2190 results_
 
@@ -267,7 +267,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Reward as an Agent | — | Overall Accuracy | 91.0 | authors |
 | PAIWorld _(AgiBot-World, RoboMIND, Galaxea, RoboTwin, RoboCOIN (2.5M clips))_ | — | Scene Consistency | 90.41 | authors |
 
-#### Habitat  ·  _51 results_
+#### Habitat  ·  _56 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -276,11 +276,11 @@ _Model identity = (model, training data); same name on different data is a disti
 | GEN3C | sparse views-to-video | FVD | 511.039 | 3rd-party |
 | Pantheon360 _(360-1M (filtered))_ | sparse views-to-video | FVD | 450.696 | authors |
 | multiple (LLaVA-1.6, GPT-4V, Gemini-1.5-Pro, InternVL2, OpenVLA) | — | success rate relative to oracle | 94.2 | authors |
+| StED-R3 _(EmbodiedBench)_ | Long Horizon | success rate | 66.7 | authors |
 | Qwen3.5-27B+SVA | — | success rate | 64.17 | authors |
 | Qwen3.5-9B+SVA | — | success rate | 57.22 | authors |
+| Qwen3.5-27B | — | success rate | 55.9 | authors |
 | GPT-4o | — | success rate | 55.83 | authors |
-| Qwen3.5-4B+SVA | — | success rate | 53.06 | authors |
-| Qwen3.5-27B | — | success rate | 47.22 | 3rd-party |
 
 #### BEHAVIOR  ·  _123 results_
 
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Ours (prompt-based) _(takeover records)_ | All | success rate | 78.0 | authors |
 
-#### nuScenes  ·  _644 results_
+#### nuScenes  ·  _646 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -342,7 +342,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | ReTranDrive _(NAVSIM navtrain)_ | — | NC | 99.1 | authors |
 | ReTranDrive _(NAVSIM navtrain)_ | — | DAC | 99.0 | authors |
 
-#### Bench2Drive  ·  _226 results_
+#### Bench2Drive  ·  _228 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -372,6 +372,21 @@ _Model identity = (model, training data); same name on different data is a disti
 | MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
 
+#### RoboMME  ·  _225 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| LATCH-VLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 95.0 | authors |
+| Three-tier Astra | Permanence | success rate | 94.0 | authors |
+| SimpleMemVLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 93.75 | 3rd-party |
+| Human | — | success rate | 90.5 | 3rd-party |
+| Human Performance | — | average success rate | 90.5 | 3rd-party |
+| Human Performance | — | success rate | 90.5 | 3rd-party |
+| X-Harness | — | success rate | 89.7 | authors |
+| TacitVLA | Counting | success rate | 89.5 | authors |
+| SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
+| SimpleMemVLA | — | success rate | 88.3 | authors |
+
 #### RoboDojo  ·  _222 results_
 
 | Model (training data) | Task | Metric | Value | Source |
@@ -387,7 +402,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
 | ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
 
-#### NAVSIM v1  ·  _219 results_
+#### NAVSIM v1  ·  _221 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -432,22 +447,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
 | F-JEPA | — | success rate | 96.0 | authors |
 
-#### RoboMME  ·  _201 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| LATCH-VLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 95.0 | authors |
-| Three-tier Astra | Permanence | success rate | 94.0 | authors |
-| SimpleMemVLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 93.75 | 3rd-party |
-| Human | — | success rate | 90.5 | 3rd-party |
-| Human Performance | — | average success rate | 90.5 | 3rd-party |
-| X-Harness | — | success rate | 89.7 | authors |
-| TacitVLA | Counting | success rate | 89.5 | authors |
-| SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
-| SimpleMemVLA | — | success rate | 88.3 | authors |
-| LTM-pi (CD-LAM) _(RoboMME-10x)_ | — | success rate | 87.5 | authors |
-
-#### OGBench  ·  _177 results_
+#### OGBench  ·  _182 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
