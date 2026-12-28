@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-27 · **Tracked:** 3393 core · 2405 adjacent ·
-891 news · **55414** benchmark rows across **23411** model
+**Last updated:** 2026-12-28 · **Tracked:** 3393 core · 2405 adjacent ·
+896 news · **55678** benchmark rows across **23521** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7378 results_
+#### LIBERO  ·  _7446 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1936 results_
+#### RoboTwin  ·  _1953 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _480 results_
+#### SimplerEnv  ·  _485 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | BridgeVLA _(RLBench)_ | — | average success rate | 88.2 | 3rd-party |
 | LaST0.5 _(14k hours of heterogeneous robotic data)_ | — | success rate | 88.0 | authors |
 
-#### Meta-World  ·  _308 results_
+#### Meta-World  ·  _309 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -177,7 +177,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | DINO-WM _(Metaworld (JEPA-WMs study))_ | new tasks (all 42 families) | full success | 127.0 | authors |
 | VICX _(Meta-World (drawer-open, reach, basketball))_ | coffee-button | success rate | 100.0 | authors |
 
-#### ManiSkill  ·  _240 results_
+#### ManiSkill  ·  _247 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | anytime success rate | 98.68 | authors |
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 97.44 | authors |
 
-#### RoboCasa  ·  _880 results_
+#### RoboCasa  ·  _898 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Ours (prompt-based) _(takeover records)_ | All | success rate | 78.0 | authors |
 
-#### nuScenes  ·  _646 results_
+#### nuScenes  ·  _657 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -342,7 +342,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | ReTranDrive _(NAVSIM navtrain)_ | — | NC | 99.1 | authors |
 | ReTranDrive _(NAVSIM navtrain)_ | — | DAC | 99.0 | authors |
 
-#### Bench2Drive  ·  _228 results_
+#### Bench2Drive  ·  _230 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -387,7 +387,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
 | SimpleMemVLA | — | success rate | 88.3 | authors |
 
-#### RoboDojo  ·  _222 results_
+#### RoboDojo  ·  _224 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -538,21 +538,21 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [10 most popular robotics stories of 2026](https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/) — _The Robot Report_
 - [Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026) — _IEEE Spectrum_
 - [Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot) — _IEEE Spectrum_
 - [The Top 5 Robotics Stories of 2026](https://spectrum.ieee.org/top-robots-stories-2026) — _IEEE Spectrum_
+- [Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot](https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/) — _The Robot Report_
+- [Why scaling robotics in 2027 requires more than AI](https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/) — _The Robot Report_
+- [Five Pillars of Successful Robotics Adoption](https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/) — _The Robot Report_
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — _Hugging Face - Blog_
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — _Hugging Face - Blog_
+- [The 2026 robotics year in review](https://www.therobotreport.com/the-2026-robotics-year-in-review/) — _The Robot Report_
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — _Hugging Face - Blog_
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) — _Hugging Face - Blog_
 - [Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) — _The Robot Report_
 - [Video Friday: All Terrain Quadruped Rocks Arms](https://spectrum.ieee.org/video-friday-quadruped-robot-arms) — _IEEE Spectrum_
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) — _Hugging Face - Blog_
-- [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) — _Hugging Face - Blog_
-- [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) — _Hugging Face - Blog_
-- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — _Hugging Face - Blog_
-- [CreateMe wants to use robots to change how we make clothes, starting with T-shirts](https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/) — _The Robot Report_
-- [Intel’s VP of robotics on how physical AI can move from demos to deployments](https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/) — _The Robot Report_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
