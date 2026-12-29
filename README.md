@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-28 · **Tracked:** 3393 core · 2405 adjacent ·
-896 news · **55678** benchmark rows across **23521** model
+**Last updated:** 2026-12-29 · **Tracked:** 3445 core · 2444 adjacent ·
+896 news · **56078** benchmark rows across **23652** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7446 results_
+#### LIBERO  ·  _7457 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1953 results_
+#### RoboTwin  ·  _1956 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | WMRL->PRL _(ALFWorld)_ | — | success rate | 87.0 | authors |
 | PRL _(ALFWorld)_ | — | success rate | 84.6 | authors |
 
-#### VBench  ·  _2190 results_
+#### VBench  ·  _2218 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Ours (prompt-based) _(takeover records)_ | All | success rate | 78.0 | authors |
 
-#### nuScenes  ·  _657 results_
+#### nuScenes  ·  _665 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -305,14 +305,14 @@ _Model identity = (model, training data); same name on different data is a disti
 | SparseWorld-S _(nuScenes)_ | Inference memory | Inference Memory (IM) | 4397.0 | authors |
 | FreeVS | midpoint (α=0.5) | FVMD | 4216.99 | 3rd-party |
 | SymRegFlow (joint-generated) _(nuScenes)_ | midpoint (α=0.5) | FVMD | 2519.17 | authors |
+| Unified ControlNet _(nuScenes)_ | — | additional parameters | 2468.2 | authors |
 | R&B-EnCoRe (trajectory-only) _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 2349.0 | 3rd-party |
 | R&B-EnCoRe (trajectory-only) _(nuScenes)_ | open-loop planning | Decoding Latency (ms) | 2275.0 | 3rd-party |
 | OpenDriveVLA _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 1640.0 | 3rd-party |
 | OpenDriveVLA _(nuScenes)_ | open-loop planning | Decoding Latency (ms) | 1194.0 | 3rd-party |
 | OpenDriveVLA + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 996.0 | authors |
-| R&B-EnCoRe + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 862.0 | authors |
 
-#### PushT  ·  _344 results_
+#### PushT  ·  _351 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -357,7 +357,22 @@ _Model identity = (model, training data); same name on different data is a disti
 | AutoVLA _(Bench2Drive)_ | closed-loop driving | Efficiency | 146.93 | 3rd-party |
 | UniAD-Base _(Bench2Drive)_ | closed-loop driving | Efficiency | 129.21 | 3rd-party |
 
-#### DROID  ·  _225 results_
+#### RoboMME  ·  _230 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| LATCH-VLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 95.0 | authors |
+| Three-tier Astra | Permanence | success rate | 94.0 | authors |
+| SimpleMemVLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 93.75 | 3rd-party |
+| Human | — | success rate | 90.5 | 3rd-party |
+| Human Performance | — | average success rate | 90.5 | 3rd-party |
+| Human Performance | — | success rate | 90.5 | 3rd-party |
+| PR-deadline | — | success@1300 | 90.0 | authors |
+| PR-deadline | — | success@4000 | 90.0 | authors |
+| X-Harness | — | success rate | 89.7 | authors |
+| TacitVLA | Counting | success rate | 89.5 | authors |
+
+#### DROID  ·  _226 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -371,21 +386,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | MiniWorld-3B _(DROID)_ | — | Trajectory Accuracy improvement | 249.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
-
-#### RoboMME  ·  _225 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| LATCH-VLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 95.0 | authors |
-| Three-tier Astra | Permanence | success rate | 94.0 | authors |
-| SimpleMemVLA _(RoboMME TRAIN)_ | Object Permanence | success rate | 93.75 | 3rd-party |
-| Human | — | success rate | 90.5 | 3rd-party |
-| Human Performance | — | average success rate | 90.5 | 3rd-party |
-| Human Performance | — | success rate | 90.5 | 3rd-party |
-| X-Harness | — | success rate | 89.7 | authors |
-| TacitVLA | Counting | success rate | 89.5 | authors |
-| SimpleMemVLA _(RoboMME)_ | — | success rate | 88.3 | authors |
-| SimpleMemVLA | — | success rate | 88.3 | authors |
 
 #### RoboDojo  ·  _224 results_
 
@@ -432,7 +432,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | π0.5 _(LIBERO)_ | nominal conditions | success rate | 95.6 | authors |
 | 3DThinkVLA (Ours) _(VLA data + 3D reasoning data (co-training))_ | Transparent container placement | success rate | 93.3 | authors |
 
-#### Push-T  ·  _202 results_
+#### Push-T  ·  _207 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
