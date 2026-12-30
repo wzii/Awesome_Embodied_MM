@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-29 · **Tracked:** 3445 core · 2444 adjacent ·
-896 news · **56078** benchmark rows across **23652** model
+**Last updated:** 2026-12-30 · **Tracked:** 3477 core · 2464 adjacent ·
+898 news · **56432** benchmark rows across **23789** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7457 results_
+#### LIBERO  ·  _7510 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1956 results_
+#### RoboTwin  ·  _1962 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -177,7 +177,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | DINO-WM _(Metaworld (JEPA-WMs study))_ | new tasks (all 42 families) | full success | 127.0 | authors |
 | VICX _(Meta-World (drawer-open, reach, basketball))_ | coffee-button | success rate | 100.0 | authors |
 
-#### ManiSkill  ·  _247 results_
+#### ManiSkill  ·  _248 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | anytime success rate | 98.68 | authors |
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 97.44 | authors |
 
-#### RoboCasa  ·  _898 results_
+#### RoboCasa  ·  _905 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | WMRL->PRL _(ALFWorld)_ | — | success rate | 87.0 | authors |
 | PRL _(ALFWorld)_ | — | success rate | 84.6 | authors |
 
-#### VBench  ·  _2218 results_
+#### VBench  ·  _2232 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -247,10 +247,10 @@ _Model identity = (model, training data); same name on different data is a disti
 | Full | — | Latency | 1075.7 | authors |
 | Wan2.1-14B | — | latency | 948.0 | authors |
 | Self-Forcing _(Wan 2.1)_ | — | latency | 717.0 | 3rd-party |
+| Spark _(Wan2.2 T2V A14B)_ | human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell) | MSE | 663.62 | 3rd-party |
 | CausVid _(Wan 2.1)_ | — | latency | 662.0 | 3rd-party |
 | SVDQuant | — | FVD | 638.2 | 3rd-party |
 | RoPeSLR _(OpenVid-1M (subset))_ | — | Latency | 598.3 | authors |
-| ViDiT-Q | — | FVD | 556.9 | 3rd-party |
 
 #### AgiBot / GENIE  ·  _144 results_
 
@@ -297,7 +297,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Ours (prompt-based) _(takeover records)_ | All | success rate | 78.0 | authors |
 
-#### nuScenes  ·  _665 results_
+#### nuScenes  ·  _672 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -342,7 +342,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | ReTranDrive _(NAVSIM navtrain)_ | — | NC | 99.1 | authors |
 | ReTranDrive _(NAVSIM navtrain)_ | — | DAC | 99.0 | authors |
 
-#### Bench2Drive  ·  _230 results_
+#### Bench2Drive  ·  _231 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -372,6 +372,21 @@ _Model identity = (model, training data); same name on different data is a disti
 | X-Harness | — | success rate | 89.7 | authors |
 | TacitVLA | Counting | success rate | 89.5 | authors |
 
+#### RoboDojo  ·  _228 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| GPT-6 Astra (GAP Direct) | — | CPS | 110.8271 | 3rd-party |
+| FastHarness | Bottle disposal | success rate | 100.0 | authors |
+| GPT-as-Policy | Fold clothes | success rate | 100.0 | 3rd-party |
+| ResWAM _(RoboDojo)_ | — | latency | 99.7 | authors |
+| Streaming-history _(RoboDojo)_ | Cover Blocks | success rate | 98.0 | authors |
+| FastHarness | — | mean success rate | 97.19 | authors |
+| AMP1 (Opus 5.5) | — | success rate | 84.1 | authors |
+| RoboIntervene-Base Monitor | intervention judgment (held-out test) | F1 | 81.9 | authors |
+| GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
+| ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
+
 #### DROID  ·  _226 results_
 
 | Model (training data) | Task | Metric | Value | Source |
@@ -386,21 +401,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | MiniWorld-3B _(DROID)_ | — | Trajectory Accuracy improvement | 249.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
-
-#### RoboDojo  ·  _224 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| GPT-6 Astra (GAP Direct) | — | CPS | 110.8271 | 3rd-party |
-| FastHarness | Bottle disposal | success rate | 100.0 | authors |
-| GPT-as-Policy | Fold clothes | success rate | 100.0 | 3rd-party |
-| ResWAM _(RoboDojo)_ | — | latency | 99.7 | authors |
-| Streaming-history _(RoboDojo)_ | Cover Blocks | success rate | 98.0 | authors |
-| FastHarness | — | mean success rate | 97.19 | authors |
-| AMP1 (Opus 5.5) | — | success rate | 84.1 | authors |
-| RoboIntervene-Base Monitor | intervention judgment (held-out test) | F1 | 81.9 | authors |
-| GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
-| ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
 
 #### NAVSIM v1  ·  _221 results_
 
@@ -417,7 +417,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | CoPhy _(NAVSIM v1+v2)_ | — | C | 100.0 | authors |
 | PGSD (FCRS) _(NAVSIM v1 navtrain)_ | — | Comf. | 100.0 | authors |
 
-#### Real-world  ·  _209 results_
+#### Real-world  ·  _215 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -428,9 +428,9 @@ _Model identity = (model, training data); same name on different data is a disti
 | OASIS | Goal | success rate | 98.6 | authors |
 | SGMR _(LIBERO)_ | nominal conditions | success rate | 97.8 | authors |
 | MambaAct | Nut Pouring | final success rate | 96.9 | authors |
+| DEPO _(50 demonstrations per task (SFT) + RL on OOD environment)_ | dishrack | success rate | 96.7 | authors |
 | InSight _(50 human pick-and-place demonstrations + 20 successful pour primitives)_ | pour beans into bowl | success rate | 96.0 | authors |
 | π0.5 _(LIBERO)_ | nominal conditions | success rate | 95.6 | authors |
-| 3DThinkVLA (Ours) _(VLA data + 3D reasoning data (co-training))_ | Transparent container placement | success rate | 93.3 | authors |
 
 #### Push-T  ·  _207 results_
 
@@ -538,6 +538,8 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI](https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/) — _The Robot Report_
+- [10 robotics funding deals worth more than $1B in 2026](https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/) — _The Robot Report_
 - [10 most popular robotics stories of 2026](https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/) — _The Robot Report_
 - [Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026) — _IEEE Spectrum_
 - [Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot) — _IEEE Spectrum_
@@ -551,8 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — _Hugging Face - Blog_
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) — _Hugging Face - Blog_
 - [Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) — _The Robot Report_
-- [Video Friday: All Terrain Quadruped Rocks Arms](https://spectrum.ieee.org/video-friday-quadruped-robot-arms) — _IEEE Spectrum_
-- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) — _Hugging Face - Blog_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._

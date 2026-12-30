@@ -48,6 +48,7 @@ topreward-unknown,TOPReward,,10-task benchmark,Overall (S1+S2),held-out demos,MS
 w-o-mg-10-task-benchmark-s1-s2,w/o MG,10-task benchmark (S1+S2),10-task benchmark,Overall (S1+S2),held-out demos,MSE,0.026,,,,,,arxiv:2606.10305,1,ablation,2026-06-10
 w-o-se-10-task-benchmark-s1-s2,w/o SE,10-task benchmark (S1+S2),10-task benchmark,Overall (S1+S2),held-out demos,MSE,0.034,,,,,,arxiv:2606.10305,1,ablation,2026-06-10
 worldmove-unknown,WorldMove,,100 Gb fabric transfer,,,checksum-verified throughput (min),92.1,,Gb/s,,,100 Gb fabric,arxiv:2607.10389,1,range 92.1–94.8 Gb/s,2026-07-14
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,100 target utterances (10 domains),,,Fidelity,98.62,,,,,,arxiv:2612.45409,1,Teacher forcing model with 50 denoising steps,2026-12-30
 base-student-qwen3-5-9b-unknown,Base student (Qwen3.5-9B),,100 videos with human-verified reference issues,,,F1,17.59,,,,,,arxiv:2612.03782,0,,2026-12-03
 direv-moviebench,DiRev,MovieBench,100 videos with human-verified reference issues,,,F1,57.39,,,,,,arxiv:2612.03782,1,,2026-12-03
 gemini-3-5-flash-unknown,Gemini-3.5-Flash,,100 videos with human-verified reference issues,,,F1,54.7,,,,,,arxiv:2612.03782,0,,2026-12-03
@@ -405,6 +406,11 @@ shared-unknown,Shared,,32 multi-reference cases,,,DINO temporal similarity,0.914
 skyreels-v3-unknown,SkyReels-V3,,32 multi-reference cases,,,DINO temporal similarity,0.842,,,,,,arxiv:2611.14307,1,,2026-11-11
 taomate-r1-unknown,TaoMate-R1,,32 multi-reference cases,,,DINO temporal similarity,0.934,,,,,,arxiv:2611.14307,1,,2026-11-11
 vace-unknown,VACE,,32 multi-reference cases,,,DINO temporal similarity,0.893,,,,,,arxiv:2611.14307,1,,2026-11-11
+evoworld-unknown,EvoWorld,,360-1M (driving scenes),,full-view,RotErr,7.22,,,,,,arxiv:2612.46997,0,camera trajectory accuracy,2026-12-30
+omniroam-unknown,OmniRoam,,360-1M (driving scenes),,full-view,RotErr,2.64,,,,,,arxiv:2612.46997,0,camera trajectory accuracy,2026-12-30
+pwp-360-1m-curated-general-domain-argoverse-2-waymo-perception-waymo-e2e,PwP,"360-1M (curated general-domain) + Argoverse 2, Waymo Perception, Waymo E2E",360-1M (driving scenes),,full-view,PSNR,17.22,,,,,,arxiv:2612.46997,1,,2026-12-30
+pwp-360-1m-curated-general-domain-argoverse-2-waymo-perception-waymo-e2e,PwP,"360-1M (curated general-domain) + Argoverse 2, Waymo Perception, Waymo E2E",360-1M (driving scenes),,full-view,RotErr,1.01,,,,,,arxiv:2612.46997,1,"camera trajectory accuracy, lower is better",2026-12-30
+pwp-360-1m-curated-general-domain-argoverse-2-waymo-perception-waymo-e2e,PwP,"360-1M (curated general-domain) + Argoverse 2, Waymo Perception, Waymo E2E",360-1M (general scenes),,full-view,PSNR,16.23,,,,,,arxiv:2612.46997,1,,2026-12-30
 0-5-w-ft-360uav-etrack,π0.5 (w/ ft),360UAV-ETrack,360UAV-ETrack,Overall Both Tasks,,ATFnorm (normalized average tracking frames),25.68,19.56,decisions/s,,,H100 GPU,arxiv:2611.33934,1,Online closed-loop; from Table 2,2026-12-06
 0-5-w-ft-360uav-etrack,π0.5 (w/ ft),360UAV-ETrack,360UAV-ETrack,Overall Both Tasks,,SRon (online success rate),6.67,,,,,H100 GPU,arxiv:2611.33934,1,Online closed-loop; from Table 2,2026-12-06
 0-w-ft-360uav-etrack,π0 (w/ ft),360UAV-ETrack,360UAV-ETrack,Overall Both Tasks,,ATFnorm (normalized average tracking frames),22.56,20.65,decisions/s,,,H100 GPU,arxiv:2611.33934,1,Online closed-loop; from Table 2,2026-12-06
@@ -661,6 +667,11 @@ deepseek-v4-1-flash-unknown,DeepSeek-V4.1-Flash,,428 multi-cancer cases (v4),,,w
 gpt-6-2-astra-unknown,GPT-6.2-Astra,,428 multi-cancer cases (v4),,,whole-plan certification,1.0,,,,,,arxiv:2612.06157,1,MedLean overall,2026-12-06
 endolift-ours-same,EndoLIFT (ours),same,44 held-out linguistic variants (40-frame pool),intent-following accuracy,All unseen,IFA,82.8,,,,,,arxiv:2608.20478,1,,2026-08-24
 endolift-w-o-vtl-same-as-endolift,EndoLIFT w/o VTL,same as EndoLIFT,44 held-out linguistic variants (40-frame pool),intent-following accuracy,All unseen,IFA,78.2,,,,,,arxiv:2608.20478,0,,2026-08-24
+parser-p4-llava-1-5-7b-lora-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Parser P4 (LLaVA-1.5-7B + LoRA),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","44 test windows from Indian Pines, Salinas, Pavia University",,test band held out,Node F1,0.623,,,,,,arxiv:2612.46500,1,"P4 trained on 13,431 examples",2026-12-30
+parser-p4-llava-1-5-7b-lora-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Parser P4 (LLaVA-1.5-7B + LoRA),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","44 test windows from Indian Pines, Salinas, Pavia University",,test band held out,Relation F1,0.328,,,,,,arxiv:2612.46500,1,On 16 windows with reference relations,2026-12-30
+parser-p4-llava-1-5-7b-lora-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Parser P4 (LLaVA-1.5-7B + LoRA),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","44 test windows from Indian Pines, Salinas, Pavia University",,test band held out,Proposition F1,0.631,,,,,,arxiv:2612.46500,1,,2026-12-30
+parser-p4-llava-1-5-7b-lora-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Parser P4 (LLaVA-1.5-7B + LoRA),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","44 test windows from Indian Pines, Salinas, Pavia University",,test band held out,Area accuracy,0.167,,,,,,arxiv:2612.46500,1,,2026-12-30
+parser-p4-llava-1-5-7b-lora-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Parser P4 (LLaVA-1.5-7B + LoRA),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","44 test windows from Indian Pines, Salinas, Pavia University",,test band held out,Rule violations per window,0.27,,,,,,arxiv:2612.46500,1,,2026-12-30
 lingbot-fast-cam-unknown,LingBot-Fast-Cam,,48-chunk rollout,chunk 48,,attention latency,34.2,,ms,,,H200,arxiv:2610.22311,1,,2026-10-22
 lingbot-fast-cam-unknown,LingBot-Fast-Cam,,48-chunk rollout,chunk 48,,denoising time,7.19,,s,,,H200,arxiv:2610.22311,1,,2026-10-22
 velox-unknown,Velox,,48-chunk rollout,chunk 48,,attention latency,7.8,,ms,,,H200,arxiv:2610.22311,1,,2026-10-22
@@ -750,6 +761,20 @@ dreamx-world-1-0-5b-e-prope-unknown,DreamX-World-1.0-5B (E-PRoPE),,5-second basi
 dreamx-world-1-0-5b-e-prope-unknown,DreamX-World-1.0-5B (E-PRoPE),,5-second basic evaluation,,,Camera-Control Score,73.75,,,,,,arxiv:2606.16993,1,Custom evaluation proposed in this paper,2026-06-16
 hy-worldplay-1-5-unknown,HY-WorldPlay 1.5,,5-second basic evaluation,,,Overall Score,80.79,,,,,,arxiv:2606.16993,0,Quoted from the paper's baseline comparison,2026-06-16
 lingbot-world-unknown,LingBot-World,,5-second basic evaluation,,,Overall Score,80.45,,,,,,arxiv:2606.16993,0,Quoted from the paper's baseline comparison,2026-06-16
+minimax-h3-ref2va-unknown,MiniMax-H3 Ref2VA,,"50 scenarios (28 Chinese, 22 English)",,,Instruction Following,76.56,,,,,,arxiv:2612.45409,0,Quoted from Table 3,2026-12-30
+minimax-h3-ref2va-unknown,MiniMax-H3 Ref2VA,,"50 scenarios (28 Chinese, 22 English)",,,Segment Completion,64.7,,,,,,arxiv:2612.45409,0,Quoted from Table 3,2026-12-30
+minimax-h3-ref2va-unknown,MiniMax-H3 Ref2VA,,"50 scenarios (28 Chinese, 22 English)",,,Post-Action Stability,92.97,,,,,,arxiv:2612.45409,0,Quoted from Table 3,2026-12-30
+minimax-h3-ref2va-unknown,MiniMax-H3 Ref2VA,,"50 scenarios (28 Chinese, 22 English)",,,Long-Horizon Preservation,86.39,,,,,,arxiv:2612.45409,0,Quoted from Table 3,2026-12-30
+minimax-h3-ref2va-unknown,MiniMax-H3 Ref2VA,,"50 scenarios (28 Chinese, 22 English)",,,Desync,0.062,,,,,,arxiv:2612.45409,0,Quoted from Table 3,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Instruction Following,78.98,,,,,,arxiv:2612.45409,1,,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Segment Completion,65.54,,,,,,arxiv:2612.45409,1,,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Post-Action Stability,94.67,,,,,,arxiv:2612.45409,1,,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Long-Horizon Preservation,94.87,,,,,,arxiv:2612.45409,1,,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Aesthetic Score,0.5363,,,,,,arxiv:2612.45409,1,,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,LipSync,4.9944,,,,,,arxiv:2612.45409,1,,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Desync,0.014,,,,,,arxiv:2612.45409,1,Mean absolute audio-visual offset in seconds,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Align,5.0,,,,,,arxiv:2612.45409,1,Audio-visual coherence on 5-point scale,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,"50 scenarios (28 Chinese, 22 English)",,,Express,4.0,,,,,,arxiv:2612.45409,1,Audio expressiveness on 5-point scale,2026-12-30
 lithodreamer-55nm-lithography-dataset-280k-samples-36-process-configurations,LithoDreamer,"55nm lithography dataset (280k samples, 36 process configurations)",55nm OOD lithography dataset (F+ condition),Mask Evolution (forward),OOD test set (55nm F+),EPEavg (nm),1.77,,,,,,arxiv:2606.26713,1,Table 3,2026-06-26
 lithodreamer-55nm-lithography-dataset-280k-samples-36-process-configurations,LithoDreamer,"55nm lithography dataset (280k samples, 36 process configurations)",55nm OOD lithography dataset (F+ condition),Resist Image Evolution (forward),OOD test set (55nm F+),EPEavg (nm),1.06,,,,,,arxiv:2606.26713,1,,2026-06-26
 lithodreamer-55nm-lithography-dataset-280k-samples-36-process-configurations,LithoDreamer,"55nm lithography dataset (280k samples, 36 process configurations)",55nm OOD lithography dataset (F+ condition),ADI Evolution (forward),OOD test set (55nm F+),EPEavg (nm),4.05,,,,,,arxiv:2606.26713,1,,2026-06-26
@@ -2192,6 +2217,12 @@ alpamayo-1-5-q-adaptive-guidance-alpasim-120-training-scenes,Alpamayo 1.5 + Q-ad
 alpamayo-1-5-unknown,Alpamayo 1.5,,Alpasim,closed-loop driving,300 scenes,passed scenes,252.0,,,,,,arxiv:2610.40002,1,w=1 default; 252/300; 13 at-fault collisions; score 0.695,2026-10-30
 grpo-alpasim-120-training-scenes,GRPO,Alpasim (120 training scenes),Alpasim,open-loop driving,358 held-out scenes,reward (negative displacement cost),-1.0091,,,,,,arxiv:2610.40002,1,best checkpoint; cost reduction vs w=1: +13.8%,2026-10-30
 sac-alpasim-120-training-scenes,SAC,Alpasim (120 training scenes),Alpasim,open-loop driving,358 held-out scenes,reward (negative displacement cost),-1.0468,,,,,,arxiv:2610.40002,1,best checkpoint; cost reduction vs w=1: +10.6%,2026-10-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",AnchorZ,,,PSNR,26.95,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",AnchorZ,,,SSIM,0.889,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",AnchorZ,,,LPIPS,0.089,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-w-fixed-weights-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld w/ fixed weights,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",AnchorZ,,,PSNR,26.09,,,,,,arxiv:2612.15199,1,,2026-12-30
+recent-8-rlbench-robocasa-robomimic-droid-robotwin-2-0,Recent-8,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",AnchorZ,,,PSNR,24.35,,,,,,arxiv:2612.15199,0,,2026-12-30
+syncworld-unknown,SyncWorld,,AnchorZ,,,PSNR,25.31,,,,,,arxiv:2612.15199,0,SyncWorld w/o calib.,2026-12-30
 firered-image-edit-1-0-unknown,FireRed-Image-Edit-1.0,,AndroidControl,single-step fidelity,validation,Accuracy,64.34,,,,,,arxiv:2610.05861,0,baseline world model,2026-10-11
 firered-image-edit-1-0-unknown,FireRed-Image-Edit-1.0,,AndroidControl,multi-step rollout (10 steps),validation,Average VLM score,40.96,,,,,,arxiv:2610.05861,0,baseline world model,2026-10-11
 ft-w-o-stp-androidcontrol-trajectories-3k,FT w/o STP,AndroidControl trajectories (3K),AndroidControl,,AndroidControl-High,SR,71.1,,,,,,arxiv:2607.24112,1,Baseline without STP,2026-07-28
@@ -2522,6 +2553,25 @@ diamond-atari-100k,DIAMOND,Atari-100k,Atari-100k,,,median lift (event vs random)
 iris-atari-100k,IRIS,Atari-100k,Atari-100k,,,median lift (event vs random),38.0,,,,,,arxiv:2610.29435,1,from Table 1,2026-10-26
 sampling-model-atari-100k,Sampling model,Atari-100k,Atari-100k,,,repair success rate,4.0,,,,,,arxiv:2610.29435,1,"out of 4 comparisons, pre-specified rule",2026-10-26
 simulus-atari-100k,Simulus,Atari-100k,Atari-100k,,,median lift (event vs random),49.0,,,,,,arxiv:2610.29435,1,from Table 1,2026-10-26
+dreamerv3-unknown,DreamerV3,,Atari100K,,,HNS Mean,112.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+iris-unknown,IRIS,,Atari100K,,,HNS Mean,105.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+simple-unknown,SimPLe,,Atari100K,,,HNS Mean,33.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+storm-1-unknown,STORM+(1),,Atari100K,,,HNS Mean,140.0,,,,,,arxiv:2612.15008,1,motion decomposition only,2026-12-30
+storm-1-unknown,STORM+(1),,Atari100K,,,HNS Median,67.0,,,,,,arxiv:2612.15008,1,motion decomposition only,2026-12-30
+storm-2-unknown,STORM+(2),,Atari100K,,,HNS Mean,134.0,,,,,,arxiv:2612.15008,1,regularization only,2026-12-30
+storm-2-unknown,STORM+(2),,Atari100K,,,HNS Median,64.0,,,,,,arxiv:2612.15008,1,regularization only,2026-12-30
+storm-amode-unknown,STORM+AMODE,,Atari100K,,,HNS Mean,145.0,,,,,,arxiv:2612.15008,1,,2026-12-30
+storm-amode-unknown,STORM+AMODE,,Atari100K,,,HNS Median,70.0,,,,,,arxiv:2612.15008,1,,2026-12-30
+storm-unknown,STORM,,Atari100K,,,HNS Mean,127.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+storm-unknown,STORM,,Atari100K,,,HNS Median,58.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+twister-amode-unknown,TWISTER+AMODE,,Atari100K,,,HNS Mean,178.0,,,,,,arxiv:2612.15008,1,,2026-12-30
+twister-amode-unknown,TWISTER+AMODE,,Atari100K,,,HNS Median,89.0,,,,,,arxiv:2612.15008,1,,2026-12-30
+twister-unknown,TWISTER,,Atari100K,,,HNS Mean,162.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+twister-unknown,TWISTER,,Atari100K,,,HNS Median,77.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+twm-amode-unknown,TWM+AMODE,,Atari100K,,,HNS Mean,110.0,,,,,,arxiv:2612.15008,1,,2026-12-30
+twm-amode-unknown,TWM+AMODE,,Atari100K,,,HNS Median,56.0,,,,,,arxiv:2612.15008,1,,2026-12-30
+twm-unknown,TWM,,Atari100K,,,HNS Mean,96.0,,,,,,arxiv:2612.15008,0,,2026-12-30
+twm-unknown,TWM,,Atari100K,,,HNS Median,51.0,,,,,,arxiv:2612.15008,0,,2026-12-30
 dreamerv3-unknown,DreamerV3,,Atari100k,,,HNS Mean,1.15,,,,,,arxiv:2612.10177,0,"From prior work (Hafner et al., 2025)",2026-12-26
 dreamerv3-unknown,DreamerV3,,Atari100k,,,IQM,0.521,,,,,,arxiv:2612.10177,0,,2026-12-26
 sealwm-unknown,SealWM,,Atari100k,,,HNS Mean,2.589,,,,,,arxiv:2612.10177,1,"Averaged over 5 seeds, 100 episodes each",2026-12-26
@@ -3266,6 +3316,7 @@ full-hlc-simlingo-corpus-carla,Full-HLC,SimLingo corpus (CARLA),Bench2Drive,,,Dr
 full-hlc-simlingo-corpus-carla,Full-HLC,SimLingo corpus (CARLA),Bench2Drive,,,Success Rate,61.36,,,,,,arxiv:2609.27747,1,,2026-09-25
 full-language-simlingo-corpus-carla,Full-language,SimLingo corpus (CARLA),Bench2Drive,,,Driving Score,86.08,,,,,,arxiv:2609.27747,0,,2026-09-25
 full-language-simlingo-corpus-carla,Full-language,SimLingo corpus (CARLA),Bench2Drive,,,Success Rate,65.78,,,,,,arxiv:2609.27747,0,,2026-09-25
+geoauto-bench2drive,GeoAuto,Bench2Drive,Bench2Drive,,,Driving Score,79.69,,,,,,arxiv:2612.15210,1,Highest among compared methods,2026-12-30
 geocotdrive-bench2drive-planninggrounding,GeoCoTDrive,Bench2Drive + PlanningGrounding,Bench2Drive,,,Driving Score (DS),78.68,,,,,,arxiv:2610.10390,1,Closed-loop,2026-10-14
 geocotdrive-bench2drive-planninggrounding,GeoCoTDrive,Bench2Drive + PlanningGrounding,Bench2Drive,,,Success Rate (SR),55.42,,,,,,arxiv:2610.10390,1,Closed-loop,2026-10-14
 gero-qwen2-5vl-bench2drive,GeRo-Qwen2.5VL,Bench2Drive,Bench2Drive,,Base Set (220 routes),Driving Score,79.6,,,,,,arxiv:2611.24192,0,,2026-11-21
@@ -4898,6 +4949,15 @@ inspo-can-pick-and-place,INSPO,Can pick-and-place,Can pick-and-place,Obstacle Av
 expo-ft-unknown,EXPO-FT,,Candy Scoop,,,success rate,30.0,,,,,two NVIDIA H200 GPUs,arxiv:2605.25477,1,online data: 20 min,2026-06-04
 hg-dagger-unknown,HG-DAgger,,Candy Scoop,,,success rate,28.0,,,,,,arxiv:2605.25477,1,,2026-06-04
 sft-unknown,SFT,,Candy Scoop,,,success rate,22.0,,,,,,arxiv:2605.25477,1,,2026-06-04
+ctrl-adapter-unknown,Ctrl-Adapter,,Canny Control,,,Canny F1@3px,0.7817,,,,,,arxiv:2612.46257,0,diffusion baseline,2026-12-30
+guidestar-single-openvid-1m-miradata-60k-clips-canny,GuideStar-Single,"OpenVid-1M, MiraData (60K clips) [Canny]",Canny Control,,,Canny F1@3px,0.6832,,,,,,arxiv:2612.46257,1,,2026-12-30
+guidestar-unified-openvid-1m-miradata-60k-clips-all-conditions,GuideStar-Unified,"OpenVid-1M, MiraData (60K clips) [all conditions]",Canny Control,,,Canny F1@3px,0.724,,,,,,arxiv:2612.46257,1,,2026-12-30
+infinitystar-unknown,InfinityStar,,Canny Control,,,MUSIQ,63.0154,,,,,,arxiv:2612.46257,0,,2026-12-30
+scale-unaware-addition-openvid-1m-miradata-60k-clips,Scale-Unaware Addition,"OpenVid-1M, MiraData (60K clips)",Canny Control,,,Canny F1@3px,0.6219,,,,,,arxiv:2612.46257,1,,2026-12-30
+skip-first-10-stages-openvid-1m-miradata-60k-clips,Skip First 10 Stages,"OpenVid-1M, MiraData (60K clips)",Canny Control,,,Canny F1@3px,0.4593,,,,,,arxiv:2612.46257,1,,2026-12-30
+skip-first-3-stages-openvid-1m-miradata-60k-clips,Skip First 3 Stages,"OpenVid-1M, MiraData (60K clips)",Canny Control,,,Canny F1@3px,0.5975,,,,,,arxiv:2612.46257,1,,2026-12-30
+skip-first-6-stages-openvid-1m-miradata-60k-clips,Skip First 6 Stages,"OpenVid-1M, MiraData (60K clips)",Canny Control,,,Canny F1@3px,0.5227,,,,,,arxiv:2612.46257,1,,2026-12-30
+temporal-masked-cross-attn-openvid-1m-miradata-60k-clips,Temporal-Masked Cross-Attn,"OpenVid-1M, MiraData (60K clips)",Canny Control,,,Canny F1@3px,0.4307,,,,,,arxiv:2612.46257,1,,2026-12-30
 cp-sat-unknown,CP-SAT,,Capacity sensitivity,"60 multi-assay designs, original configuration",,valid plans out of 60,52.0,,,,,,arxiv:2612.01229,1,nominal 2s planning budget,2026-12-16
 cp-sat-unknown,CP-SAT,,Capacity sensitivity,"60 multi-assay designs, +shaker",,valid plans out of 60,60.0,,,,,,arxiv:2612.01229,1,nominal 2s planning budget,2026-12-16
 cp-sat-unknown,CP-SAT,,Capacity sensitivity,"60 multi-assay designs, +reader",,valid plans out of 60,53.0,,,,,,arxiv:2612.01229,1,nominal 2s planning budget,2026-12-16
@@ -7997,6 +8057,12 @@ vivaworld-dl3dv-10k,VivaWorld,DL3DV-10K,DL3DV-10K,,test,Style,98.65,,,,,,arxiv:2
 vivaworld-dl3dv-10k,VivaWorld,DL3DV-10K,DL3DV-10K,,test,Cam.,95.22,,,,,,arxiv:2611.33591,1,Single-chunk generation,2026-11-26
 vivaworld-dl3dv-10k,VivaWorld,DL3DV-10K,DL3DV-10K,,test,RotErr,0.308,,,,,,arxiv:2611.33591,1,Single-chunk generation,2026-11-26
 vivaworld-dl3dv-10k,VivaWorld,DL3DV-10K,DL3DV-10K,,test,TransErr,0.033,,,,,,arxiv:2611.33591,1,Single-chunk generation,2026-11-26
+mackey-adaptive-unknown,Mackey-Adaptive,,DL3DV-256,novel-view synthesis,test (99 scenes),PSNR,20.72,,,,,,arxiv:2612.46967,1,1× in-domain,2026-12-30
+mackey-icosa12-unknown,Mackey-Icosa12,,DL3DV-256,novel-view synthesis,test (99 scenes),PSNR,20.28,,,,,,arxiv:2612.46967,1,1× in-domain,2026-12-30
+mackey-octa6-unknown,Mackey-Octa6,,DL3DV-256,novel-view synthesis,test (99 scenes),PSNR,20.81,,,,,,arxiv:2612.46967,1,1× in-domain,2026-12-30
+prope-unknown,PROPE,,DL3DV-256,novel-view synthesis,test (99 scenes),PSNR,20.29,,,,,,arxiv:2612.46967,0,1× in-domain,2026-12-30
+rayrope-unknown,RAYROPE,,DL3DV-256,novel-view synthesis,test (99 scenes),PSNR,21.75,,,,,,arxiv:2612.46967,0,1× in-domain; official,2026-12-30
+rigidpe-unknown,RIGIDPE,,DL3DV-256,novel-view synthesis,test (99 scenes),PSNR,20.71,,,,,,arxiv:2612.46967,0,1× in-domain,2026-12-30
 gear-dl3dv-10k,GEAR,DL3DV-10K,DL3DV-Evaluation,,,ATE,0.0436,,,,,,arxiv:2609.34722,1,,2026-09-29
 hy-worldplay-unknown,HY-WorldPlay,,DL3DV-Evaluation,,,ATE,0.9634,,,,,,arxiv:2609.34722,0,,2026-09-29
 infinite-world-unknown,Infinite-World,,DL3DV-Evaluation,,,ATE,2.3744,,,,,,arxiv:2609.34722,0,,2026-09-29
@@ -8832,6 +8898,20 @@ occupancy-x1-001-deepmind-control-suite-12-tasks,Occupancy x1.001,DeepMind Contr
 dreamerv3-offline-deepmind-control-suite-4-priority-tasks,DreamerV3 (offline),DeepMind Control Suite (4 priority tasks),DeepMind Control Suite (4 priority tasks),,,observation NLL,0.0024,,,,,,arxiv:2609.32657,1,plus minus 0.00004 SE; external Gaussian image score,2026-10-04
 dreamerv3-offline-deepmind-control-suite-4-priority-tasks,DreamerV3 (offline),DeepMind Control Suite (4 priority tasks),DeepMind Control Suite (4 priority tasks),,,10-step MSE,0.1206,,,,,,arxiv:2609.32657,1,plus minus 0.0244 SE,2026-10-04
 dreamerv3-offline-deepmind-control-suite-4-priority-tasks,DreamerV3 (offline),DeepMind Control Suite (4 priority tasks),DeepMind Control Suite (4 priority tasks),,,survival at 10^3 steps,1.0,,,,,,arxiv:2609.32657,1,both models retain all chains,2026-10-04
+dreamerpro-unknown,DreamerPro,,DeepMind Visual Control Suite,,,Task Mean,770.9,,,,,,arxiv:2612.15008,0,,2026-12-30
+dreamerpro-unknown,DreamerPro,,DeepMind Visual Control Suite,,,Task Median,858.1,,,,,,arxiv:2612.15008,0,,2026-12-30
+dreamerv3-unknown,DreamerV3,,DeepMind Visual Control Suite,,,Task Mean,739.6,,,,,,arxiv:2612.15008,0,,2026-12-30
+dreamerv3-unknown,DreamerV3,,DeepMind Visual Control Suite,,,Task Median,808.5,,,,,,arxiv:2612.15008,0,,2026-12-30
+storm-amode-unknown,STORM+AMODE,,DeepMind Visual Control Suite,,,Task Mean,753.7,,,,,,arxiv:2612.15008,1,,2026-12-30
+storm-amode-unknown,STORM+AMODE,,DeepMind Visual Control Suite,,,Task Median,829.4,,,,,,arxiv:2612.15008,1,,2026-12-30
+storm-unknown,STORM,,DeepMind Visual Control Suite,,,Task Mean,728.7,,,,,,arxiv:2612.15008,0,,2026-12-30
+storm-unknown,STORM,,DeepMind Visual Control Suite,,,Task Median,802.4,,,,,,arxiv:2612.15008,0,,2026-12-30
+td-mpc2-unknown,TD-MPC2,,DeepMind Visual Control Suite,,,Task Mean,720.9,,,,,,arxiv:2612.15008,0,,2026-12-30
+td-mpc2-unknown,TD-MPC2,,DeepMind Visual Control Suite,,,Task Median,795.9,,,,,,arxiv:2612.15008,0,,2026-12-30
+twister-amode-unknown,TWISTER+AMODE,,DeepMind Visual Control Suite,,,Task Mean,832.9,,,,,,arxiv:2612.15008,1,,2026-12-30
+twister-amode-unknown,TWISTER+AMODE,,DeepMind Visual Control Suite,,,Task Median,913.4,,,,,,arxiv:2612.15008,1,,2026-12-30
+twister-unknown,TWISTER,,DeepMind Visual Control Suite,,,Task Mean,801.8,,,,,,arxiv:2612.15008,0,,2026-12-30
+twister-unknown,TWISTER,,DeepMind Visual Control Suite,,,Task Median,907.6,,,,,,arxiv:2612.15008,0,,2026-12-30
 compoworld-3k-sft-1k-rl,CompoWorld,3K SFT + 1K RL,DeepPlanning,,,average accuracy,35.21,,,,,,arxiv:2609.33665,1,Gain +9.17,2026-10-03
 qwen3-6-35b-a3b-unknown,Qwen3.6-35B-A3B,,DeepPlanning,,,average accuracy,26.04,,,,,,arxiv:2609.33665,1,Backbone baseline,2026-10-03
 clwm-unknown,CLWM,,Deferred Kitchen,,,normalized return,72.3,,,,,,arxiv:2609.05834,1,"mean over 5 seeds, std err 1.6",2026-09-10
@@ -9681,6 +9761,7 @@ wan2-2-t2v-unipc-unknown,Wan2.2 T2V (UniPC),,Dynamic-Bench,,,Visual Quality,3.74
 wan2-2-t2v-unipc-unknown,Wan2.2 T2V (UniPC),,Dynamic-Bench,,,Consistency,0.909,,,,,,arxiv:2606.11969,0,baseline,2026-06-11
 wan2-2-t2v-unipc-unknown,Wan2.2 T2V (UniPC),,Dynamic-Bench,,,Motion Smoothness,0.974,,,,,,arxiv:2606.11969,0,baseline,2026-06-11
 wan2-2-t2v-unipc-unknown,Wan2.2 T2V (UniPC),,Dynamic-Bench,,,NFE,40.0,,,,,,arxiv:2606.11969,0,baseline,2026-06-11
+best-existing-vlas-unknown,Best existing VLAs,,DynamicVLA,,simulation,success rate,0.14,,,,,,arxiv:2612.15836,0,Quoted from [30],2026-12-30
 kwaimuse-e-commerce-video-dataset-288k-samples-282-2k-training-2-8k-validation-test,KwaiMuse,"E-commerce video dataset (288K samples, 282.2K training, 2.8K validation/test)",E-ComVideoBench,reference-to-video,,motion smoothness,,,,,,,arxiv:2612.19171,1,Highest score among reference-to-video methods,2026-12-15
 kwaimuse-e-commerce-video-dataset-288k-samples-282-2k-training-2-8k-validation-test,KwaiMuse,"E-commerce video dataset (288K samples, 282.2K training, 2.8K validation/test)",E-ComVideoBench,reference-to-video,,subject consistency,,,,,,,arxiv:2612.19171,1,Highest score among reference-to-video methods,2026-12-15
 kwaimuse-e-commerce-video-dataset-288k-samples-282-2k-training-2-8k-validation-test,KwaiMuse,"E-commerce video dataset (288K samples, 282.2K training, 2.8K validation/test)",E-ComVideoBench,reference-to-video,,anomaly-free rate,,,,,,,arxiv:2612.19171,1,Highest score among reference-to-video methods,2026-12-15
@@ -10027,6 +10108,13 @@ persistence-unknown,Persistence,,EarthNet2021,first usable future horizon,valspl
 sgconvlstm-earthnet2021,SGConvLSTM,EarthNet2021,EarthNet2021,Extreme (200 days),,EarthNetScore (ENS),0.274,,,,,,arxiv:2611.41220,0,,2026-12-05
 0-5-libero,π0.5,LIBERO,Edge deployment,,full serving configuration,policy call latency p50,343.0,,ms,,,iGPU on Dell XPS 14,arxiv:2609.40007,1,,2026-10-01
 ours-multi-link-shield-libero,Ours (multi-link shield),LIBERO,Edge deployment,,,barrier latency p99,2.2,,ms,,,CPU on Dell XPS 14 (Intel Core Ultra X7 358H),arxiv:2609.40007,1,five-ellipsoid barrier,2026-10-01
+vividworld-unknown,VividWorld,,Edinburgh,,,Contact violations,0.0,,,,,,arxiv:2612.46643,1,Target: 0,2026-12-30
+vividworld-unknown,VividWorld,,Edinburgh,,,Peak backface ratio,0.09,,,,,,arxiv:2612.46643,1,Target: ≤0.20%,2026-12-30
+vividworld-unknown,VividWorld,,Edinburgh,,,Loop wrap drift,0.02,,,,,,arxiv:2612.46643,1,Target: ≤10 mm,2026-12-30
+vividworld-unknown,VividWorld,,Edinburgh,,,Sampled-view mean,0.539,,,,,,arxiv:2612.46643,1,Target: ≥0.70,2026-12-30
+vividworld-unknown,VividWorld,,Edinburgh,,,Lowest-quarter mean,0.44,,,,,,arxiv:2612.46643,1,Target: ≥0.60,2026-12-30
+vividworld-unknown,VividWorld,,Edinburgh,,,Viewpoint gap,0.071,,,,,,arxiv:2612.46643,1,Target: ≤0.15,2026-12-30
+vividworld-unknown,VividWorld,,Edinburgh,,,Motion mean,0.524,,,,,,arxiv:2612.46643,1,Target: ≥0.80,2026-12-30
 chen-et-al-unknown,Chen et al.,,Eel,,,success rate,52.0,,,,,,arxiv:2611.39513,0,never exceeds 52% on 25 test paths,2026-12-19
 fsi-wm-unknown,FSI-WM,,Eel,,,success rate,92.0,,,,,,arxiv:2611.39513,1,at 0.4M transitions on 25 test paths,2026-12-19
 anti-prompt-vbench-image-to-video-dataset,Anti-Prompt,VBench Image-to-Video dataset,Efficiency,,,Total FLOPs,26.82,,,,PFLOPs,,arxiv:2607.01499,1,CogVideoX-5B target,2026-07-03
@@ -11213,6 +11301,10 @@ local-3dgs-full-trainer-64-frames-of-racking-aisle,Local 3DGS (full trainer),64 
 local-3dgs-no-fill-no-carving-43-frames-of-client-market,Local 3DGS (no fill/no carving),43 frames of client market,Food bank walkthrough video,Client market held-out frames,6 held-out frames,PSNR,23.64,,,,,,arxiv:2611.10013,1,,2026-11-10
 local-3dgs-no-fill-no-carving-64-frames-of-racking-aisle,Local 3DGS (no fill/no carving),64 frames of racking aisle,Food bank walkthrough video,Racking aisle held-out frames,9 held-out frames,PSNR,23.64,,,,,,arxiv:2611.10013,1,,2026-11-10
 marble-world-model-20-frames-of-food-bank-walkthrough-video,Marble (World Model),20 frames of food bank walkthrough video,Food bank walkthrough video,Pose and depth estimation,,Cost,0.2,,,,USD,,arxiv:2611.10013,1,200 credits for 20 frames,2026-11-10
+self-copy-policy-unknown,Self-copy policy,,FoosBench,"self-play, no delay",simulation,share of goals,0.51,,,,,,arxiv:2612.15836,1,,2026-12-30
+self-copy-policy-unknown,Self-copy policy,,FoosBench,"self-play, 25-50ms delay",simulation,share of goals,0.36,,,,,,arxiv:2612.15836,1,,2026-12-30
+self-copy-policy-unknown,Self-copy policy,,FoosBench,"self-play, 75-100ms delay",simulation,share of goals,0.26,,,,,,arxiv:2612.15836,1,,2026-12-30
+reference-bot-unknown,Reference bot,,FoosBench Open Play,,simulation,Elo rating,1000.0,,,,,,arxiv:2612.15836,1,Fixed reference point,2026-12-30
 cross-attn-goalforce-solarwm-egodex-droid,Cross-Attn,"GoalForce, SolarWM, EgoDex, DROID",Force,,,Action Following,0.1618,,,,,,arxiv:2610.32977,1,,2026-10-26
 force-expert-goalforce,Force Expert,GoalForce,Force,,,Action Following,0.5436,,,,,,arxiv:2610.32977,1,,2026-10-26
 uniaction-joint-goalforce-solarwm-egodex-droid,UniAction (Joint),"GoalForce, SolarWM, EgoDex, DROID",Force,,,Action Following,0.763,,,,,,arxiv:2610.32977,1,,2026-10-26
@@ -14477,6 +14569,8 @@ t-mem-robomme,T²Mem,RoboMME,Inference profiling,,,inference latency,146.6,146.6
 navgen-deployed-system-navgen,NavGen deployed system,NavGen,Inference speed,,,FPS,47.0,,FPS,,,A100,arxiv:2609.30770,1,"0.7s per clip, 47 FPS",2026-09-28
 roborender-video-agibot-world-alpha-droid-130k-clips,RoboRender (video),AgiBot-World-Alpha + DROID (~130k clips),Inference speed,,,generation time per 3-view clip,4.29,4.29,s/clip,,,NVIDIA H200,arxiv:2610.09254,1,Distilled 6-step model,2026-10-08
 soundmimic-set-a-8-objects-81-demonstrations,SoundMimic,"Set A (8 objects, 81 demonstrations)",Inference speed,,,control step time,3.5,3.5,ms,,,laptop CPU (one core),arxiv:2612.09444,1,median; max 10 ms; control period 33 ms,2026-12-26
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,Inference speed,,,TTFT,900.0,,ms,,,,arxiv:2612.45409,1,Time to first frame,2026-12-30
+yimu-v1-general-videos-avatar-videos-with-time-aligned-annotations,YiMu v1,General videos + avatar videos with time-aligned annotations,Inference speed,,,Frame rate,24.0,,fps,,,,arxiv:2612.45409,1,768p video,2026-12-30
 xiaomi-robotics-u0-mixture-of-general-image-text-embodied-manipulation-autonomous-driving-egocentric-3d-reconstruction-and-game-data,Xiaomi-Robotics-U0,"Mixture of general image-text, embodied manipulation, autonomous driving, egocentric, 3D reconstruction, and game data",Inference speed comparison,,,generation time,5.44,,s/img,,,,arxiv:2607.11643,1,FlashAR+ with vLLM at 1024x1024; 82.9x faster than standard AR,2026-07-14
 olm-30-families-of-pdes-1d-to-3d,OLM,"30 families of PDEs, 1D to 3D",Inferring and tracking governing equations from sparse data,"ID problems, 5% data, 5% noise",,median relative L2 error,4.0,,,,,,arxiv:2612.22806,1,3 to 4%,2026-12-15
 olm-30-families-of-pdes-1d-to-3d,OLM,"30 families of PDEs, 1D to 3D",Inferring and tracking governing equations from sparse data,"OD problems, 5% data, 5% noise",,median relative L2 error,5.0,,,,,,arxiv:2612.22806,1,4 to 5%,2026-12-15
@@ -16462,6 +16556,7 @@ cycle-wam-libero-40-90,Cycle WAM,LIBERO-40/90,LIBERO,inverse dynamics,,rotation 
 cycle-wam-libero-40-90,Cycle WAM,LIBERO-40/90,LIBERO,inverse dynamics,,motion direction cosine similarity,0.85,,,,,,arxiv:2611.04711,1,Table III,2026-11-05
 cycle-wam-libero-40-90,Cycle WAM,LIBERO-40/90,LIBERO,forward dynamics,,PSNR,15.92,,,,,,arxiv:2611.04711,1,"Table IV, rounded to two decimals",2026-11-05
 da-ptq-libero,DA-PTQ,LIBERO,LIBERO,,,success rate,88.47,,,,,NVIDIA RTX 4090 D,arxiv:2612.19715,0,10% MLP/30% attention retention,2026-12-15
+dagr-k-3-with-flux-2-4b-libero,DAGR (k=3) with FLUX.2 4B,LIBERO,LIBERO,avg,,success rate,97.7,,,,,,arxiv:2612.14879,1,proposed method,2026-12-30
 dart-3-seeds-libero,DART (3 seeds),LIBERO,LIBERO,,650-demo split,PSNR,,,,,,,arxiv:2609.28414,1,range 19.67–19.77,2026-09-24
 dart-libero,DART,LIBERO,LIBERO,,hard-5 subset,L1,,,,,,,arxiv:2609.28414,1,range 13.68–13.91,2026-09-24
 dart-libero,DART,LIBERO,LIBERO,,hard-5 subset,conc3,,,,,,,arxiv:2609.28414,1,range 0.145–0.272,2026-09-24
@@ -16488,6 +16583,8 @@ deflect-unknown,DEFLECT,,LIBERO,,,success rate improvement vs VLASH at d=7,4.6,,
 deft-libero-28-tasks-seen-joint-faults,DEFT,"LIBERO (28 tasks, seen joint faults)",LIBERO,28 tasks,,success rate (unseen j2),62.8,,,,,,arxiv:2610.11971,1,±2.9,2026-10-16
 deicticvla-mp-late-2s-libero-demonstrations-dli-then-dall,"DeicticVLA (MP-Late, 2S)",LIBERO demonstrations (DLI then Dall),LIBERO,,in-distribution,mean success rate,94.1,,,,,,arxiv:2608.28108,1,"Average over LI, VLI, VI",2026-08-31
 deicticvla-vp-bbox-2s-libero-demonstrations-dli-then-dall,"DeicticVLA (VP-BBox, 2S)",LIBERO demonstrations (DLI then Dall),LIBERO,,in-distribution,mean success rate,95.6,,,,,,arxiv:2608.28108,1,"Average over LI, VLI, VI",2026-08-31
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO,,70 episodes,success rate,51.0,,,,,,arxiv:2612.15199,1,"Policy loop, preview",2026-12-30
+dejaworld-w-fixed-weights-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld w/ fixed weights,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO,,70 episodes,success rate,50.0,,,,,,arxiv:2612.15199,1,"Policy loop, preview",2026-12-30
 delayopsd-own-delayed-rollouts,DelayOPSD,own delayed rollouts,LIBERO,,,success rate,78.7,,,,,,arxiv:2611.30534,1,"SmolVLA, K=10, four-suite average",2026-11-27
 deltawam-libero-demonstrations,DeltaWAM,LIBERO demonstrations,LIBERO,,,success rate,92.8,142.1,ms,0.584,TFLOPs,A100,arxiv:2609.33177,1,Peak memory 3.86 GB,2026-10-03
 demo-conditioned-bc-libero-egodex,Demo-conditioned BC,LIBERO + EgoDex,LIBERO,30 tasks,120 held-out human videos,success rate,,,,,,,arxiv:2611.34302,0,Baseline; aggregate SR not stated.,2026-12-02
@@ -16726,6 +16823,7 @@ fast-wam-egodex,Fast-WAM,EgoDex,LIBERO,LIBERO difficult subset (5 tasks),difficu
 fast-wam-flow-action-visual-libero,Fast-WAM Δ-flow (action + visual),LIBERO,LIBERO,Overall,epoch 2,success rate,95.65,,,,,,arxiv:2610.15794,1,4× fewer epochs to 95% vs baseline,2026-10-21
 fast-wam-fp16-unknown,Fast-WAM (FP16),,LIBERO,,,success rate,97.6,1.0,×,14.4,GB,NVIDIA RTX PRO 5000 Blackwell GPU,arxiv:2607.28405,1,"±0.2; average over Goal, Spatial, Object, Long",2026-07-31
 fast-wam-gaussian-sparse-joint-baseline-libero,Fast-WAM Gaussian sparse-joint baseline,LIBERO,LIBERO,Overall,epoch 1,success rate,42.55,,,,,,arxiv:2610.15794,1,,2026-10-21
+fast-wam-idm-libero,Fast-WAM-IDM,LIBERO,LIBERO,,,success rate,98.0,,,,,,arxiv:2612.14844,0,,2026-12-30
 fast-wam-idm-libero-data-wan2-2-5b-backbone,Fast-WAM-IDM,"LIBERO data, Wan2.2-5B backbone",LIBERO,,,success rate,98.6,1081.2,ms per action chunk,,,A800,arxiv:2608.11521,0,"rollout-based, matched reproduction",2026-08-13
 fast-wam-idm-native-unknown,Fast-WAM-IDM (Native),,LIBERO,,,GPU inference time per replan,367.49,,,,,NVIDIA A100 80GB,arxiv:2609.34608,1,mean over 200 episodes,2026-10-02
 fast-wam-idm-native-unknown,Fast-WAM-IDM (Native),,LIBERO,,,observation-to-action latency,416.64,,,,,NVIDIA A100 80GB,arxiv:2609.34608,1,mean over 200 episodes,2026-10-02
@@ -16762,6 +16860,7 @@ fast-wam-libero,Fast-WAM,LIBERO,LIBERO,,,average success rate,97.6,,,,,,arxiv:26
 fast-wam-libero,Fast-WAM,LIBERO,LIBERO,,average,success rate,97.6,,,,,,arxiv:2612.08628,0,from published evaluations,2026-12-20
 fast-wam-libero,Fast-WAM,LIBERO,LIBERO,Average,,success rate,97.6,,,,,,arxiv:2612.06836,0,baseline from other paper,2026-12-24
 fast-wam-libero,Fast-WAM,LIBERO,LIBERO,,,average success,97.6,515.7,ms,,,A100 GPU,arxiv:2612.10944,0,baseline from other paper,2026-12-26
+fast-wam-libero,Fast-WAM,LIBERO,LIBERO,,,success rate,97.6,,,,,,arxiv:2612.14844,0,,2026-12-30
 fast-wam-libero-40-spatial-object-goal-long,Fast-WAM,"LIBERO-40 (Spatial, Object, Goal, Long)",LIBERO,,,success rate,97.2,,,,,,arxiv:2611.31195,0,"K=10 ODE steps, quoted from paper",2026-11-27
 fast-wam-libero-40-spatial-object-goal-long,Fast-WAM,"LIBERO-40 (Spatial, Object, Goal, Long)",LIBERO,,,inference latency,116.65,,ms,,,NVIDIA RTX 4090,arxiv:2611.31195,0,"K=10 ODE steps, quoted from paper",2026-11-27
 fast-wam-libero-50-demos-per-task,Fast-WAM,LIBERO (50 demos per task),LIBERO,,,success rate,97.6,,,,,,arxiv:2609.34362,0,average from Table 1,2026-10-03
@@ -17034,6 +17133,11 @@ gem-vla-gem-4m-libero,GEM-VLA,GEM-4M + LIBERO,LIBERO,Goal,,success rate,97.1,,,,
 gem-vla-gem-4m-libero,GEM-VLA,GEM-4M + LIBERO,LIBERO,Long,,success rate,89.3,,,,,,arxiv:2605.28548,1,,2026-06-04
 gemini-3-6-unknown,Gemini 3.6,,LIBERO,average,,success rate,37.0,,,,,,arxiv:2609.31904,1,,2026-10-04
 gen-cot-unknown,Gen-CoT,,LIBERO,,,success rate,96.2,359.0,ms,,,,arxiv:2608.05738,1,per-decision latency; generate+supervise text,2026-08-07
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",LIBERO,,,Average Success Rate,99.2,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",LIBERO,Spatial,,Success Rate,99.4,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",LIBERO,Object,,Success Rate,99.8,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",LIBERO,Goal,,Success Rate,99.4,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",LIBERO,Long,,Success Rate,98.4,,,,,,arxiv:2612.15208,1,,2026-12-30
 gensplat-libero-demonstrations-1-per-task-two-simulator-rendered-images-at-azimuth-offsets-of-40-from-source-view,GenSplat,LIBERO demonstrations (1 per task) + two simulator-rendered images at azimuth offsets of ±40° from source view,LIBERO,40 tasks (4 suites),,success rate,89.9,,,,,,arxiv:2612.25825,0,from Figure 5,2026-12-17
 genvla-libero,GenVLA,LIBERO,LIBERO,,Average,success rate,93.0,,,,,,arxiv:2611.39395,1,,2026-12-19
 genvla-x-vla-libero,GenVLA (X-VLA),LIBERO,LIBERO,,Average,success rate,88.5,,,,,,arxiv:2611.39395,1,Cross-backbone evaluation,2026-12-19
@@ -17242,6 +17346,7 @@ igac-unknown,IGAC,,LIBERO,Long,,success rate,89.8,,,,,,arxiv:2612.16123,1,GR00T 
 image-wam-unknown,Image-WAM,,LIBERO,,in-distribution,success rate,98.4,,,,,,arxiv:2610.03391,0,,2026-10-12
 imagewam-baseline-libero,ImageWAM (Baseline),LIBERO,LIBERO,,,success rate,98.1,,,,,,arxiv:2609.12641,1,,2026-09-17
 imagewam-flow-action-visual-libero,ImageWAM Δ-flow (action + visual),LIBERO,LIBERO,Overall,epoch 1,success rate,91.3,,,,,,arxiv:2610.15794,1,6× fewer epochs to 90% vs original,2026-10-21
+imagewam-flux-2-4b-reproduced-libero,ImageWAM (FLUX.2 4B-reproduced),LIBERO,LIBERO,avg,,success rate,97.2,,,,,,arxiv:2612.14879,1,"reproduced baseline, 4-seed average",2026-12-30
 imagewam-libero,ImageWAM,LIBERO,LIBERO,,,Average success rate,98.4,,,,,,arxiv:2609.28339,0,,2026-09-25
 imagewam-libero-demonstrations,ImageWAM,LIBERO demonstrations,LIBERO,Average,,success rate,98.4,,,,,,arxiv:2611.30963,0,,2026-11-27
 imagewam-libero-demonstrations,ImageWAM,LIBERO demonstrations,LIBERO,,Average,success rate,98.4,,,,,,arxiv:2611.37674,0,Quoted from Zhang et al. 2026,2026-12-12
@@ -17371,6 +17476,7 @@ lawam-libero-robotwin-2-0,LaWAM,LIBERO + RoboTwin 2.0,LIBERO,,Average,success ra
 lawam-unknown,LaWAM,,LIBERO,,pooled,success rate,98.6,187.0,ms,,,,arxiv:2608.29937,0,inherited reference point,2026-09-01
 lawam-unknown,LaWAM,,LIBERO,,,success rate,98.6,187.0,ms,,,,arxiv:2609.33177,0,,2026-10-03
 lawam-unknown,LaWAM,,LIBERO,,,success rate,98.6,,,,,,arxiv:2610.18568,0,,2026-10-19
+lawam-unknown,LaWAM,,LIBERO,,,Average Success Rate,98.6,,,,,,arxiv:2612.15208,0,highest WAM baseline,2026-12-30
 layer-wise-without-history-libero,Layer-wise without history,LIBERO,LIBERO,,,success rate,91.3,,,,,,arxiv:2612.37657,1,Table 4,2026-12-23
 layer-wise-without-history-libero,Layer-wise without history,LIBERO,LIBERO,,,p95 latency,127.41,,ms,,,,arxiv:2612.37657,1,Table 4,2026-12-23
 lda-1b-unknown,LDA-1B,,LIBERO,,clean,success rate,90.6,,,,,,arxiv:2608.05903,0,,2026-08-07
@@ -17623,6 +17729,11 @@ nf-vla-libero,NF-VLA,LIBERO,LIBERO,Spatial,,success rate,97.4,,,,,,arxiv:2611.20
 nf-vla-libero,NF-VLA,LIBERO,LIBERO,Object,,success rate,99.8,,,,,,arxiv:2611.20314,1,,2026-11-17
 nf-vla-libero,NF-VLA,LIBERO,LIBERO,Goal,,success rate,98.4,,,,,,arxiv:2611.20314,1,,2026-11-17
 nf-vla-libero,NF-VLA,LIBERO,LIBERO,Long,,success rate,97.8,,,,,,arxiv:2611.20314,1,,2026-11-17
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO,Turn on stove and place moka pot,,success rate,92.0,,,,,,arxiv:2612.46933,1,Direct dispatch and full program both 92%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO,Turn on stove and place frying pan,,success rate,96.0,,,,,,arxiv:2612.46933,1,Direct dispatch and full program both 96%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO,Place two different objects in a basket in sequence,,success rate,94.0,,,,,,arxiv:2612.46933,1,Full program; disabled instructions gave 0%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO,Grasp retry (normal or disturbed first grasp),,success rate,95.0,,,,,,arxiv:2612.46933,1,With holding() predicate; baseline 54.17%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO,Grasp retry (disturbed first grasp only),,success rate,93.33,,,,,,arxiv:2612.46933,1,With holding() predicate; baseline 20.00%,2026-12-30
 nina-transformer-unknown,NinA (Transformer),,LIBERO,,,success rate,95.2,,,,,,arxiv:2611.20314,0,Quoted from Table 1,2026-11-17
 no-abstention-k-sample-only-openvla-oft-libero,No abstention (K-sample only),"OpenVLA-OFT, LIBERO",LIBERO,libero_object_temp_x0.1,,executed violation rate,8.6,,,,,,arxiv:2605.30660,0,0.086 expressed as 8.6%,2026-06-04
 no-abstention-k-sample-only-openvla-oft-libero,No abstention (K-sample only),"OpenVLA-OFT, LIBERO",LIBERO,libero_object_temp_x0.1,,net task success,0.68,,,,,,arxiv:2605.30660,0,"Table 1, Table 11",2026-06-04
@@ -17633,6 +17744,7 @@ no-perturb-unknown,No Perturb.,,LIBERO,average,,success rate,33.1,,,,,,arxiv:260
 no-reasoning-unknown,No Reasoning,,LIBERO,Standard suites,,success rate,98.5,,,,,H100,arxiv:2610.17540,1,,2026-10-20
 no-s-drop-unknown,No S. Drop,,LIBERO,average,,success rate,30.6,,,,,,arxiv:2609.31904,1,,2026-10-04
 no-t-drop-unknown,No T. Drop,,LIBERO,average,,success rate,33.3,,,,,,arxiv:2609.31904,1,,2026-10-04
+none-policy-only-unknown,None (policy only),,LIBERO,,70 episodes,success rate,43.0,,,,,,arxiv:2612.15199,1,"Policy loop, no preview",2026-12-30
 nora-1-5-unknown,NORA-1.5,,LIBERO,,Overall Avg,success rate,94.5,,,,,,arxiv:2606.30552,0,Quoted from paper,2026-06-30
 nora-1-5-unknown,NORA-1.5,,LIBERO,,,average success rate,95.0,,,,,,arxiv:2610.26487,0,,2026-10-24
 nora-libero-spatial-object-goal-10,NORA,"LIBERO (Spatial, Object, Goal, 10)",LIBERO,"Spatial, Object, Goal, 10",test,success rate,,,,,,,openreview:OmpTwegbHR,1,"Results reported in Figure 3/Table 5, exact numbers not given",2026-06-06
@@ -18008,6 +18120,7 @@ ours-unknown,Ours,,LIBERO,,,success rate,98.4,,,,,,arxiv:2611.22878,1,,2026-11-1
 ovoa-vla-base-only-libero,OVOA-VLA (Base-only),LIBERO,LIBERO,,,success rate,96.3,,,,,,arxiv:2611.26161,1,,2026-11-21
 ovoa-vla-full-libero,OVOA-VLA (Full),LIBERO,LIBERO,,,success rate,98.7,,,,,,arxiv:2611.26161,1,average over 4 suites,2026-11-21
 ovogo-same-offline-dataset,OVOGO,same offline dataset,LIBERO,,,success rate,78.36,,,,,,arxiv:2611.30477,1,"mean over 3 seeds, std 2.00",2026-11-27
+pad-libero,PAD,LIBERO,LIBERO,,,success rate,98.2,,,,,,arxiv:2612.14844,1,average across 4 suites,2026-12-30
 paint-unknown,PAINT,,LIBERO,,,success rate,46.5,,,,,,arxiv:2609.36540,1,d=10,2026-10-08
 pair-smolvla-libero-all-130-tasks,PAIR (SmolVLA),LIBERO (all 130 tasks),LIBERO,,single-view,average success rate,88.9,,,,,,arxiv:2611.11798,1,"w/ ray, average over Object/Goal/Spatial/Long, max over 5 checkpoints, 3 seeds",2026-11-10
 pair-smolvla-libero-all-130-tasks,PAIR (SmolVLA),LIBERO (all 130 tasks),LIBERO,Object,single-view,success rate,95.7,,,,,,arxiv:2611.11798,1,"w/ ray, max over 5 checkpoints, 3 seeds",2026-11-10
@@ -18229,6 +18342,7 @@ recap-0-5-libero-90,ReCAP (π0.5),LIBERO-90,LIBERO,,,success rate,31.4,,,,,,arxi
 recap-gr00t-n1-7-libero-90,ReCAP (GR00T N1.7),LIBERO-90,LIBERO,,,success rate,38.4,,,,,,arxiv:2612.14355,1,,2026-12-27
 recap-same-offline-dataset,RECAP,same offline dataset,LIBERO,,,success rate,76.11,,,,,,arxiv:2611.30477,1,"mean over 3 seeds, std 0.50",2026-11-27
 recastvla-libero,RecastVLA,LIBERO,LIBERO,,Avg,success rate,98.8,,,,,,arxiv:2609.32155,1,,2026-10-04
+recent-8-rlbench-robocasa-robomimic-droid-robotwin-2-0,Recent-8,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO,,70 episodes,success rate,44.0,,,,,,arxiv:2612.15199,1,"Policy loop, preview",2026-12-30
 refcloth-libero-spatial-tasks-0-2-6-8,RefCloth,"LIBERO-Spatial (tasks 0,2,6,8)",LIBERO,Spatial,,net texture reduction G,77.0,,,,,,arxiv:2611.22736,1,π0 target policy,2026-11-18
 refcloth-libero-spatial-tasks-0-2-6-8,RefCloth,"LIBERO-Spatial (tasks 0,2,6,8)",LIBERO,Object,,net texture reduction G,58.0,,,,,,arxiv:2611.22736,1,π0 target policy,2026-11-18
 refcloth-libero-spatial-tasks-0-2-6-8,RefCloth,"LIBERO-Spatial (tasks 0,2,6,8)",LIBERO,Goal,,net texture reduction G,74.0,,,,,,arxiv:2611.22736,1,π0 target policy,2026-11-18
@@ -18496,6 +18610,7 @@ simplevla-rl-500-demos-suite-on-libero,SimpleVLA-RL,500 demos/suite on LIBERO,LI
 simplevla-rl-libero,SimpleVLA-RL,LIBERO,LIBERO,Long,,iterations to 90% success rate,2450.0,,,78400.0,rollouts,,arxiv:2605.22896,1,baseline RL method,2026-06-04
 simplevla-rl-libero,SimpleVLA-RL,LIBERO,LIBERO,,,success rate,99.1,,,,,,arxiv:2606.29892,0,Oracle RL with ground-truth rewards,2026-06-30
 simplevla-rl-unknown,SimpleVLA-RL,,LIBERO,,,Success rate,99.1,,,,,,arxiv:2610.16567,0,reported success rate from prior work,2026-10-15
+simulator-oracle-unknown,Simulator (oracle),,LIBERO,,70 episodes,success rate,84.0,,,,,,arxiv:2612.15199,1,"Policy loop, oracle preview",2026-12-30
 simvla-2-0-unknown,SimVLA 2.0,,LIBERO,,,success rate,96.4,,,,,,arxiv:2611.39682,1,Average across four suites,2026-12-19
 simvla-s-libero,SimVLA-S,LIBERO,LIBERO,Avg.,,success rate,95.1,,,,,,arxiv:2610.00864,1,K-MF (ours) one-step; training from scratch,2026-10-10
 simvla-unknown,SimVLA,,LIBERO,,,success rate,98.6,,,,,,arxiv:2605.24890,0,,2026-06-04
@@ -19192,6 +19307,7 @@ x-vla-vla-rolling-unknown,X-VLA + VLA-Rolling,,LIBERO,,,Success Rate,96.65,,,112
 x-vla-xvla-libero,X-VLA,xvla-libero,LIBERO,,,average success rate,97.2,,,,,,arxiv:2611.41730,1,Reproduced average over suites,2026-12-16
 x-vla-xvla-libero,X-VLA,xvla-libero,LIBERO,Training setup (Panda gripper),,success count,116.0,,,,,,arxiv:2611.41730,1,"Out of 120 episodes, 4 suites",2026-12-16
 xiaomi-robotics-0-libero-40-tasks,Xiaomi-Robotics-0,LIBERO (40 tasks),LIBERO,,,success rate,98.7,,,,,,arxiv:2611.39834,0,"Baseline from Cai et al., 2026",2026-12-19
+xiaomi-robotics-0-unknown,Xiaomi-Robotics-0,,LIBERO,,,Average Success Rate,98.7,,,,,,arxiv:2612.15208,0,strongest VLA baseline,2026-12-30
 xm-libero-spatial-object-goal-long10,XM,"LIBERO (SPATIAL, OBJECT, GOAL, LONG10)",LIBERO,,,success rate,0.866,,,,,A100,arxiv:2610.07696,1,NFE=1,2026-10-13
 xm-libero-spatial-object-goal-long10,XM,"LIBERO (SPATIAL, OBJECT, GOAL, LONG10)",LIBERO,,,action expert latency,3.31,,ms,,,A100,arxiv:2610.07696,1,NFE=1,2026-10-13
 xs-vla-lerobot-libero-dataset,XS-VLA,Lerobot-Libero dataset,LIBERO,overall,,success rate,90.0,,,,,,arxiv:2607.04171,1,SOTA among <0.5B models,2026-07-08
@@ -20986,8 +21102,11 @@ vim-ours-libero,VIM (Ours),LIBERO,LIBERO-Occ,,,success rate,65.05,,,,,,arxiv:260
 vim-ours-w-gt-comp-libero,VIM (Ours) w/ GT Comp.,LIBERO,LIBERO-Occ,,,success rate,74.0,,,,,,arxiv:2606.10862,1,"Table 2, upper bound with ground-truth comp. view",2026-06-10
 vim-unknown,VIM,,LIBERO-Occ,,,success rate,74.0,,,,,,arxiv:2610.23396,0,,2026-10-23
 0-5-unknown,π0.5,,LIBERO-PLUS,,,success rate,85.7,,,,,,arxiv:2610.12194,0,externally reported,2026-10-16
+0-5-unknown,π0.5,,LIBERO-PLUS,,,Success Rate,73.6,,,,,,arxiv:2612.15177,0,quoted from [4],2026-12-30
 0-unknown,π0,,LIBERO-PLUS,,,success rate,53.6,,,,,,arxiv:2606.04436,0,,2026-06-05
 3dthinkvla-ours-vla-data-3d-reasoning-data-co-training,3DThinkVLA (Ours),VLA data + 3D reasoning data (co-training),LIBERO-PLUS,,,success rate,81.0,,,,,NVIDIA A100 (80GB) for inference,arxiv:2606.04436,1,Average across 7 perturbation dimensions,2026-06-05
+atom-0-5-human-egocentric-real-robot-simulation-stage-i,Atom-0.5,Human egocentric + real robot + simulation (Stage I),LIBERO-PLUS,,,Success Rate,,,,,,,arxiv:2612.15177,1,"improvement over OpenWAM-α: +8.7% (absolute gain stated, exact SR not given)",2026-12-30
+atom-0-5-human-egocentric-real-robot-simulation-stage-ii,Atom-0.5,Human egocentric + real robot + simulation (Stage II),LIBERO-PLUS,,,Success Rate,82.6,,,,,,arxiv:2612.15177,1,,2026-12-30
 dreamwam-unknown,DreamWAM,,LIBERO-PLUS,,,success rate,75.4,,,,,,arxiv:2610.12194,0,externally reported,2026-10-16
 fast-wam-joint-libero-training-set,Fast-WAM-Joint,LIBERO training set,LIBERO-PLUS,,Overall,success rate,68.8,,,,,,arxiv:2610.15585,1,,2026-10-21
 fast-wam-joint-libero-training-set,Fast-WAM-Joint,LIBERO training set,LIBERO-PLUS,,,boundary-to-interior jump ratio,1.84,,,,,,arxiv:2610.15585,1,,2026-10-21
@@ -20996,6 +21115,7 @@ himem-wam-libero,HiMem-WAM,LIBERO,LIBERO-PLUS,,Zero-Shot,success rate,76.0,,,,,,
 minerva-unknown,MINERVA,,LIBERO-PLUS,,,success rate,68.67,,,,,,arxiv:2611.37870,0,,2026-12-12
 miniwam-libero,MiniWAM,LIBERO,LIBERO-PLUS,,,success rate,73.6,,,,,,arxiv:2610.12194,1,,2026-10-16
 openvla-oft-unknown,OpenVLA-OFT,,LIBERO-PLUS,,,success rate,69.9,,,,,,arxiv:2606.04436,0,,2026-06-05
+openwam-unknown,OpenWAM-α,,LIBERO-PLUS,,,Success Rate,69.2,,,,,,arxiv:2612.15177,0,quoted from [37],2026-12-30
 parvulus-libero,Parvulus,LIBERO,LIBERO-PLUS,,,success rate,70.94,,,,,,arxiv:2611.37870,1,,2026-12-12
 pi0-5-embodied-pre-training,pi0.5,embodied pre-training,LIBERO-PLUS,,Overall,success rate,85.7,,,,,,arxiv:2610.15585,0,quoted from paper,2026-10-21
 streamingwam-libero-training-set,StreamingWAM,LIBERO training set,LIBERO-PLUS,,Overall,success rate,79.4,,,,,,arxiv:2610.15585,1,,2026-10-21
@@ -21628,6 +21748,10 @@ cotinyvla-libero-plus-four-suites,CoTinyVLA,LIBERO-Plus (four suites),LIBERO-Plu
 cotinyvla-libero-plus-four-suites,CoTinyVLA,LIBERO-Plus (four suites),LIBERO-Plus,Object,,success rate,87.3,,,,,,arxiv:2607.25487,1,Overall total,2026-07-30
 cotinyvla-libero-plus-four-suites,CoTinyVLA,LIBERO-Plus (four suites),LIBERO-Plus,Goal,,success rate,86.6,,,,,,arxiv:2607.25487,1,Overall total,2026-07-30
 cotinyvla-libero-plus-four-suites,CoTinyVLA,LIBERO-Plus (four suites),LIBERO-Plus,Long,,success rate,80.7,,,,,,arxiv:2607.25487,1,Overall total,2026-07-30
+dagr-k-3-with-fastwam-libero,DAGR (k=3) with FastWAM,LIBERO,LIBERO-Plus,,pooled,success rate,61.7,,,,,,arxiv:2612.14879,1,"proposed method, 4-seed average",2026-12-30
+dagr-k-3-with-flux-2-4b-libero,DAGR (k=3) with FLUX.2 4B,LIBERO,LIBERO-Plus,,pooled,success rate,87.8,,,,,,arxiv:2612.14879,1,"proposed method, 4-seed average",2026-12-30
+dagr-k-3-with-flux-2-9b-libero,DAGR (k=3) with FLUX.2 9B,LIBERO,LIBERO-Plus,,pooled,success rate,88.3,,,,,,arxiv:2612.14879,1,proposed method,2026-12-30
+dagr-k-3-with-omnigen2-libero,DAGR (k=3) with OmniGen2,LIBERO,LIBERO-Plus,,pooled,success rate,74.3,,,,,,arxiv:2612.14879,1,"proposed method, reduced variance",2026-12-30
 dataset-image-replay-aoe-unknown,Dataset image replay + AoE,,LIBERO-Plus,,,success rate,47.0,,,,,,arxiv:2610.16641,1,overall,2026-10-20
 dc-wam-libero-2000-clean-demonstrations,DC-WAM,LIBERO (2000 clean demonstrations),LIBERO-Plus,,,success rate,60.9,,,,,,arxiv:2607.25918,1,,2026-07-30
 deva-libero-plus,DeVA,LIBERO-Plus,LIBERO-Plus,,,success rate,80.8,,,,,,arxiv:2607.24159,1,"10,030 variants, 1 rollout each",2026-07-28
@@ -21680,11 +21804,13 @@ fast-unknown,FAST,,LIBERO-Plus,,,success rate,64.3,,,,,,arxiv:2609.18487,0,Basel
 fast-wam-baseline-libero,FAST-WAM (Baseline),LIBERO,LIBERO-Plus,,,success rate,51.44,,,,,,arxiv:2609.12641,1,Overall mean over 7 perturbations,2026-09-17
 fast-wam-bf16-unknown,Fast-WAM (BF16),,LIBERO-Plus,,,success rate,77.6,,,,,,arxiv:2611.25614,1,,2026-11-21
 fast-wam-idm-libero,Fast-WAM-IDM,LIBERO,LIBERO-Plus,,overall,success rate,71.4,,,,,,arxiv:2612.08628,0,from published evaluations,2026-12-20
+fast-wam-idm-libero,Fast-WAM-IDM,LIBERO,LIBERO-Plus,,,success rate,68.4,,,,,,arxiv:2612.14844,0,always-predict baseline,2026-12-30
 fast-wam-idm-unknown,Fast-WAM-IDM,,LIBERO-Plus,,,success rate (%),72.6,,,,,,arxiv:2610.06280,1,,2026-10-11
 fast-wam-idm-verifier-correction-w-o-anchor-unknown,"Fast-WAM-IDM + Verifier, correction w/o anchor",,LIBERO-Plus,,,success rate (%),72.53,,,,,,arxiv:2610.06280,1,,2026-10-11
 fast-wam-idm-verifier-direct-replanning-unknown,"Fast-WAM-IDM + Verifier, direct replanning",,LIBERO-Plus,,,success rate (%),72.6,,,,,,arxiv:2610.06280,1,,2026-10-11
 fast-wam-joint-libero,Fast-WAM-Joint,LIBERO,LIBERO-Plus,,,success rate (avg over 7 shifts),69.16,,,,,,arxiv:2608.04996,0,Joint video-action inference.,2026-08-06
 fast-wam-joint-libero,Fast-WAM-Joint,LIBERO,LIBERO-Plus,,overall,success rate,68.1,,,,,,arxiv:2612.08628,0,from published evaluations,2026-12-20
+fast-wam-joint-libero,Fast-WAM-Joint,LIBERO,LIBERO-Plus,,,success rate,62.2,,,,,,arxiv:2612.14844,0,latency 543.13 ms/chunk,2026-12-30
 fast-wam-joint-unknown,Fast-WAM-Joint,,LIBERO-Plus,,,success rate,68.7,,,,,,arxiv:2609.33575,0,,2026-10-03
 fast-wam-laq-unknown,Fast-WAM (LAQ),,LIBERO-Plus,,,success rate,76.4,,,,,,arxiv:2611.25614,1,,2026-11-21
 fast-wam-libero,Fast-WAM,LIBERO,LIBERO-Plus,,,success rate,51.5,,,,,,arxiv:2607.28993,0,"Zero-shot, quoted from Zhang et al. 2026d",2026-08-03
@@ -21706,6 +21832,7 @@ fast-wam-libero,Fast-WAM,LIBERO,LIBERO-Plus,,,success rate,51.5,,,,,,arxiv:2611.
 fast-wam-libero,Fast-WAM,LIBERO,LIBERO-Plus,,,success rate,51.5,627.1,ms,,,A100 GPU,arxiv:2611.31740,0,Baseline from Table 2,2026-11-29
 fast-wam-libero,Fast-WAM,LIBERO,LIBERO-Plus,,,average success rate,49.5,,,,,,arxiv:2611.41489,0,zero-shot,2026-12-17
 fast-wam-libero,Fast-WAM,LIBERO,LIBERO-Plus,,overall,success rate,49.7,,,,,,arxiv:2612.08628,0,from published evaluations,2026-12-20
+fast-wam-libero,Fast-WAM,LIBERO,LIBERO-Plus,,,success rate,49.1,,,,,,arxiv:2612.14844,0,direct (never predict) baseline,2026-12-30
 fast-wam-libero-40-spatial-object-goal-long,Fast-WAM,"LIBERO-40 (Spatial, Object, Goal, Long)",LIBERO-Plus,,,success rate,49.33,,,,,,arxiv:2611.31195,0,"K=10 ODE steps, quoted from paper",2026-11-27
 fast-wam-libero-four-task-suites,Fast-WAM,LIBERO (four task suites),LIBERO-Plus,,,success rate,70.43,,,,,,arxiv:2609.20709,0,quoted baseline; latency 260.1 ms,2026-09-18
 fast-wam-libero-robotwin-2-0,Fast-WAM,"LIBERO, RoboTwin 2.0",LIBERO-Plus,,OOD,success rate,51.5,,,,,,arxiv:2610.16355,0,,2026-10-20
@@ -21771,6 +21898,7 @@ fastwam-libero,FastWAM,LIBERO,LIBERO-Plus,,all perturbations,success rate,49.7,,
 fastwam-libero,FastWAM,LIBERO,LIBERO-Plus,,full,success rate,51.5,,,,,,arxiv:2610.17638,0,from Table 1,2026-10-20
 fastwam-libero-2000-clean-demonstrations,FastWAM,LIBERO (2000 clean demonstrations),LIBERO-Plus,,,success rate,51.5,,,,,,arxiv:2607.25918,1,,2026-07-30
 fastwam-libero-robotwin-2-0,FastWAM,LIBERO + RoboTwin 2.0,LIBERO-Plus,,,average success rate,51.5,2.0,FPS,,,,arxiv:2612.05117,0,Baseline,2026-12-20
+fastwam-reproduced-libero,FastWAM (reproduced),LIBERO,LIBERO-Plus,,pooled,success rate,57.6,,,,,,arxiv:2612.14879,1,"reproduced baseline, 4-seed average",2026-12-30
 fastwam-unknown,FastWAM,,LIBERO-Plus,,,success rate,52.05,,,,,,arxiv:2608.24714,1,,2026-08-26
 fastwam-unknown,FastWAM,,LIBERO-Plus,,,success rate,51.5,,,,,,arxiv:2609.37250,0,baseline from other paper,2026-10-07
 fastwam-unknown,FastWAM,,LIBERO-Plus,,,success rate,53.5,,,,,,arxiv:2610.12886,1,Total aggregate,2026-10-18
@@ -21876,11 +22004,14 @@ iflytek-embodied-omni-multi-source-mixture,iFLYTEK-Embodied-Omni,multi-source mi
 image-wam-unknown,Image-WAM,,LIBERO-Plus,,out-of-distribution,success rate,83.1,,,,,,arxiv:2610.03391,0,,2026-10-12
 imagewam-baseline-libero,ImageWAM (Baseline),LIBERO,LIBERO-Plus,,,success rate,83.02,,,,,,arxiv:2609.12641,1,Overall mean over 7 perturbations,2026-09-17
 imagewam-flow-action-visual-libero,ImageWAM Δ-flow (action + visual),LIBERO,LIBERO-Plus,Overall (7 perturbation categories),,success rate,88.55,,,,,,arxiv:2610.15794,1,State-of-the-art generalization,2026-10-21
+imagewam-flux-2-4b-reproduced-libero,ImageWAM (FLUX.2 4B-reproduced),LIBERO,LIBERO-Plus,,pooled,success rate,81.8,,,,,,arxiv:2612.14879,1,"reproduced baseline, 4-seed average",2026-12-30
+imagewam-flux-2-9b-reproduced-libero,ImageWAM (FLUX.2 9B-reproduced),LIBERO,LIBERO-Plus,,pooled,success rate,84.8,,,,,,arxiv:2612.14879,1,reproduced baseline,2026-12-30
 imagewam-libero,ImageWAM,LIBERO,LIBERO-Plus,,,Overall success rate,81.6,,,,,,arxiv:2609.28339,0,,2026-09-25
 imagewam-libero,ImageWAM,LIBERO,LIBERO-Plus,,full,success rate,83.1,,,,,,arxiv:2610.17638,0,baseline,2026-10-20
 imagewam-libero-demonstrations,ImageWAM,LIBERO demonstrations,LIBERO-Plus,Overall,,success rate,81.6,,,,,,arxiv:2611.30963,0,,2026-11-27
 imagewam-libero-demonstrations,ImageWAM,LIBERO demonstrations,LIBERO-Plus,,Average,success rate,82.9,,,,,,arxiv:2611.37674,0,Quoted from Zhang et al. 2026,2026-12-12
 imagewam-lit-libero,ImageWAM (LIT),LIBERO,LIBERO-Plus,,,success rate,86.89,,,,,,arxiv:2609.12641,1,Overall mean over 7 perturbations,2026-09-17
+imagewam-omnigen2-reproduced-libero,ImageWAM (OmniGen2-reproduced),LIBERO,LIBERO-Plus,,pooled,success rate,59.2,,,,,,arxiv:2612.14879,1,"reproduced baseline, high variance",2026-12-30
 imagewam-ours-libero,ImageWAM+Ours,LIBERO,LIBERO-Plus,,full,success rate,85.42,,,,,,arxiv:2610.17638,1,transfer with register and FM supervision,2026-10-20
 imagewam-unknown,ImageWAM,,LIBERO-Plus,,,success rate,83.1,,,,,,arxiv:2607.23969,0,Generative WAM,2026-07-28
 imagewam-unknown,ImageWAM,,LIBERO-Plus,,,success rate,83.1,,,,,,arxiv:2609.37250,0,baseline from other paper,2026-10-07
@@ -21982,6 +22113,12 @@ nf-vla-libero,NF-VLA,LIBERO,LIBERO-Plus,Light,,success rate,96.9,,,,,,arxiv:2611
 nf-vla-libero,NF-VLA,LIBERO,LIBERO-Plus,Background,,success rate,87.4,,,,,,arxiv:2611.20314,1,,2026-11-17
 nf-vla-libero,NF-VLA,LIBERO,LIBERO-Plus,Noise,,success rate,75.8,,,,,,arxiv:2611.20314,1,,2026-11-17
 nf-vla-libero,NF-VLA,LIBERO,LIBERO-Plus,Layout,,success rate,83.7,,,,,,arxiv:2611.20314,1,,2026-11-17
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO-Plus,overall,,success rate,77.32,,,,,,arxiv:2612.46933,1,Targeted correction; original 45.69%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO-Plus,Viewpoint,,success rate,73.68,,,,,,arxiv:2612.46933,1,Targeted correction; original 9.47%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO-Plus,Lighting,,success rate,92.31,,,,,,arxiv:2612.46933,1,Targeted correction; original 64.84%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO-Plus,Background,,success rate,66.67,,,,,,arxiv:2612.46933,1,Targeted correction; original 58.97%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO-Plus,Layout,,success rate,78.26,,,,,,arxiv:2612.46933,1,Targeted correction; original 65.22%,2026-12-30
+nfunc-libero-single-skills,NFunc,LIBERO single skills,LIBERO-Plus,Distractors,,success rate,69.23,,,,,,arxiv:2612.46933,1,Targeted correction; original 53.85%,2026-12-30
 no-reasoning-unknown,No Reasoning,,LIBERO-Plus,,,success rate,67.6,,,,,H100,arxiv:2610.17540,1,,2026-10-20
 nominal-only-baseline-standard-libero-nominal-camera-data,Nominal-only baseline,standard LIBERO nominal-camera data,LIBERO-Plus,,camera track (C1/C2/C3 aggregate),success rate,16.8,,,,,,arxiv:2608.06965,1,"from Table 1, 'Camera' column",2026-08-10
 nora-unknown,NORA,,LIBERO-Plus,,,success rate,39.0,,,,,,arxiv:2608.04396,0,,2026-08-06
@@ -22071,6 +22208,9 @@ ovoa-vla-base-only-libero,OVOA-VLA (Base-only),LIBERO,LIBERO-Plus,Robot initiali
 ovoa-vla-full-libero,OVOA-VLA (Full),LIBERO,LIBERO-Plus,,,success rate,88.1,,,,,,arxiv:2611.26161,1,overall,2026-11-21
 ovoa-vla-full-libero,OVOA-VLA (Full),LIBERO,LIBERO-Plus,Camera perturbation,,success rate,75.4,,,,,,arxiv:2611.26161,1,,2026-11-21
 ovoa-vla-full-libero,OVOA-VLA (Full),LIBERO,LIBERO-Plus,Robot initialization perturbation,,success rate,88.4,,,,,,arxiv:2611.26161,1,,2026-11-21
+pad-libero,PAD,LIBERO,LIBERO-Plus,,,success rate,73.7,,,,,,arxiv:2612.14844,1,prediction invoked on 58.9% of chunks,2026-12-30
+pad-libero,PAD,LIBERO,LIBERO-Plus,,,inference speedup,1.35,,,,,"RTX 4090, BF16, no compilation",arxiv:2612.14844,1,vs Fast-WAM-IDM; mean latency 480.71 ms/chunk vs 646.76 ms/chunk,2026-12-30
+pad-libero,PAD,LIBERO,LIBERO-Plus,,,prediction rate,58.9,,,,,,arxiv:2612.14844,1,fraction of executed chunks routed to predictive branch,2026-12-30
 patchwam-libero-plus-augmented-data,PatchWAM,LIBERO-Plus augmented data,LIBERO-Plus,,,success rate,91.8,,,,,,arxiv:2609.25961,1,,2026-09-25
 pave-expert-demonstrations-evolution-data-ddemo-d-k,PAVE,expert demonstrations + evolution data (Ddemo ∪ D≤k),LIBERO-Plus,,,success rate,73.2,,,,,,arxiv:2608.30378,1,std 0.8,2026-09-01
 pdrvla-publicly-available-cross-embodiment-corpus-real-robot-umi-simulation-vl-data-synthesized-egodex-subtask-and-ecot-annotations,PDRVLA,"Publicly available cross-embodiment corpus (real-robot, UMI, simulation, VL data; synthesized EgoDex, subtask, and ECoT annotations)",LIBERO-Plus,,,success rate,89.9,,,,,,arxiv:2610.37381,1,,2026-10-28
@@ -22141,6 +22281,7 @@ ript-vla-unknown,RIPT-VLA,,LIBERO-Plus,,,task success rate,72.0,,,,,,arxiv:2610.
 robo2vlm-unknown,Robo2VLM,,LIBERO-Plus,,zero-shot,success rate,86.4,,,,,,arxiv:2611.35161,0,Quoted from other paper,2026-12-13
 roboharness-libero-spatial-libero-goal-libero-long-libero-object,RoboHarness,"LIBERO-Spatial, LIBERO-Goal, LIBERO-Long, LIBERO-Object",LIBERO-Plus,,,success rate,93.2,,,,,,arxiv:2607.18060,1,Average over 8 perturbations,2026-07-21
 robust-wam-libero,Robust-WAM,LIBERO,LIBERO-Plus,,all perturbations,success rate,58.9,,,,,,arxiv:2608.05903,1,on FastWAM backbone,2026-08-07
+robust-wam-libero,Robust-WAM,LIBERO,LIBERO-Plus,,,success rate,58.9,,,,,,arxiv:2612.14844,0,Fast-WAM backbone,2026-12-30
 root-libero,ROOT,LIBERO,LIBERO-Plus,Background,,success rate,61.2,,,,,,arxiv:2611.39284,1,ROOT on Faster-WAM; gain +25.9pp,2026-12-19
 rovla-libero-all-four-suites-libero-spatial-libero-object-libero-goal-libero-long,RoVLA,"LIBERO (all four suites: LIBERO-Spatial, LIBERO-Object, LIBERO-Goal, LIBERO-Long)",LIBERO-Plus,,zero-shot disturbance generalization,success rate,74.3,,,,,,arxiv:2605.19678,1,"Fine-tuned on LIBERO, tested on LIBERO-Plus",2026-06-04
 rovla-libero-plus-perturbation-augmented-training-split,RoVLA,LIBERO-Plus perturbation-augmented training split,LIBERO-Plus,,disturbance-exposed generalization,success rate,82.0,,,,,,arxiv:2605.19678,1,Fine-tuned on LIBERO-Plus,2026-06-04
@@ -22200,6 +22341,7 @@ splinewam-window-unknown,SplineWAM-Window,,LIBERO-Plus,,,success rate,73.3,,,,,,
 srewam-wrapper-explicit-libero-plus,SReWAM (Wrapper-Explicit),LIBERO-Plus,LIBERO-Plus,,,success rate,78.9,,,,,,arxiv:2611.36798,1,"1-step denoising, JEPA-WAM backbone",2026-12-13
 srpo-aug-unknown,SRPO (aug.),,LIBERO-Plus,,,success rate,82.1,,,,,,arxiv:2611.32053,0,,2026-11-29
 st-wam-libero,ST-WAM,LIBERO,LIBERO-Plus,,,success rate,72.8,,,,,,arxiv:2607.28993,1,"Zero-shot, overall across 7 perturbations",2026-08-03
+st-wam-libero,ST-WAM,LIBERO,LIBERO-Plus,,,success rate,72.8,,,,,,arxiv:2612.14844,0,,2026-12-30
 staged-bc-vg-then-dynamics-libero,Staged (BC+VG then dynamics),LIBERO,LIBERO-Plus,,,success rate,83.15,,,,,,arxiv:2609.24048,1,,2026-09-23
 standard-fine-tuning-control-robotwin-2-0,Standard fine-tuning control,RoboTwin 2.0,LIBERO-Plus,,Level 5,success rate,46.49,,,,,,arxiv:2611.30204,1,,2026-11-27
 standard-rvq-unknown,Standard RVQ,,LIBERO-Plus,,,success rate,60.4,,,,,,arxiv:2609.18487,0,Baseline from Table 1,2026-09-18
@@ -22495,12 +22637,18 @@ vla-adapter-unknown,VLA-Adapter,,LIBERO-Pro-Swap,,,average success rate,1.7,,,,,
 0-5-unknown,π0.5,,LIBERO-Pro2.0,,static,success rate,66.7,,,,,,arxiv:2610.24587,1,,2026-10-25
 anchor-align-unknown,Anchor-Align,,LIBERO-Pro2.0,,static,success rate,55.9,,,,,,arxiv:2610.24587,1,,2026-10-25
 cosmos-policy-unknown,Cosmos Policy,,LIBERO-Pro2.0,,static,success rate,70.8,,,,,,arxiv:2610.24587,1,,2026-10-25
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO-Pro2.0,,,PSNR,30.59,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO-Pro2.0,,,SSIM,0.928,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO-Pro2.0,,,LPIPS,0.032,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-w-fixed-weights-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld w/ fixed weights,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO-Pro2.0,,,PSNR,29.48,,,,,,arxiv:2612.15199,1,,2026-12-30
 fastwam-unknown,FastWAM,,LIBERO-Pro2.0,,static,success rate,55.9,,,,,,arxiv:2610.24587,1,,2026-10-25
 lingbot-va-unknown,LingBot-VA,,LIBERO-Pro2.0,,static,success rate,68.7,,,,,,arxiv:2610.24587,1,,2026-10-25
 openvla-oft-libero-plus,OpenVLA-OFT,LIBERO-Plus,LIBERO-Pro2.0,,static,success rate,58.9,,,,,,arxiv:2610.24587,1,,2026-10-25
 openvla-unknown,OpenVLA,,LIBERO-Pro2.0,,static,success rate,33.9,,,,,,arxiv:2610.24587,1,,2026-10-25
 ours-libero-pro2-0-8-training-tasks,Ours,LIBERO-Pro2.0 (8 training tasks),LIBERO-Pro2.0,,transfer,success rate,70.1,,,,,,arxiv:2610.24587,1,,2026-10-25
 prewam-droid-something-something-v2,PreWAM,DROID + Something-Something V2,LIBERO-Pro2.0,,Static,success rate,64.0,,,,,,arxiv:2611.31901,1,static perturbations,2026-11-29
+recent-8-rlbench-robocasa-robomimic-droid-robotwin-2-0,Recent-8,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",LIBERO-Pro2.0,,,PSNR,28.82,,,,,,arxiv:2612.15199,0,,2026-12-30
+syncworld-unknown,SyncWorld,,LIBERO-Pro2.0,,,PSNR,28.87,,,,,,arxiv:2612.15199,0,SyncWorld w/o calib.,2026-12-30
 0-5-unknown,π0.5,,LIBERO-RIG,,all four suites,success rate,0.969,,,,,,arxiv:2610.18843,1,Nominal (unperturbed),2026-10-19
 0-unknown,π0,,LIBERO-RIG,,all four suites,success rate,0.919,,,,,,arxiv:2610.18843,1,Nominal (unperturbed),2026-10-19
 claude-opus-5-claude-code-unknown,Claude Opus 5 (Claude Code),,LIBERO-RIG,,TEST,success rate gain,66.0,,,,,,arxiv:2610.18792,1,Session term (Vanilla - best-of-3) points.,2026-10-19
@@ -23234,6 +23382,7 @@ sutrack-b224-unknown,SUTrack-B224,,LasHeR,,Occ-20,IoUout,0.0234,,,,,,arxiv:2612.
 vipt-unknown,ViPT,,LasHeR,,Occ-20,PR,49.54,,,,,,arxiv:2612.39117,0,,2026-12-24
 vipt-unknown,ViPT,,LasHeR,,Occ-20,SR,41.89,,,,,,arxiv:2612.39117,0,,2026-12-24
 vipt-unknown,ViPT,,LasHeR,,Occ-20,IoUout,0.0251,,,,,,arxiv:2612.39117,0,,2026-12-24
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,Last Exam,,,Score,73.54,,,,,,arxiv:2612.47147,1,,2026-12-30
 fast-unknown,FAST,,Latency,,,inference latency,332.0,,ms,,,,arxiv:2606.14752,1,"LM-tokid → action, from Fig 7",2026-06-17
 rdt2-vq-unknown,RDT2 VQ,,Latency,,,inference latency,758.0,,ms,,,,arxiv:2606.14752,1,"LM-tokid → action, from Fig 7",2026-06-17
 x-tokenizer-unknown,X-Tokenizer,,Latency,,,inference latency,324.0,,ms,,,,arxiv:2606.14752,1,"LM-tokid → action, from Fig 7",2026-06-17
@@ -23478,6 +23627,13 @@ motionjepa-idm-unknown,MotionJEPA+IDM,,LeWorldModel-Distractors (mean),,,success
 motionjepa-idm-unknown,MotionJEPA+IDM,,LeWorldModel-Distractors (mean),,,success rate (50-step),71.6,,,,,,arxiv:2609.23881,1,Best overall results,2026-09-23
 motionjepa-unknown,MotionJEPA,,LeWorldModel-Distractors (mean),,,success rate (25-step),81.8,,,,,,arxiv:2609.23881,1,Best standalone mean performance,2026-09-23
 motionjepa-unknown,MotionJEPA,,LeWorldModel-Distractors (mean),,,success rate (50-step),70.3,,,,,,arxiv:2609.23881,1,Best standalone mean performance,2026-09-23
+vividworld-unknown,VividWorld,,Leap of Faith,,,Contact violations,0.0,,,,,,arxiv:2612.46643,1,Target: 0,2026-12-30
+vividworld-unknown,VividWorld,,Leap of Faith,,,Peak backface ratio,0.02,,,,,,arxiv:2612.46643,1,Target: ≤0.20%; excludes three impact frames in the straw (0.222%),2026-12-30
+vividworld-unknown,VividWorld,,Leap of Faith,,,Loop wrap drift,0.0,,,,,,arxiv:2612.46643,1,Target: ≤10 mm,2026-12-30
+vividworld-unknown,VividWorld,,Leap of Faith,,,Sampled-view mean,0.616,,,,,,arxiv:2612.46643,1,Target: ≥0.70,2026-12-30
+vividworld-unknown,VividWorld,,Leap of Faith,,,Lowest-quarter mean,0.554,,,,,,arxiv:2612.46643,1,Target: ≥0.60,2026-12-30
+vividworld-unknown,VividWorld,,Leap of Faith,,,Viewpoint gap,0.012,,,,,,arxiv:2612.46643,1,Target: ≤0.15,2026-12-30
+vividworld-unknown,VividWorld,,Leap of Faith,,,Motion mean,0.566,,,,,,arxiv:2612.46643,1,Target: ≥0.80,2026-12-30
 rl-cp-10-demonstrations-per-task,RL-CP,10 demonstrations per task,Learner-update efficiency,Centrifuge Tube Loading,,learner steps/s,2.21,,,,,,arxiv:2608.27079,1,Prefix KV cache off; K=1,2026-08-28
 rl-fm-10-demonstrations-per-task,RL-FM,10 demonstrations per task,Learner-update efficiency,Centrifuge Tube Loading,,learner steps/s,1.99,,,,,,arxiv:2608.27079,1,Prefix KV cache off; K=10,2026-08-28
 0-5-task-specific-sft-on-15-demonstrations,π0.5,Task-specific SFT on 15 demonstrations,Lever Press,,,success rate,0.0,,,,,,arxiv:2612.05206,1,"30 autonomous episodes, step 4000",2026-12-20
@@ -24754,6 +24910,7 @@ cowm-libero-egodex-1-119-paired-segments,CoWM,"LIBERO + EgoDex (1,119 paired seg
 cql-maniskill-offline,CQL,ManiSkill (offline),ManiSkill,,,success rate,15.7,,,,,,arxiv:2606.26006,0,Average over 6 tasks,2026-06-25
 ctrl-world-maniskill-official-split,Ctrl-World,ManiSkill official split,ManiSkill,Overall,,WorldSimProbe Overall Score (0-100),57.2,,,,,,arxiv:2608.09298,1,,2026-08-11
 ctrl-world-rlbench-robocasa-robomimic-droid,Ctrl-World,"RLBench, RoboCasa, RoboMimic, DROID",ManiSkill,,,FID,26.5,,,,,,arxiv:2609.09155,0,Baseline from Table 1,2026-09-09
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",ManiSkill,,N=0,PSNR,25.56,,,,,,arxiv:2612.15199,1,Test-time scaling,2026-12-30
 dgpo-sft-checkpoint-from-rl,DGPO,SFT checkpoint from πRL,ManiSkill,,held-out layouts,success rate,58.1,,,,,,arxiv:2611.29646,0,Iteration 400,2026-11-27
 diffusion-policy-dp-demonstration-trajectories,Diffusion Policy (DP),demonstration trajectories,ManiSkill,aggregate over 4 tasks,,mean success rate gain (pp),17.5,,,,,,arxiv:2606.16504,1,Table 1,2026-06-16
 dreamdojo-maniskill-official-split,DreamDojo,ManiSkill official split,ManiSkill,Overall,,WorldSimProbe Overall Score (0-100),56.8,,,,,,arxiv:2608.09298,1,,2026-08-11
@@ -26054,6 +26211,16 @@ nesy-wm-no-sup-minigrid-small-minigrid-large-miniworld-small-miniworld-large-sok
 nesy-wm-partial-sup-minigrid-small-minigrid-large-miniworld-small-miniworld-large-sokoban,NeSy-WM (partial sup.),"MiniGrid-small, MiniGrid-large, MiniWorld-small, MiniWorld-large, Sokoban",MiniGrid-small,training,,average return,,,,,,,arxiv:2608.17959,1,Figure 3; outperforms Dreamer,2026-08-19
 nesy-wm-partial-sup-minigrid-small-minigrid-large-miniworld-small-miniworld-large-sokoban,NeSy-WM (partial sup.),"MiniGrid-small, MiniGrid-large, MiniWorld-small, MiniWorld-large, Sokoban",MiniGrid-small,Easy,,success rate,,,,,,,arxiv:2608.17959,1,Table 1; delta=0.0,2026-08-19
 nesy-wm-partial-sup-minigrid-small-minigrid-large-miniworld-small-miniworld-large-sokoban,NeSy-WM (partial sup.),"MiniGrid-small, MiniGrid-large, MiniWorld-small, MiniWorld-large, Sokoban",MiniGrid-small,Medium,,success rate,0.67,,,,,,arxiv:2608.17959,1,Table 1; delta=0.0,2026-08-19
+sol-attn2-qad-unknown,Sol-Attn2 + QAD,,MiniMax H3,FL2VA,"8 steps, 14.4 s video",speedup,3.69,,,,,NVIDIA B300,arxiv:2612.45446,1,"80% sparsity, W4A4 QAD, end-to-end over dense HyperFlow",2026-12-30
+sol-attn2-sol-engine-qad-unknown,Sol-Attn2 + Sol-Engine + QAD,,MiniMax H3,10 s video generation,"8 steps, 90% sparsity",latency,13.3,,s,,,NVIDIA B300,arxiv:2612.45446,1,"full-stack optimization, 4.69x speedup over dense",2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,T2VA,"50 steps, 1344x768, 10 s, 74K tokens",speedup,1.73,,,,,NVIDIA B300,arxiv:2612.45446,1,"80% sparsity, end-to-end over FA4",2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,FL2VA,"8 steps, 1344x768, 10 s, 75K tokens",speedup,1.62,,,,,NVIDIA B300,arxiv:2612.45446,1,"80.2% sparsity, end-to-end over FA4",2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,Ref2VA,"6 steps, 1344x768, 10 s, 103K tokens",speedup,2.05,,,,,NVIDIA B300,arxiv:2612.45446,1,"80.2% sparsity, end-to-end over FA4",2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,T2VA,"50 steps, 1344x768, 10 s, 74K tokens",VBench Avg,84.43,,,,,NVIDIA B300,arxiv:2612.45446,1,80% sparsity,2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,FL2VA,"8 steps, 1344x768, 10 s, 75K tokens",VBench Avg,85.5,,,,,NVIDIA B300,arxiv:2612.45446,1,80.2% sparsity,2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,Ref2VA,"6 steps, 1344x768, 10 s, 103K tokens",VBench Avg,87.12,,,,,NVIDIA B300,arxiv:2612.45446,1,80.2% sparsity,2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,attention kernel,"64K tokens, B1-H56-D128, 80% sparsity",speedup,10.9,,,,,NVIDIA B300,arxiv:2612.45446,1,over FlashAttention-4,2026-12-30
+sol-attn2-unknown,Sol-Attn2,,MiniMax H3,T2VA,"50 steps, 1344x768, 10 s, 74K tokens",latency,219.8,,s,,,NVIDIA B300,arxiv:2612.45446,1,80% sparsity,2026-12-30
 blockalign-minimax-h3,BlockAlign,MiniMax-H3,MiniMax-H3,,,human preference win rate (non-tie),59.7,,,,,,arxiv:2611.20351,1,vs PDD baseline,2026-11-17
 blockalign-minimax-h3,BlockAlign,MiniMax-H3,MiniMax-H3,,,mean absolute score (1-5),3.7,,,,,,arxiv:2611.20351,1,gpt-6-astra evaluation,2026-11-17
 blockalign-minimax-h3,BlockAlign,MiniMax-H3,MiniMax-H3,,,human preference win rate (wins/losses),51.3,,,,,,arxiv:2611.20351,1,51.3% vs 34.7% wins/losses vs PDD,2026-11-17
@@ -26079,6 +26246,7 @@ deltaquant-unknown,DeltaQuant,,MiniMax-H3 Fast,,4 steps,LPIPS,0.535,,,,,,arxiv:2
 kli-quant-unknown,KLI-Quant,,MiniMax-H3 Fast,,4 steps,LPIPS,0.524,,,,,,arxiv:2611.40827,1,,2026-12-05
 kli-quant-unknown,KLI-Quant,,MiniMax-H3 Fast,,4 steps,PSNR,14.12,,,,,,arxiv:2611.40827,1,,2026-12-05
 svdq-unknown,SVDQ,,MiniMax-H3 Fast,,4 steps,LPIPS,0.539,,,,,,arxiv:2611.40827,1,baseline,2026-12-05
+sol-attn2-unknown,Sol-Attn2,,MiniMax-H3-Image,4K image editing,"6 steps, 4 references, 37.0K tokens",speedup,1.38,,,,,NVIDIA B300,arxiv:2612.45446,1,"79.2% sparsity, end-to-end over FA4",2026-12-30
 convgru-minislope,ConvGRU,MiniSlope,MiniSlope,,,J1:5 joint prediction error,0.8891,,,,,,arxiv:2609.22858,1,,2026-09-23
 convgru-minislope,ConvGRU,MiniSlope,MiniSlope,,,offline action-selection regret,0.1432,,,,,,arxiv:2609.22858,1,,2026-09-23
 history-transformer-minislope,History Transformer,MiniSlope,MiniSlope,,,J1:5 joint prediction error,0.871,,,,,,arxiv:2609.22858,1,,2026-09-23
@@ -26873,6 +27041,11 @@ motiondirector-wan-custom-multi-concept-video-dataset-20-content-32-style-20-mot
 unziplora-flexiact-unknown,UnzipLoRA + FlexiAct,,Multi-Concept Video Customization (4 tasks),,,CLIP-T,0.348,,,,,,arxiv:2606.26668,1,,2026-06-26
 unziplora-flexiact-unknown,UnzipLoRA + FlexiAct,,Multi-Concept Video Customization (4 tasks),,,Motion Fidelity,0.491,,,,,,arxiv:2606.26668,1,,2026-06-26
 unziplora-flexiact-unknown,UnzipLoRA + FlexiAct,,Multi-Concept Video Customization (4 tasks),,,PickScore,0.209,,,,,,arxiv:2606.26668,1,,2026-06-26
+guidestar-unified-openvid-1m-miradata-60k-clips-all-conditions,GuideStar-Unified,"OpenVid-1M, MiraData (60K clips) [all conditions]",Multi-Condition Control,Normal,,cosine similarity,0.9791,,,,,,arxiv:2612.46257,1,,2026-12-30
+guidestar-unified-openvid-1m-miradata-60k-clips-all-conditions,GuideStar-Unified,"OpenVid-1M, MiraData (60K clips) [all conditions]",Multi-Condition Control,Depth,,Pearson correlation,0.9482,,,,,,arxiv:2612.46257,1,,2026-12-30
+guidestar-unified-openvid-1m-miradata-60k-clips-all-conditions,GuideStar-Unified,"OpenVid-1M, MiraData (60K clips) [all conditions]",Multi-Condition Control,Canny,,F1@3px,0.724,,,,,,arxiv:2612.46257,1,,2026-12-30
+guidestar-unified-openvid-1m-miradata-60k-clips-all-conditions,GuideStar-Unified,"OpenVid-1M, MiraData (60K clips) [all conditions]",Multi-Condition Control,Sketch,,F1@3px,0.7747,,,,,,arxiv:2612.46257,1,,2026-12-30
+guidestar-unified-openvid-1m-miradata-60k-clips-all-conditions,GuideStar-Unified,"OpenVid-1M, MiraData (60K clips) [all conditions]",Multi-Condition Control,HED,,F1@3px,0.6435,,,,,,arxiv:2612.46257,1,,2026-12-30
 dreambooth-multi-db-dreambench-subjects,DreamBooth,Multi-DB (DreamBench subjects),Multi-DB,,,Identity Preservation (IP),0.422,,,,,,arxiv:2611.16897,0,1.3B backbone,2026-11-13
 dreambooth-multi-db-dreambench-subjects,DreamBooth,Multi-DB (DreamBench subjects),Multi-DB,,,Textual Alignment (TA),0.652,,,,,,arxiv:2611.16897,0,1.3B backbone,2026-11-13
 phantom-unknown,Phantom,,Multi-DB,,,Identity Preservation (IP),0.51,,,,,,arxiv:2611.16897,0,1.3B backbone,2026-11-13
@@ -27136,6 +27309,13 @@ nwm-nasa-c-mapss,NWM,NASA C-MAPSS,NASA C-MAPSS,FD004,test (RUL ≤ 30 vs RUL ≥
 nwm-nasa-c-mapss,NWM,NASA C-MAPSS,NASA C-MAPSS,FD004,test (RUL ≤ 30 vs RUL ≥ 125),AUPRC,0.995,,,,,,arxiv:2606.22261,1,full-boundary calibration,2026-06-23
 nwm-nasa-c-mapss,NWM,NASA C-MAPSS,NASA C-MAPSS,FD004,test (RUL ≤ 30 vs RUL ≥ 125),F1,0.9693,,,,,,arxiv:2606.22261,1,full-boundary calibration,2026-06-23
 nwm-nasa-c-mapss,NWM,NASA C-MAPSS,NASA C-MAPSS,FD004,test (RUL ≤ 30 vs RUL ≥ 125),Balanced Accuracy,0.9821,,,,,,arxiv:2606.22261,1,full-boundary calibration,2026-06-23
+como-gjm-nasa-calipso-kinova-gen3,CoMo-GJM,NASA CALIPSO + Kinova Gen3,NASA CALIPSO + Kinova Gen3,Zero-shot 4-target capture (ID mean),,Capture SR,30.0,0.86,ms/step,,,,arxiv:2612.14830,1,100 ep,2026-12-30
+como-gjm-nasa-calipso-kinova-gen3,CoMo-GJM,NASA CALIPSO + Kinova Gen3,NASA CALIPSO + Kinova Gen3,Zero-shot 4-target capture (OOD mean),,Capture SR,23.3,,,,,,arxiv:2612.14830,1,60 ep,2026-12-30
+como-wm-full-nasa-calipso-kinova-gen3,CoMo-WM (Full),NASA CALIPSO + Kinova Gen3,NASA CALIPSO + Kinova Gen3,OOD open-loop (H=25),,Target Position Error,2.49,,,,,,arxiv:2612.14830,1,mean ± 0.17 cm,2026-12-30
+como-wm-full-nasa-calipso-kinova-gen3,CoMo-WM (Full),NASA CALIPSO + Kinova Gen3,NASA CALIPSO + Kinova Gen3,OOD open-loop (H=25),,Target Rotation Error,4.28,,,,,,arxiv:2612.14830,1,mean ± 0.22°,2026-12-30
+como-wm-full-nasa-calipso-kinova-gen3,CoMo-WM (Full),NASA CALIPSO + Kinova Gen3,NASA CALIPSO + Kinova Gen3,OOD open-loop (H=25),,Mass Pearson r,0.63,,,,,,arxiv:2612.14830,1,± 0.06,2026-12-30
+fair-cad-oracle-unknown,Fair CAD Oracle,,NASA CALIPSO + Kinova Gen3,Zero-shot 4-target capture (ID mean),,Capture SR,56.0,,,,,,arxiv:2612.14830,0,100 ep,2026-12-30
+fair-cad-oracle-unknown,Fair CAD Oracle,,NASA CALIPSO + Kinova Gen3,Zero-shot 4-target capture (OOD mean),,Capture SR,48.3,,,,,,arxiv:2612.14830,0,60 ep,2026-12-30
 1b-ours-natix-trajectory-post-training,1B* (ours),NATIX + trajectory post-training,NATIX,2.5s video generation,"test (2,000 videos, balanced)",FID_Inception,4.41,,,,,,arxiv:2608.28404,1,Trajectory-conditioned model,2026-08-31
 1b-ours-natix-trajectory-post-training,1B* (ours),NATIX + trajectory post-training,NATIX,2.5s video generation,"test (2,000 videos, balanced)",FVD_I3D,32.86,,,,,,arxiv:2608.28404,1,Trajectory-conditioned model,2026-08-31
 9b-ours-natix-trajectory-post-training,9B* (ours),NATIX + trajectory post-training,NATIX,2.5s video generation,"test (2,000 videos, balanced)",FID_Inception,4.03,,,,,,arxiv:2608.28404,1,Trajectory-conditioned model,2026-08-31
@@ -27244,6 +27424,7 @@ frozen-wote-unknown,Frozen WoTE,,NAVSIM,,controller-shift,PDMS,87.976,,,,,,arxiv
 frozen-wote-unknown,Frozen WoTE,,NAVSIM,,controller-shift,PDMS (low-score subset),32.038,,,,,,arxiv:2610.22041,1,Frozen WoTE PDMS < 80 subset,2026-10-22
 gats-wm-10-budget-navsim,GATS-WM (10% budget),NAVSIM,NAVSIM,planning,,EPDMS,87.9,,,18.0,GFLOPs (world model + planner),,arxiv:2610.40935,1,,2026-11-02
 gats-wm-25-budget-navsim,GATS-WM (25% budget),NAVSIM,NAVSIM,planning,,EPDMS,88.9,,,68.0,GFLOPs (world model + planner),,arxiv:2610.40935,1,surpasses dense baseline at 6.6x fewer FLOPs,2026-11-02
+geoauto-navsim,GeoAuto,NAVSIM,NAVSIM,,,PDMS,,,,,,,arxiv:2612.15210,1,Highest PDMS among compared methods; exact value not stated,2026-12-30
 geocotdrive-navsim-planninggrounding,GeoCoTDrive,NAVSIM + PlanningGrounding,NAVSIM,,navtest,PDMS,87.6,,,,,,arxiv:2610.10390,1,Closed-loop,2026-10-14
 geocotdrive-navsim-planninggrounding,GeoCoTDrive,NAVSIM + PlanningGrounding,NAVSIM,,navtest,NC,98.4,,,,,,arxiv:2610.10390,1,No-at-fault collisions,2026-10-14
 geocotdrive-navsim-planninggrounding,GeoCoTDrive,NAVSIM + PlanningGrounding,NAVSIM,,navtest,DAC,95.6,,,,,,arxiv:2610.10390,1,Drivable area compliance,2026-10-14
@@ -28381,6 +28562,10 @@ dita-roboact-worldvla-unknown,Dita + RoboAct-WorldVLA,,NexArm,,,success rate,71.
 openvla-roboact-worldvla-open-x-embodiment,OpenVLA + RoboAct-WorldVLA,Open X-Embodiment,NexArm,,,success rate,61.8,,,,,NexArm,arxiv:2612.12818,1,Average gain +6.0,2026-12-27
 crashtransfer-ours-nexar-d-unsafe-physicalai-av-d-safe,CrashTransfer (Ours),Nexar (D_unsafe) + PhysicalAI-AV (D_safe),Nexar,semantic reference retrieval,within-val,P@1,83.33,,,,,,arxiv:2612.03058,1,Learned embedding,2026-12-03
 crashtransfer-ours-nexar-d-unsafe-physicalai-av-d-safe,CrashTransfer (Ours),Nexar (D_unsafe) + PhysicalAI-AV (D_safe),Nexar,semantic reference retrieval,within-val,P@5,75.28,,,,,,arxiv:2612.03058,1,Learned embedding,2026-12-03
+self-learning-logical-world-model-deciding-update-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Self-learning logical world model (deciding update),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","Nine pre-registered streams from Indian Pines, Salinas, Pavia University",,,average wrong regions in state,6.1,,,,,,arxiv:2612.46500,1,Lower is better; average over six runs,2026-12-30
+self-learning-logical-world-model-deciding-update-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Self-learning logical world model (deciding update),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","Nine pre-registered streams from Indian Pines, Salinas, Pavia University",,,output tokens per window,4.0,,,,,,arxiv:2612.46500,1,vs 752 for rewriting,2026-12-30
+self-learning-logical-world-model-deciding-update-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Self-learning logical world model (deciding update),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","Nine pre-registered streams from Indian Pines, Salinas, Pavia University",,,percentage of wrong regions triggering no consistency rule,90.0,,,,,,arxiv:2612.46500,1,Of remaining wrong regions,2026-12-30
+self-learning-logical-world-model-rewriting-update-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Self-learning logical world model (rewriting update),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","Nine pre-registered streams from Indian Pines, Salinas, Pavia University",,,average wrong regions in state,8.8,,,,,,arxiv:2612.46500,1,Baseline for comparison,2026-12-30
 ours-actionrope-cns-no-rest-for-the-wicked,Ours (ActionRoPE + CNS),No Rest for the Wicked,No Rest for the Wicked (custom evaluation),,982 held-out clips,revisit drift (px),7.8,,,,,,arxiv:2610.25861,1,,2026-10-20
 ours-actionrope-cns-no-rest-for-the-wicked,Ours (ActionRoPE + CNS),No Rest for the Wicked,No Rest for the Wicked (custom evaluation),,982 held-out clips,revisit PSNR,23.94,,,,,,arxiv:2610.25861,1,,2026-10-20
 ours-actionrope-cns-on-ltx-2-5-22b-no-rest-for-the-wicked,Ours (ActionRoPE + CNS) on LTX-2.5 22B,No Rest for the Wicked,No Rest for the Wicked (custom evaluation),,982 held-out clips,revisit drift (px),12.8,,,,,,arxiv:2610.25861,1,,2026-10-20
@@ -29485,6 +29670,8 @@ ucpe-omnipersist-360-1m-filtered-125k-clips,UCPE+OmniPersist,"360-1M (filtered, 
 ucpe-omnipersist-360-1m-filtered-125k-clips,UCPE+OmniPersist,"360-1M (filtered, ~125K clips)",OmniPersist benchmark (video continuation),,,Rot,4.169,,,,,,arxiv:2611.32473,1,s=4,2026-11-25
 ucpe-omnipersist-360-1m-filtered-125k-clips,UCPE+OmniPersist,"360-1M (filtered, ~125K clips)",OmniPersist benchmark (video continuation),,,Trans,0.342,,,,,,arxiv:2611.32473,1,s=4,2026-11-25
 ucpe-omnipersist-360-1m-filtered-125k-clips,UCPE+OmniPersist,"360-1M (filtered, ~125K clips)",OmniPersist benchmark (video continuation),,,FVD,210.3,,,,,,arxiv:2611.32473,1,s=4,2026-11-25
+minimax-h3-image-unknown,MiniMax H3 Image,,OmniPhys,,,Joint score,0.438,,,,,,arxiv:2612.47147,0,,2026-12-30
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,OmniPhys,,,Joint score,0.526,,,,,,arxiv:2612.47147,1,,2026-12-30
 contactwm-mlp-world-model-omniretarget-grail-movable-scene-task,ContactWM (MLP world model),OmniRetarget + GRAIL + movable-scene task,OmniRetarget,Train (all categories),,success rate,80.3,,,,,NVIDIA L40S GPU,arxiv:2612.12429,1,0.7 billion simulator steps,2026-12-27
 contactwm-mlp-world-model-omniretarget-grail-movable-scene-task,ContactWM (MLP world model),OmniRetarget + GRAIL + movable-scene task,OmniRetarget,Platform climbing,test,success rate,56.0,,,,,NVIDIA L40S GPU,arxiv:2612.12429,1,,2026-12-27
 contactwm-transformer-world-model-omniretarget-grail-movable-scene-task,ContactWM (Transformer world model),OmniRetarget + GRAIL + movable-scene task,OmniRetarget,Train (all categories),,success rate,80.2,,,,,NVIDIA L40S GPU,arxiv:2612.12429,1,0.7 billion simulator steps,2026-12-27
@@ -29682,8 +29869,19 @@ vace-wan2-2-14b-unknown,VACE-Wan2.2-14B,,Open-Domain S2V,Cross-Domain Subject Co
 vace-wan2-2-14b-unknown,VACE-Wan2.2-14B,,Open-Domain S2V,Cross-Domain Subject Consistency,,Qwen-Score,0.679,,,,,,arxiv:2606.26058,0,,2026-06-25
 vace-wan2-2-14b-unknown,VACE-Wan2.2-14B,,Open-Domain S2V,In-Domain Subject Consistency,,DINO-I,0.303,,,,,,arxiv:2606.26058,0,,2026-06-25
 vace-wan2-2-14b-unknown,VACE-Wan2.2-14B,,Open-Domain S2V,In-Domain Subject Consistency,,CLIP-I,0.679,,,,,,arxiv:2606.26058,0,,2026-06-25
+sol-attn2-unknown,Sol-Attn2,,Open-H3-Regenerate-2K,2K video refinement,"3 steps, 133.2K tokens",speedup,3.32,,,,,NVIDIA B300,arxiv:2612.45446,1,"90.2% sparsity, end-to-end over FA4",2026-12-30
 dgsr-unknown,DGSR,,Open-Sora,Nudity,Gen,Nudity Rate,10.79,,,,,,arxiv:2611.15149,1,,2026-11-13
 dgsr-unknown,DGSR,,Open-Sora,Blood/Gore,Gen,Blood/Gore Rate,24.92,,,,,,arxiv:2611.15149,1,,2026-11-13
+3d-guidance-unknown,3D Guidance,,Open-World WM Benchmark,Orbit 360°,flagged failure cases (137 videos),RVF,59.2,,,,,,arxiv:2612.45474,1,,2026-12-30
+3d-guidance-unknown,3D Guidance,,Open-World WM Benchmark,Orbit 360°,flagged failure cases (137 videos),EVF,76.4,,,,,,arxiv:2612.45474,1,,2026-12-30
+3d-guidance-unknown,3D Guidance,,Open-World WM Benchmark,Orbit 360°,all (narrowed gap),familiarity gap (RVF),4.8,,,,,,arxiv:2612.45474,1,,2026-12-30
+3d-guidance-unknown,3D Guidance,,Open-World WM Benchmark,Orbit 360°,all (narrowed gap),familiarity gap (EVF),2.6,,,,,,arxiv:2612.45474,1,,2026-12-30
+average-five-models-unknown,Average (five models),,Open-World WM Benchmark,Orbit 360°,familiar,RVF,46.5,,,,,,arxiv:2612.45474,1,,2026-12-30
+average-five-models-unknown,Average (five models),,Open-World WM Benchmark,Orbit 360°,familiar,EVF,61.8,,,,,,arxiv:2612.45474,1,,2026-12-30
+average-five-models-unknown,Average (five models),,Open-World WM Benchmark,Orbit 360°,reached views,background preservation rate,90.0,,,,,,arxiv:2612.45474,1,,2026-12-30
+average-five-models-unknown,Average (five models),,Open-World WM Benchmark,Orbit 360°,reached views,object preservation rate,38.0,,,,,,arxiv:2612.45474,1,,2026-12-30
+average-five-models-unknown,Average (five models),,Open-World WM Benchmark,Orbit 360°,all,familiarity gap (RVF),13.9,,,,,,arxiv:2612.45474,1,,2026-12-30
+average-five-models-unknown,Average (five models),,Open-World WM Benchmark,Orbit 360°,all,familiarity gap (EVF),16.8,,,,,,arxiv:2612.45474,1,,2026-12-30
 expert-weights-open-x-embodiment,Expert Weights,Open-X Embodiment,Open-X Embodiment,,,average success rate,70.3,,,,,,arxiv:2611.29873,0,baseline,2026-11-24
 promix-open-x-embodiment,ProMix,Open-X Embodiment,Open-X Embodiment,,,average success rate,76.2,,,,,,arxiv:2611.29873,1,main result,2026-11-24
 promix-open-x-embodiment,ProMix,Open-X Embodiment,Open-X Embodiment,,,worst-domain success rate,68.5,,,,,,arxiv:2611.29873,1,main result min domain,2026-11-24
@@ -30253,6 +30451,9 @@ cell-jepa-800k-human-kidney-cells,Cell-JEPA,~800k human kidney cells,PBMC-10K,cl
 orthogonal-jepa-800k-human-kidney-cells,Orthogonal JEPA,~800k human kidney cells,PBMC-10K,clustering finetuned,,AvgBIO,0.8001,,,,,,arxiv:2608.20065,1,,2026-08-21
 eveworld-dreamgen-gr1-fine-tuning-split,EVEWorld,DreamGen GR1 fine-tuning split,PBench,,3.8 s,PBench Robot score,59.27,,,,,,arxiv:2610.03374,1,Trial 1; mean gain +1.54 over SFT250,2026-10-12
 qwen-robotworld-embodied-world-knowledge-ewk,Qwen-RobotWorld,Embodied World Knowledge (EWK),PBench,,,overall score,0.804,,,,,,arxiv:2606.17030,1,"outperforms all open-source; domain understanding 0.857, motion smoothness 0.990",2026-06-16
+gpt-6-2-sol-blender-unknown,GPT-6.2-Sol + Blender,,PCVE,,,Physical Editing Score,0.323,,,,,,arxiv:2612.47147,1,,2026-12-30
+minimax-h3-unknown,MiniMax H3,,PCVE,,,Physical Editing Score,-0.096,,,,,,arxiv:2612.47147,0,,2026-12-30
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,PCVE,,,Physical Editing Score,0.788,,,,,,arxiv:2612.47147,1,,2026-12-30
 ditto-unknown,Ditto,,PCVE-RigidBench,,,Physical Edit Score (PES),-0.12,,,,,,arxiv:2609.35134,0,,2026-09-29
 minimax-h3-unknown,MiniMax H3,,PCVE-RigidBench,,,Physical Edit Score (PES),-0.096,,,,,,arxiv:2609.35134,0,,2026-09-29
 no-edit-unknown,No edit,,PCVE-RigidBench,,,Physical Edit Score (PES),0.0,,,,,,arxiv:2609.35134,0,Baseline: unchanged source video,2026-09-29
@@ -30465,7 +30666,13 @@ longlive-unknown,LongLive,,PairedStateBench,,Overall,Task,8.0,,,,,,arxiv:2610.36
 merope-panshot,MeRoPE,PanShot,PanShot,,test,CamMC,13.88,,,,,,arxiv:2609.01252,1,Conditioning norm. on,2026-09-02
 merope-panshot,MeRoPE,PanShot,PanShot,,test,TransErr,10.99,,,,,,arxiv:2609.01252,1,Conditioning norm. on,2026-09-02
 merope-panshot,MeRoPE,PanShot,PanShot,,test,RotErr,4.57,,,,,,arxiv:2609.01252,1,Conditioning norm. on,2026-09-02
+merope-unknown,MEROPE,,PanShot,camera-controlled video generation,test (272 clips),CamMC (VGGT),21.96,,,,,,arxiv:2612.46967,0,Local reproduction; query-dependent re-encoding,2026-12-30
+merope-unknown,MEROPE,,PanShot,camera-controlled video generation,test (272 clips),CamMC (Pi3X),21.23,,,,,,arxiv:2612.46967,0,Local reproduction; query-dependent re-encoding,2026-12-30
+ray-mackey-unknown,RAY-MACKEY,,PanShot,camera-controlled video generation,test (272 clips),CamMC (VGGT),23.39,,,,,,arxiv:2612.46967,1,Write-once KV; 28.81M params,2026-12-30
+ray-mackey-unknown,RAY-MACKEY,,PanShot,camera-controlled video generation,test (272 clips),CamMC (Pi3X),23.49,,,,,,arxiv:2612.46967,1,Write-once KV; 28.81M params,2026-12-30
 ucpe-panshot,UCPE,PanShot,PanShot,,test,CamMC,17.5,,,,,,arxiv:2609.01252,0,Conditioning norm. on,2026-09-02
+ucpe-unknown,UCPE,,PanShot,camera-controlled video generation,test (272 clips),CamMC (VGGT),26.19,,,,,,arxiv:2612.46967,0,Reference baseline; 35.45M params,2026-12-30
+ucpe-unknown,UCPE,,PanShot,camera-controlled video generation,test (272 clips),CamMC (Pi3X),25.91,,,,,,arxiv:2612.46967,0,Reference baseline; 35.45M params,2026-12-30
 videosrc-ours-realestate10k-dl3dv-omniworld-panshot,VideoSRC (Ours),"RealEstate10K, DL3DV, OmniWorld, PanShot",PanShot,,,RotErr,0.94,,,,,,arxiv:2612.16863,1,,2026-12-11
 coc-pancake-puzzle-n-5-40-random-configurations,COC,Pancake Puzzle (n=5-40 random configurations),Pancake Puzzle,,,success rate,100.0,,,,,,arxiv:2607.17710,1,100% on test instances (50 per n from 5 to 40),2026-07-21
 after-wm-jshc-escp-hc-panda-ur5e-hopper-alfa,AFTER-WM,"JSHC, ESCP-HC, Panda, UR5e, Hopper, ALFA",Panda,,,multi-step mean error,0.0473,,,,,,arxiv:2611.15215,1,mean ± 0.0007 over 5 seeds,2026-11-13
@@ -30955,6 +31162,7 @@ gpt-image-1-5-unknown,GPT-Image-1.5,,PhyEditBench,normal data,Overall,Avg. Overa
 gpt-image-1-5-unknown,GPT-Image-1.5,,PhyEditBench,anti-physics,Overall,Avg. Overall score,7.04,,,,,,arxiv:2606.26551,1,closed-source,2026-06-26
 phyworld-unknown,PhyWorld,,PhyEditBench,normal data,Overall,Avg. Overall score,6.43,,,,,,arxiv:2606.26551,1,"training-free, 5B params",2026-06-26
 phyworld-unknown,PhyWorld,,PhyEditBench,anti-physics,Overall,Avg. Overall score,6.39,,,,,,arxiv:2606.26551,1,best open-source on anti-physics,2026-06-26
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,PhyEditBench,,,TypeE Overall score,8.25,,,,,,arxiv:2612.47147,1,,2026-12-30
 seedream4-0-unknown,Seedream4.0,,PhyEditBench,normal data,Overall,Avg. Overall score,8.47,,,,,,arxiv:2606.26551,1,closed-source,2026-06-26
 uniworld-v2-unknown,UniWorld-V2,,PhyEditBench,normal data,Overall,Avg. Overall score,7.08,,,,,,arxiv:2606.26551,1,strong open-source,2026-06-26
 alice-unknown,Alice,,PhyEvo-Bench,State Persistence,,SP,29.67,,,,,,arxiv:2612.10183,1,,2026-12-09
@@ -31008,6 +31216,7 @@ phyevolve-unknown,PhyEvolve,,PhyGenBench,,,Average,79.6,,,,,,arxiv:2610.30717,1,
 physrag-wisa-80k-filtered-to-7k-videos,PhysRAG,WISA-80K (filtered to 7K videos),PhyGenBench,,,Average,0.58,,,,,,arxiv:2606.26916,1,,2026-06-26
 phyt2v-unknown,PhyT2V,,PhyGenBench,,,Overall Score,0.64,,,,,,arxiv:2611.28756,0,Requires 3x iterative video generation per prompt,2026-11-24
 pika-unknown,Pika,,PhyGenBench,,,Average,0.44,,,,,,arxiv:2606.26916,0,,2026-06-26
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,PhyGenBench,,,Overall score,0.833,,,,,,arxiv:2612.47147,1,,2026-12-30
 psc-gen-wan2-2-i2v-a14b-unknown,PSC-Gen (Wan2.2-I2V-A14B),,PhyGenBench,,,Overall Score,0.688,,,,,,arxiv:2611.28756,1,Best overall; improves Wan2.2-I2V by 19%,2026-11-24
 rolling-forcing-phys-tcr-phys-120k-sft-teacher-online-rl,Rolling Forcing + PhyS (TCR),PhyS-120K (SFT teacher) + online RL,PhyGenBench,,,Average,0.405,,,,,,arxiv:2608.07981,1,"causal, 5 NFE",2026-08-12
 sdxl-svd-xt-unknown,SDXL+SVD-XT,,PhyGenBench,,,Changed (physical score),38.7,,,,,,arxiv:2612.36424,1,,2026-12-23
@@ -31505,6 +31714,7 @@ forceprompt-reproduced-on-wan2-2-synthetic-force-videos-forceprompt-pipeline,For
 forceprompt-reproduced-on-wan2-2-synthetic-force-videos-forceprompt-pipeline,ForcePrompt (reproduced on Wan2.2),Synthetic force videos (ForcePrompt pipeline),Physics-IQ,Local Force - Preserve,,PhysicsIQ Total Score,44.29,,,,,,arxiv:2606.07508,0,,2026-06-08
 frozen-base-cogvideox-unknown,Frozen Base (CogVideoX),,Physics-IQ,,,Physics-IQ composite score,22.91,,,,,,arxiv:2608.15043,1,,2026-08-18
 frozen-base-wan2-2-unknown,Frozen Base (Wan2.2),,Physics-IQ,,,Physics-IQ composite score,20.7,,,,,,arxiv:2608.15043,1,Frozen base without adaptation,2026-08-18
+gpt-6-2-sol-blender-unknown,GPT-6.2-Sol + Blender,,Physics-IQ,,,Verified score,42.36,,,,,,arxiv:2612.47147,1,,2026-12-30
 grok-imagine-video-unknown,Grok Imagine Video,,Physics-IQ,,,Physics-IQ Verified score,34.8,,,,,,arxiv:2606.18943,1,using best-practice prompts and verified GT,2026-06-18
 grok-imagine-video-unknown,Grok Imagine Video,,Physics-IQ,,,original Physics-IQ score,32.9,,,,,,arxiv:2606.18943,1,using original prompts and original GT,2026-06-18
 hunyuan-video-unknown,Hunyuan Video,,Physics-IQ,,,physics score,31.63,,,,,,arxiv:2605.28230,1,Random selection baseline,2026-06-04
@@ -31515,6 +31725,7 @@ hunyuanvideo-1-5-i2v-unknown,HunyuanVideo-1.5-I2V,,Physics-IQ,,"center-view, 66 
 hunyuanvideo-1-5-i2v-unknown,HunyuanVideo-1.5-I2V,,Physics-IQ,,"center-view, 66 scenes",SSR,0.95,,,,,,arxiv:2611.25632,1,50 steps,2026-11-20
 magi-1-4-5b-unknown,MAGI-1-4.5B,,Physics-IQ,,,Overall,21.98,,,,,,arxiv:2612.17344,0,Larger pretrained model,2026-12-11
 minimax-h3-unknown,MiniMax-H3,,Physics-IQ,,All,Physics-IQ score,38.6,,,,,,arxiv:2611.35375,0,video generator baseline,2026-12-02
+minimax-h3-unknown,MiniMax H3,,Physics-IQ,,,Verified score,39.79,,,,,,arxiv:2612.47147,0,,2026-12-30
 octophys-wisa-openvid-1m,OctoPhys,WISA + OpenVid-1M,Physics-IQ,,,Score,13.76,,,,,,arxiv:2612.29445,1,,2026-12-18
 official-unknown,Official,,Physics-IQ,,,Physics-IQ score,43.3,,,,,,arxiv:2611.37090,0,MiniMax-H3 VDM,2026-12-01
 opennewton-unknown,OpenNewton,,Physics-IQ,,,Physics-IQ score,42.0,,,,,,arxiv:2611.37090,0,MiniMax-H3 VDM,2026-12-01
@@ -31524,6 +31735,7 @@ phyco-controlnet-vlm-unknown,PhyCo+ControlNet+VLM,,Physics-IQ,,,Overall,36.3,,,,
 phygdpo-unknown,PhyGDPO,,Physics-IQ,,,Score,13.2,,,,,,arxiv:2612.29445,1,,2026-12-18
 phyt2v-unknown,PhyT2V,,Physics-IQ,,excluding lit-candle cases,Overall Score,38.82,,,,,,arxiv:2611.28756,0,,2026-11-24
 phyt2v-unknown,PhyT2V,,Physics-IQ,,,Physics-IQ score,41.4,,,,,,arxiv:2611.37090,0,MiniMax-H3 VDM,2026-12-01
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,Physics-IQ,,,Verified score,60.46,,,,,,arxiv:2612.47147,1,,2026-12-30
 pnp-unknown,PnP,,Physics-IQ,,,Score,9.05,,,,,,arxiv:2612.29445,1,,2026-12-18
 pretrained-unknown,Pretrained,,Physics-IQ,,,Overall,21.97,,,,,,arxiv:2612.17344,0,Cosmos-2B baseline,2026-12-11
 proprio-shybrid-bon8-on-turbo-wan2-2-unknown,Proprio (Shybrid + BoN8) on Turbo Wan2.2,,Physics-IQ,,,physics score,37.5,,,,,,arxiv:2605.28230,1,Highest overall for Turbo Wan2.2,2026-06-04
@@ -32084,6 +32296,7 @@ webdreamer-7b-unknown,WebDreamer-7B,,Predicted-state matching benchmark (held-ou
 webworld-8b-unknown,WebWorld-8B,,Predicted-state matching benchmark (held-out),,,matching accuracy,70.17,,,,,,arxiv:2609.02885,0,Qwen3-32B judge,2026-09-03
 memcoe-personamem-32k,MemCoE,PersonaMem-32K,PrefEval,,Explicit,success rate,81.6,,,,,,arxiv:2611.41270,0,,2026-12-04
 wmem-personamem-32k,WMem,PersonaMem-32K,PrefEval,,Explicit,success rate,85.3,,,,,8 NVIDIA H200 GPUs,arxiv:2611.41270,1,,2026-12-04
+self-learning-logical-world-model-deciding-update-indian-pines-salinas-pavia-university-public-private-hyperspectral-image-caption-data,Self-learning logical world model (deciding update),"Indian Pines, Salinas, Pavia University (public) + private hyperspectral image-caption data","Preliminary: two of three scenes (Indian Pines, Salinas, Pavia University)",,,error detection rate via spectral checks,60.0,,,,,,arxiv:2612.46500,1,At matched false alarms; vs 9% for consistency rules,2026-12-30
 0-5-aeromanip-vla,π0.5,AeroManip-VLA,PrepareGroceries,,,success rate,44.6,,,,,,arxiv:2609.36915,1,,2026-10-07
 0-aeromanip-vla,π0,AeroManip-VLA,PrepareGroceries,,,success rate,38.9,,,,,,arxiv:2609.36915,1,,2026-10-07
 act-aeromanip-vla,ACT,AeroManip-VLA,PrepareGroceries,,,success rate,29.5,,,,,,arxiv:2609.36915,1,,2026-10-07
@@ -33166,7 +33379,9 @@ codance-physical-and-embodied-interaction-videos-disjoint-from-evaluation-data,C
 cosmos3-nano-sft-physical-and-embodied-interaction-videos-disjoint-from-evaluation-data,Cosmos3-Nano + SFT,physical and embodied interaction videos (disjoint from evaluation data),RBench,,,average score,61.5,,,,,,arxiv:2611.36916,1,SFT baseline,2026-12-01
 cosmos3-nano-unknown,Cosmos3-Nano,,RBench,,,average score,66.33,,,,,,arxiv:2611.06120,0,,2026-11-06
 cosmos3-nano-unknown,Cosmos3-Nano,,RBench,,,average score,58.7,,,,,,arxiv:2611.36916,0,Base model,2026-12-01
+minimax-h3-unknown,MiniMax H3,,RBench,,,Score,0.325,,,,,,arxiv:2612.47147,0,,2026-12-30
 physisforcing-unknown,PhysisForcing,,RBench,,,average score,74.21,,,,,,arxiv:2611.06120,0,,2026-11-06
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,RBench,,,Score,0.439,,,,,,arxiv:2612.47147,1,,2026-12-30
 pixverse-omni-unknown,PixVerse-Omni,,RBench,,,overall score,0.811,,,,,,arxiv:2612.25958,1,Highest reported overall score,2026-12-17
 reactworld-agibot-rovid-x-internet-robot-videos,ReactWorld,"AgiBot, RoVid-X, Internet robot videos",RBench,,,average score,77.51,,,,,,arxiv:2611.06120,1,,2026-11-06
 seedance-2-0-unknown,Seedance 2.0,,RBench,,,average score,66.3,,,,,,arxiv:2611.36916,0,Second best,2026-12-01
@@ -34627,6 +34842,7 @@ point-unknown,POINT,,Real-Trajectory Replay,,,Return rate,29.85,,,,,,arxiv:2611.
 0-5-unknown,π0.5,,Real-World,Spatial Generalization,,success rate,75.0,,,,,,arxiv:2612.01845,1,,2026-12-16
 0-5-unknown,π0.5,,Real-World,Geometry Generalization,,success rate,70.0,,,,,,arxiv:2612.01845,1,,2026-12-16
 0-5-unknown,π0.5,,Real-World,Visual Robustness,,success rate,55.0,,,,,,arxiv:2612.01845,1,,2026-12-16
+0-5-unknown,π0.5,,Real-World,,In-Distribution,Success Rate,60.6,,,,,,arxiv:2612.15177,0,quoted from [4],2026-12-30
 0-unknown,π0,,Real-World,,,success rate,25.7,,,,,,arxiv:2610.14406,0,"average across 3 tasks: 6/20, 5/20, 7/32",2026-10-22
 0-unknown,π0,,Real-World,Spatial Generalization,,success rate,60.0,,,,,,arxiv:2612.01845,1,,2026-12-16
 0-unknown,π0,,Real-World,Geometry Generalization,,success rate,50.0,,,,,,arxiv:2612.01845,1,,2026-12-16
@@ -34637,6 +34853,7 @@ actprune-unknown,ACTPRUNE,,Real-World,,,success rate,50.0,166.4,ms,3.71,TFLOPs,N
 apc-unknown,APC,,Real-World,Spatial Generalization,,success rate,90.0,,,,,,arxiv:2612.01845,1,,2026-12-16
 apc-unknown,APC,,Real-World,Geometry Generalization,,success rate,100.0,,,,,,arxiv:2612.01845,1,,2026-12-16
 apc-unknown,APC,,Real-World,Visual Robustness,,success rate,85.0,,,,,,arxiv:2612.01845,1,,2026-12-16
+atom-0-5-human-egocentric-real-robot-simulation-stage-ii,Atom-0.5,Human egocentric + real robot + simulation (Stage II),Real-World,,In-Distribution,Success Rate,66.9,,,,,"AgileX Piper, Franka Research 3, ARX X5",arxiv:2612.15177,1,average across 18 tasks,2026-12-30
 baseline-10-pre-collected-demos,Baseline,10 pre-collected demos,Real-World,pick-banana,,success rate at 60 min,56.0,,,,,FR3,arxiv:2608.15139,1,Figure 4,2026-08-18
 baseline-10-pre-collected-demos,Baseline,10 pre-collected demos,Real-World,plug-charger-in,,convergence time,35.0,,minutes,,,FR3,arxiv:2608.15139,1,"Figure 4, approximate",2026-08-18
 bc-w-o-ray-real-world-cube-stack-toaster-load-mug-hang,BC (w/o ray),"Real-world (cube stack, toaster load, mug hang)",Real-World,average (subtask completion),,success rate,53.4,,,,,"Franka Research 3, RealSense D435",arxiv:2611.11798,0,"from Fig. 4, BC w/o ray",2026-11-10
@@ -34704,6 +34921,7 @@ memoryvla-unknown,MemoryVLA,,Real-World,,,average success rate,55.0,,,,,,arxiv:2
 memorywam-unknown,MemoryWAM,,Real-World,Shell Game,,success rate,90.0,,,,,,arxiv:2606.20562,1,,2026-06-19
 memorywam-unknown,MemoryWAM,,Real-World,Look and Press,,success rate,75.0,,,,,,arxiv:2606.20562,1,,2026-06-19
 nativemem-mixture-of-standard-and-memory-demanding-demonstrations,NativeMEM,Mixture of standard and memory-demanding demonstrations,Real-World,,,success rate,98.7,,,,,,arxiv:2607.06678,1,Average overall success rate across 3 tasks,2026-07-10
+openwam-unknown,OpenWAM-α,,Real-World,,In-Distribution,Success Rate,62.2,,,,,,arxiv:2612.15177,0,quoted from [37],2026-12-30
 pair-smolvla-real-world-cube-stack-toaster-load-mug-hang,PAIR (SmolVLA),"Real-world (cube stack, toaster load, mug hang)",Real-World,average (subtask completion),,success rate,76.7,,,,,"Franka Research 3, RealSense D435",arxiv:2611.11798,1,"w/ ray, average over 3 tasks, 30 rollouts each",2026-11-10
 pair-smolvla-real-world-cube-stack-toaster-load-mug-hang,PAIR (SmolVLA),"Real-world (cube stack, toaster load, mug hang)",Real-World,average (final task completion),,success rate,57.8,,,,,"Franka Research 3, RealSense D435",arxiv:2611.11798,1,"w/ ray, average over 3 tasks, 30 rollouts each",2026-11-10
 pi0-5-adapter-real-world-demo,Pi0.5+adapter,real-world demo,Real-World,pick fruits to basket,,success rate,100.0,61.0,ms,,,,arxiv:2606.19194,1,1 step,2026-06-18
@@ -35524,9 +35742,13 @@ cap-x-unknown,CaP-X,,Real-world,twist cap then pour beans,,end-to-end success ra
 cf-prune-35-real-world-demonstration,CF-Prune (α=35%),Real-world demonstration,Real-world,,,overall success rate,90.7,1.27,x,,,NVIDIA RTX A6000,arxiv:2610.19957,1,Average speedup,2026-10-18
 continual-vla-real-world,Continual-VLA,Real-world,Real-world,,,Final SR,78.0,,,,,,arxiv:2611.38725,1,,2026-12-12
 dense-real-world-demonstration,Dense,Real-world demonstration,Real-world,,,overall success rate,85.3,1.0,x,,,NVIDIA RTX A6000,arxiv:2610.19957,1,Baseline without pruning,2026-10-18
+depo-50-demonstrations-per-task-sft-rl-on-ood-environment,DEPO,50 demonstrations per task (SFT) + RL on OOD environment,Real-world,dishrack,,success rate,96.7,,,,,Franka FR3 with side and wrist cameras,arxiv:2612.15351,1,75 minutes wall-clock training,2026-12-30
+depo-50-demonstrations-per-task-sft-rl-on-ood-environment,DEPO,50 demonstrations per task (SFT) + RL on OOD environment,Real-world,socket,,success rate,73.3,,,,,Franka FR3 with side and wrist cameras,arxiv:2612.15351,1,54 minutes wall-clock training,2026-12-30
 dido-ours-unknown,DIDO (Ours),,Real-world,,Basic,normalized task score,80.8,,,,,,arxiv:2609.15570,1,Average across 4 tasks on Galbot G1,2026-09-17
 diffusion-policy-50-franka-demonstrations,Diffusion Policy,50 Franka demonstrations,Real-world,average,,success rate,46.2,,,,,,arxiv:2609.22521,1,"from scratch, 50 demos",2026-09-24
 dp-real-world-aloha-agilex,DP,Real-world (Aloha-AgileX),Real-world,,,success rate,28.3,,,,,Aloha-AgileX,arxiv:2606.25360,0,"Baseline, 100 demos each, 20 trials per task",2026-06-25
+dsrl-50-demonstrations-per-task-sft,DSRL,50 demonstrations per task (SFT),Real-world,dishrack,,success rate,26.7,,,,,Franka FR3 with side and wrist cameras,arxiv:2612.15351,0,,2026-12-30
+dsrl-50-demonstrations-per-task-sft,DSRL,50 demonstrations per task (SFT),Real-world,socket,,success rate,6.7,,,,,Franka FR3 with side and wrist cameras,arxiv:2612.15351,0,,2026-12-30
 dworldeval-real-world-bimanual-expert-failure,dWorldEval,Real-world bimanual (expert + failure),Real-world,,,Pearson correlation coefficient,0.918,,,,,,openreview:93uNlQ1Qp0,1,,2026-06-25
 dypes-vla-real-world-demonstrations-from-fr3-cobot-magic-g1,DyPES-VLA,"Real-world demonstrations from FR3, COBOT Magic, G1",Real-world,,,success rate,75.6,,,,,,arxiv:2608.06374,1,"Average over three tasks (kiwi→basket, pour water, book→shelf) across three embodiments",2026-08-07
 evomem-vla-real-world-franka-agilex-cobot,EvoMem-VLA,Real-world (Franka + AgileX COBOT),Real-world,,,success rate,83.8,,,,,,arxiv:2610.05418,1,,2026-10-11
@@ -35622,6 +35844,8 @@ ord-wm-libero-spatial-libero-object-libero-goal-libero-long-1000-object-pushing-
 orthoskillvla-unknown,OrthoSkillVLA,,Real-world,"Flip, Pick, Push, Press",,Average success rate (%),86.25,,,,,,arxiv:2608.19589,1,,2026-08-21
 ours-real-robot-demonstrations,Ours,real-robot demonstrations,Real-world,,,success rate,62.5,,,,,,arxiv:2610.13262,1,Mean across 4 tasks,2026-10-17
 pi0-5-multi-embodiment-pretraining-50-franka-demonstrations,Pi0.5,multi-embodiment pretraining + 50 Franka demonstrations,Real-world,average,,success rate,68.8,,,,,,arxiv:2609.22521,1,finetuned via LoRA,2026-09-24
+q-vgm-50-demonstrations-per-task-sft-rl-on-ood-environment,Q-VGM,50 demonstrations per task (SFT) + RL on OOD environment,Real-world,dishrack,,success rate,56.7,,,,,Franka FR3 with side and wrist cameras,arxiv:2612.15351,0,,2026-12-30
+q-vgm-50-demonstrations-per-task-sft-rl-on-ood-environment,Q-VGM,50 demonstrations per task (SFT) + RL on OOD environment,Real-world,socket,,success rate,13.3,,,,,Franka FR3 with side and wrist cameras,arxiv:2612.15351,0,,2026-12-30
 rdt-unknown,RDT,,Real-world,"Average (Goal, Spatial, Long)",,success rate,69.5,,,,,Franka Research 3 + Kinova Gen3,arxiv:2605.25829,0,baseline,2026-06-04
 registerwam-unknown,RegisterWAM,,Real-world,"battery insertion, bowl-and-cup stacking, bottle handover + 3 OOD",,mean task score,0.5238,,,,,,arxiv:2610.17638,1,"over 6 settings, 20 trials each",2026-10-20
 repwam-1-3b-agibot-robomind-robocoin-interna1,RepWAM-1.3B,"AgiBot, RoboMIND, RoboCOIN, InternA1",Real-world,Pick fruits,,success rate,60.0,,,,,,arxiv:2606.13674,1,10 rollouts,2026-06-12
@@ -35680,6 +35904,12 @@ three-task-base-3-real-world-tasks-100-demos-each,Three-Task Base,3 real-world t
 0-unknown,π0,,Real-world (4 tasks),,,success rate,40.0,,,,,Piper 6-DoF arm,arxiv:2607.27138,0,Quoted from Black et al. 2024,2026-07-30
 physguide-real-world-interaction-data,PhysGuide,Real-world interaction data,Real-world (4 tasks),,,success rate,51.25,,,,,"Franka Research 3, RealSense D435, Xense tactile",arxiv:2612.13239,1,Mean over 4 real-world tasks,2026-12-10
 0-5-ours-2-poisoned-demonstrations-per-task-clean-1-poisoned,π0.5 (Ours),2 poisoned demonstrations per task (clean + ~1% poisoned),Real-world (4 tasks: T1-T4),,total across tasks,CSR / TSR / UASR,60.0,,,,,"AgileX PiPER 6-DoF arm, Intel RealSense D435i",arxiv:2611.32304,1,"CSR 60.0%, TSR 57.5%, UASR 90.0% (80 trials total)",2026-11-25
+0-5-unknown,π0.5,,Real-world (5 tasks),,,success rate,14.0,,,,,,arxiv:2612.19032,0,,2026-12-30
+fast-wam-unknown,Fast-WAM,,Real-world (5 tasks),,,success rate,4.0,,,,,,arxiv:2612.19032,0,,2026-12-30
+gpt-6-astra-unknown,GPT-6 Astra,,Real-world (5 tasks),,,success rate,84.0,,,,,,arxiv:2612.19032,0,,2026-12-30
+gpt-6-astra-unknown,GPT-6 Astra,,Real-world (5 tasks),,,average task completion time,900.0,,seconds,,,,arxiv:2612.19032,0,,2026-12-30
+vta-robodojo-open-demos-20-hours,VTA,RoboDojo-Open demos (20 hours),Real-world (5 tasks),,,success rate,81.0,,,,,,arxiv:2612.19032,1,,2026-12-30
+vta-robodojo-open-demos-20-hours,VTA,RoboDojo-Open demos (20 hours),Real-world (5 tasks),,,average task completion time,25.0,,seconds,,,,arxiv:2612.19032,1,,2026-12-30
 0-5-unknown,π0.5,,Real-world (6 tasks),,,success rate,44.0,,,,,,arxiv:2609.22684,0,Quoted from π0.5 paper,2026-09-24
 memoryvla-unknown,MemoryVLA,,Real-world (6 tasks),,,success rate,53.0,,,,,,arxiv:2609.22684,0,Quoted from MemoryVLA paper,2026-09-24
 statemem-real-world-50-200-demos-per-task,StateMem,Real-world (50–200 demos per task),Real-world (6 tasks),,,success rate,65.0,,,,,,arxiv:2609.22684,1,"Average across 6 tasks: Pick Fruits, Flip Mug, Stack Cups, Press Buttons, Cover & Uncover, Pick & Count",2026-09-24
@@ -36369,6 +36599,7 @@ openwam-unknown,OpenWAM,,Real-world long-horizon tasks,egg-cake cooking,,mean su
 statewam-real-world-long-horizon-tasks,StateWAM,Real-world long-horizon tasks,Real-world long-horizon tasks,,,success rate,68.5,,,,,,arxiv:2612.11841,1,,2026-12-28
 vela-unknown,Vela,,Real-world long-horizon tasks,egg-cake cooking,,mean subtask success rate,67.5,,,,,,arxiv:2610.05230,1,,2026-10-11
 x-wam-unknown,X-WAM,,Real-world long-horizon tasks,,,success rate,26.0,,,,,,arxiv:2612.11841,0,,2026-12-28
+0-5-unknown,π0.5,,Real-world manipulation,,,Average Success Rate,62.5,,,,,,arxiv:2612.15208,0,,2026-12-30
 0-droid-droid,π0-Droid,DROID,Real-world manipulation,Average over 6 tasks,,Average Success Rate,45.0,,,,,,arxiv:2611.10443,0,Quoted from Figure 4,2026-11-11
 actfield-libero-droid-behavior,ActField,"LIBERO, DROID, BEHAVIOR",Real-world manipulation,Stack All Plates + Put Cubes into Bucket,,success rate,65.0,,,,,,arxiv:2611.30659,1,Average of two tasks,2026-11-27
 base-policy-none-unknown,Base Policy (None),,Real-world manipulation,Stack All Plates + Put Cubes into Bucket,,success rate,57.5,,,,,,arxiv:2611.30659,1,Average of two tasks,2026-11-27
@@ -36376,6 +36607,11 @@ dino-wm-libero-droid-behavior,DINO-WM,"LIBERO, DROID, BEHAVIOR",Real-world manip
 fast-wam-unknown,Fast-WAM,,Real-world manipulation,,in-distribution,success rate,58.5,,,,,,arxiv:2611.02474,0,From Fig. 5a,2026-11-04
 flowwam-unknown,FlowWAM,,Real-world manipulation,,in-distribution,success rate,75.5,,,,,,arxiv:2611.02474,0,From Fig. 5a,2026-11-04
 foreact3d-real-world-demonstrations-50-per-task,ForeAct3D,Real-world demonstrations (50 per task),Real-world manipulation,,,average success rate,37.8,,,,,,arxiv:2610.04607,1,"Average over three tabletop tasks (yellow area, pen in mug, long sequential)",2026-10-12
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",Real-world manipulation,Stack & Nest Cups,,Success Rate,85.0,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",Real-world manipulation,Unscrew & Pour,,Success Rate,65.0,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",Real-world manipulation,Ball Relay,,Success Rate,70.0,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",Real-world manipulation,Fold Clothes,,Success Rate,100.0,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",Real-world manipulation,,,Average Success Rate,80.0,,,,,,arxiv:2612.15208,1,,2026-12-30
 gnomon4d-egomanip-5000h-robot-30h,Gnomon4D,EgoManip-5000H + Robot-30H,Real-world manipulation,,in-distribution,success rate,82.5,,,,,"UR5e with gripper, RGB-D camera",arxiv:2611.02474,1,"Average over 5 tasks, 40 trials per task",2026-11-04
 leworldmodel-libero-droid-behavior,LeWorldModel,"LIBERO, DROID, BEHAVIOR",Real-world manipulation,Stack All Plates + Put Cubes into Bucket,,success rate,47.5,,,,,,arxiv:2611.30659,0,Average of two tasks,2026-11-27
 muse-umi-ft-demonstrations-1-271-episodes-21-tasks-434-episodes-5-contact-rich-tasks,MuSe,"UMI-FT demonstrations (1,271 episodes, 21 tasks) + 434 episodes, 5 contact-rich tasks",Real-world manipulation,vase wiping,,success rate,11.5,,,,,,arxiv:2606.30988,1,out of 15 trials,2026-07-08
@@ -38251,6 +38487,7 @@ gti-gr00t-robocasa365-seen-trajectories,GTI + GR00T,RoboCasa365 seen trajectorie
 harness-vla-cc-unknown,Harness VLA (CC),,RoboCasa365,,Overall,success rate,48.6,,,,,,arxiv:2607.08448,1,,2026-07-10
 harness-vla-codex-unknown,Harness VLA (Codex),,RoboCasa365,,Overall,success rate,55.4,,,,,,arxiv:2607.08448,1,,2026-07-10
 harness-vla-unknown,Harness VLA,,RoboCasa365,,shared 50-scene subset,success rate,29.0,,,,,,arxiv:2611.30550,1,"Transferred memories to Xiaomi-Robotics-1, vs 30 for Xiaomi alone",2026-11-27
+harness-vla-unknown,Harness VLA,,RoboCasa365,,,success rate,57.2,,,,,,arxiv:2612.19034,0,Best competing method,2026-12-30
 herm-vla-robocasa365,HERM-VLA,RoboCasa365,RoboCasa365,Atomic Seen,,success rate,68.9,,,,,,arxiv:2612.14495,1,,2026-12-27
 herm-vla-robocasa365,HERM-VLA,RoboCasa365,RoboCasa365,Composite Seen,,success rate,31.5,,,,,,arxiv:2612.14495,1,,2026-12-27
 herm-vla-robocasa365,HERM-VLA,RoboCasa365,RoboCasa365,Composite Unseen,,success rate,9.5,,,,,,arxiv:2612.14495,1,,2026-12-27
@@ -38295,6 +38532,7 @@ official-cache-openwam,Official cache,OpenWAM,RoboCasa365,,,success rate,34.6,,,
 official-cache-openwam,Official cache,OpenWAM,RoboCasa365,,,TFLOPs per episode,693.1,,,,,,arxiv:2612.01719,0,,2026-12-16
 onewm-unknown,OneWM,,RoboCasa365,,,success rate,36.68,,,,,,arxiv:2610.21095,1,,2026-10-23
 onewm-unknown,OneWM,,RoboCasa365,,,PSNR,25.21,,,,,,arxiv:2610.21095,1,,2026-10-23
+openrua-unknown,OpenRUA,,RoboCasa365,,,success rate,39.4,,,,,,arxiv:2612.19034,0,,2026-12-30
 openwam-unknown,OpenWAM,,RoboCasa365,,,success rate,35.0,,,,,,arxiv:2612.01719,0,"Base model, FLOPs per episode 1690.6 TFLOPs",2026-12-16
 openwam-unknown,OpenWAM,,RoboCasa365,,,TFLOPs per episode,1690.6,,,,,,arxiv:2612.01719,0,Base model,2026-12-16
 openwam-unknown,OpenWAM,,RoboCasa365,,,latency per action chunk,788.2,,ms,,,A100,arxiv:2612.01719,0,"median, eager PyTorch",2026-12-16
@@ -38306,6 +38544,10 @@ pi-0-5-base-unknown,Pi-0.5-Base,,RoboCasa365,,,distinguishability (cosine simila
 pi-0-5-base-unknown,Pi-0.5-Base,,RoboCasa365,,,distinguishability (velocity error),1.097,,,,,,arxiv:2611.11650,1,Step 1 distinguishability score,2026-11-10
 pi-0-5-unknown,Pi-0.5,,RoboCasa365,17 manipulation tasks,,success rate,,,,,,,arxiv:2611.11650,1,Interaction p<0.01 for velocity error and cosine similarity,2026-11-10
 pi0-5-periodic-replanning-human300,pi0.5 + periodic replanning,Human300,RoboCasa365,,Average,success rate,27.6,,,,,,arxiv:2607.26789,1,matched invocation budget (10.1 calls/episode),2026-07-30
+plami-xiaomi-robotics-1-robocasa365-pretraining-split,PLAMI,Xiaomi-Robotics-1 (RoboCasa365 pretraining split),RoboCasa365,,,success rate,71.4,,,,,,arxiv:2612.19034,1,Overall success on 50 target tasks,2026-12-30
+plami-xiaomi-robotics-1-robocasa365-pretraining-split,PLAMI,Xiaomi-Robotics-1 (RoboCasa365 pretraining split),RoboCasa365,atomic,,success rate,88.9,,,,,,arxiv:2612.19034,1,,2026-12-30
+plami-xiaomi-robotics-1-robocasa365-pretraining-split,PLAMI,Xiaomi-Robotics-1 (RoboCasa365 pretraining split),RoboCasa365,seen composite,,success rate,68.8,,,,,,arxiv:2612.19034,1,,2026-12-30
+plami-xiaomi-robotics-1-robocasa365-pretraining-split,PLAMI,Xiaomi-Robotics-1 (RoboCasa365 pretraining split),RoboCasa365,unseen composite,,success rate,54.4,,,,,,arxiv:2612.19034,1,,2026-12-30
 pointaction-bridgedata-v2-droid-filtered-75k-clips,PointAction,BridgeData V2 + DROID (filtered ~75K clips),RoboCasa365,10 seen tasks,ID,success rate,47.7,,,,,,arxiv:2606.03943,1,,2026-06-05
 pointaction-bridgedata-v2-droid-filtered-75k-clips,PointAction,BridgeData V2 + DROID (filtered ~75K clips),RoboCasa365,5 unseen tasks,OOD-Task,success rate,17.0,,,,,,arxiv:2606.03943,1,,2026-06-05
 policytrim-sft-rl,PolicyTrim,SFT + RL,RoboCasa365,,,overall success rate,40.3,,,,,,arxiv:2611.32639,0,,2026-11-29
@@ -38373,6 +38615,7 @@ wm-unknown,WM,,RoboCasa365,,,PSNR,24.72,,,,,,arxiv:2610.21095,1,,2026-10-23
 world-dreamer-v5-lite-more-than-10-000-hours-of-trajectories-from-20-simulated-robot-types-robofactory-and-real-robots,World Dreamer v5-lite,"more than 10,000 hours of trajectories from 20 simulated robot types, RoboFactory, and real robots",RoboCasa365,,,overall success rate,58.08,,,,,,arxiv:2610.37518,1,"Splits: Atomic-Seen 80.8, Composite-Seen 60.0, Composite-Unseen 30.6",2026-10-28
 worlddreamer-unknown,WorldDreamer,,RoboCasa365,,shared 50-scene subset,success rate,36.0,,,,,,arxiv:2611.30550,1,Standalone,2026-11-27
 x-harness-unknown,X-Harness,,RoboCasa365,,,success rate,77.3,,,,,,arxiv:2611.34778,1,"VLA alone 64.4, gain +12.9; Awomo-0.5I",2026-12-02
+xiaomi-robotics-1-robocasa365-pretraining-split,Xiaomi-Robotics-1,RoboCasa365 pretraining split,RoboCasa365,,,success rate,53.8,,,,,,arxiv:2612.19034,0,Policy alone,2026-12-30
 xiaomi-robotics-1-unknown,Xiaomi-Robotics-1,,RoboCasa365,,,success rate,57.4,,,,,,arxiv:2610.14155,0,,2026-10-22
 xiaomi-robotics-1-unknown,Xiaomi-Robotics-1,,RoboCasa365,,,mean generation latency,133.25,133.25,ms,,,NVIDIA RTX PRO 5000,arxiv:2610.14155,1,"batch size 1, 16 actions per chunk",2026-10-22
 xiaomi-robotics-1-unknown,Xiaomi Robotics-1,,RoboCasa365,composite tasks,average of Seen and Unseen,success rate,31.9,,,,,,arxiv:2611.23843,1,Baseline,2026-11-19
@@ -38440,6 +38683,8 @@ trojanworld-clean-training-data-from-victim-agent,TROJANWORLD,clean training dat
 0-5-unknown,π0.5,,RoboDojo,,Clean and Random,Recovery Success Rate (RSR),23.3,,,,,,arxiv:2612.10332,1,Recovery from stage-specific execution deviations,2026-12-25
 amp1-opus-5-5-unknown,AMP1 (Opus 5.5),,RoboDojo,,,success rate,84.1,,,,,,arxiv:2611.09892,1,"with memory, practicing individual tasks",2026-11-09
 astra-unknown,Astra,,RoboDojo,,,recovery success,55.0,,,11.18,USD per episode,,arxiv:2611.40769,1,,2026-12-18
+atom-0-5-human-egocentric-real-robot-simulation-stage-ii,Atom-0.5,Human egocentric + real robot + simulation (Stage II),RoboDojo,,,Success Rate,16.24,,,,,,arxiv:2612.15177,1,average SR across categories,2026-12-30
+atom-0-5-human-egocentric-real-robot-simulation-stage-ii,Atom-0.5,Human egocentric + real robot + simulation (Stage II),RoboDojo,,,Score,21.52,,,,,,arxiv:2612.15177,1,average Score across categories,2026-12-30
 biwam-unknown,BiWAM,,RoboDojo,,,task-progress score,7.93,,,,,,arxiv:2612.01138,1,average across five capabilities,2026-12-16
 biwam-unknown,BiWAM,,RoboDojo,,,success rate,4.38,,,,,,arxiv:2612.01138,1,average across five capabilities,2026-12-16
 claude-fable-5-2-direct-high-unknown,Claude Fable 5.2 Direct (high),,RoboDojo,,,success rate,53.33,,,,,,arxiv:2612.05002,1,Direct baseline from paper,2026-12-06
@@ -38559,6 +38804,8 @@ openwam-large-scale-embodied-data,OpenWAM-α,large-scale embodied data,RoboDojo,
 openwam-unknown,OpenWAM-α,,RoboDojo,,Long-Horizon,success rate,25.33,,,,,,arxiv:2609.32155,0,Best baseline on RoboDojo Long-Horizon,2026-10-04
 openwam-unknown,OpenWAM-α,,RoboDojo,42 simulation tasks,,average success rate,11.92,,,,,,arxiv:2610.20442,0,,2026-10-15
 openwam-unknown,OpenWAM-α,,RoboDojo,,memory dimension,score,10.41,,,,,RTX 5090,arxiv:2611.28943,0,,2026-11-28
+openwam-unknown,OpenWAM-α,,RoboDojo,,,Success Rate,11.92,,,,,,arxiv:2612.15177,0,quoted from [37],2026-12-30
+openwam-unknown,OpenWAM-α,,RoboDojo,,,Score,17.18,,,,,,arxiv:2612.15177,0,quoted from [37],2026-12-30
 ours-unknown,Ours,,RoboDojo,,Clean and Random,Success Rate (SR),51.3,,,,,,arxiv:2612.10332,1,20k updates,2026-12-25
 ours-unknown,Ours,,RoboDojo,,Clean and Random,Score,54.1,,,,,,arxiv:2612.10332,1,,2026-12-25
 ours-unknown,Ours+,,RoboDojo,,Clean and Random,Recovery Success Rate (RSR),52.0,,,,,,arxiv:2612.10332,1,Recovery from stage-specific execution deviations,2026-12-25
@@ -38668,7 +38915,14 @@ gpt-6-astra-unknown,GPT-6-Astra,,RoboDojo-Mirror,,,success rate,65.0,,,,,,arxiv:
 rex-m1-preview-unknown,Rex-M1 Preview,,RoboDojo-Mirror,,,success rate,66.7,,,,,,arxiv:2611.33010,1,No mirror condition,2026-11-28
 vpp2-unknown,VPP2,,RoboDojo-Mirror,,,success rate,72.5,,,,,,arxiv:2611.33010,1,No mirror condition,2026-11-28
 wall-oss-1-0-lite-unknown,WALL-OSS-1.0-Lite,,RoboDojo-Mirror,,,success rate,67.5,,,,,,arxiv:2611.33010,1,No mirror condition,2026-11-28
+bagel-heterogeneous-embodied-data-70k-hours-robodojo-open-adaptation,BAGEL,heterogeneous embodied data (70k hours) + RoboDojo-Open adaptation,RoboDojo-Open,,,visual instruction following,5.38,,,,,,arxiv:2612.19032,0,,2026-12-30
+minimax-h3-robodojo-open-demos-20-hours,MiniMax H3,RoboDojo-Open demos (20 hours),RoboDojo-Open,,,visual instruction following,88.13,,,,,,arxiv:2612.19032,1,,2026-12-30
 0-5-unknown,π0.5,,RoboDojo-Real,,,overall success rate,12.8,,,,,,arxiv:2611.08373,0,,2026-11-06
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Real,,,PSNR,23.8,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Real,,,SSIM,0.869,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Real,,,LPIPS,0.145,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-w-fixed-weights-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld w/ fixed weights,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Real,,,PSNR,23.52,,,,,,arxiv:2612.15199,1,,2026-12-30
+recent-8-rlbench-robocasa-robomimic-droid-robotwin-2-0,Recent-8,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Real,,,PSNR,22.65,,,,,,arxiv:2612.15199,0,,2026-12-30
 sla-continual-pre-training-corpus-interndata-a1-agibot-world-beta-robocasa365-pretrain-robocoin-droid-molmoact,SLA,"continual pre-training corpus (InternData-A1, AgiBot World Beta, RoboCasa365-Pretrain, RoboCOIN, DROID, MolmoAct)",RoboDojo-Real,,,overall success rate,33.9,,,,,,arxiv:2611.08373,1,single policy adapted across three embodiments,2026-11-06
 0-5-unknown,π0.5,,RoboDojo-RealWorld,,,success rate,12.8,,,,,,arxiv:2611.24938,0,baseline from Table 3,2026-11-19
 openwam-unknown,OpenWAM-α,,RoboDojo-RealWorld,,,success rate,24.4,,,,,,arxiv:2611.24938,0,baseline from Table 3,2026-11-19
@@ -38684,6 +38938,10 @@ coap-unknown,COAP,,RoboDojo-Sim,Memory,,success rate,89.9,,,,,,arxiv:2611.36564,
 coap-unknown,COAP,,RoboDojo-Sim,Open,,success rate,64.1,,,,,,arxiv:2611.36564,0,baseline,2026-12-02
 csu-ai-07-unknown,CSU-AI-07,,RoboDojo-Sim,,,Overall Score,26.15,,,,,,arxiv:2611.06654,1,3-seed mean,2026-11-06
 csu-ai-07-unknown,CSU-AI-07,,RoboDojo-Sim,,,Success Rate,20.7,,,,,,arxiv:2611.06654,1,"3-seed mean, %",2026-11-06
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Sim,,,PSNR,29.83,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Sim,,,SSIM,0.878,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Sim,,,LPIPS,0.099,,,,,,arxiv:2612.15199,1,,2026-12-30
+dejaworld-w-fixed-weights-rlbench-robocasa-robomimic-droid-robotwin-2-0,DejaWorld w/ fixed weights,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Sim,,,PSNR,29.32,,,,,,arxiv:2612.15199,1,,2026-12-30
 embodiedevo-unknown,EmbodiedEvo,,RoboDojo-Sim,,,Overall Score,45.08,,,,,,arxiv:2610.35604,0,Published leaderboard,2026-10-27
 embodiedevo-unknown,EmbodiedEvo,,RoboDojo-Sim,,,Success Rate,38.95,,,,,,arxiv:2610.35604,0,Published leaderboard,2026-10-27
 embodiedevo-unknown,EmbodiedEvo,,RoboDojo-Sim,,,Success Rate,38.95,,,,,,arxiv:2612.01225,0,Baseline from leaderboard,2026-12-04
@@ -38704,6 +38962,7 @@ leap-harness-unknown,LEAP-Harness,,RoboDojo-Sim,Memory,,success rate,91.7,,,,,,a
 leap-harness-unknown,LEAP-Harness,,RoboDojo-Sim,Open,,success rate,70.0,,,,,,arxiv:2611.36564,1,zero-shot,2026-12-02
 physicalrsi-unknown,PhysicalRSI,,RoboDojo-Sim,,,Overall Score,36.27,,,,,,arxiv:2610.35604,0,Published leaderboard,2026-10-27
 physicalrsi-unknown,PhysicalRSI,,RoboDojo-Sim,,,Success Rate,31.38,,,,,,arxiv:2610.35604,0,Published leaderboard,2026-10-27
+recent-8-rlbench-robocasa-robomimic-droid-robotwin-2-0,Recent-8,"RLBench, RoboCasa, RoboMimic, DROID, RoboTwin 2.0",RoboDojo-Sim,,,PSNR,27.82,,,,,,arxiv:2612.15199,0,,2026-12-30
 robodoctor-unknown,RoboDoctor,,RoboDojo-Sim,,Warmup,Overall Score,49.74,,,,,,arxiv:2610.35604,1,Warmup stage (iterations 0-2),2026-10-27
 robodoctor-unknown,RoboDoctor,,RoboDojo-Sim,,Warmup,Success Rate,40.83,,,,,,arxiv:2610.35604,1,Warmup stage (iterations 0-2),2026-10-27
 scar-after-restart-robodojo-sim,SCAR (after restart),RoboDojo-Sim,RoboDojo-Sim,,,Success Rate,36.12,,,,,,arxiv:2612.01225,1,Macro SR after restart,2026-12-04
@@ -38842,6 +39101,7 @@ frames-modul-unknown,FrameS-Modul,,RoboIRG-Bench,,Explicit,success rate,45.82,,,
 groundsg-gemini-unknown,GroundSG-Gemini,,RoboIRG-Bench,"BinFill, PickXtimes, SwingXtimes",Explicit,success rate,55.33,,,,,,arxiv:2609.34384,1,Average across 3 tasks,2026-10-03
 groundsg-qwenvl-unknown,GroundSG-QwenVL,,RoboIRG-Bench,,Explicit,success rate,37.03,,,,,,arxiv:2609.34384,1,Average across 11 tasks,2026-10-03
 memer-unknown,MemER,,RoboIRG-Bench,,Explicit,success rate,42.91,,,,,,arxiv:2609.34384,1,Average across 11 tasks,2026-10-03
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,RoboJudge,,,Score,4.11,,,,,,arxiv:2612.47147,1,,2026-12-30
 gemini-3-7-flash-unknown,Gemini-3.7-Flash,,RoboJudge-Bench,,,Overall Pearson correlation,0.63,,,,,,arxiv:2610.27782,1,Best proprietary baseline,2026-10-21
 gpt-5-5-unknown,GPT-5.5,,RoboJudge-Bench,,,Overall Pearson correlation,0.618,,,,,,arxiv:2610.27782,1,,2026-10-21
 phyjudge-9b-unknown,PhyJudge-9B,,RoboJudge-Bench,,,Overall Pearson correlation,0.489,,,,,,arxiv:2610.27782,1,,2026-10-21
@@ -39301,6 +39561,8 @@ simplememvla-robomme,SimpleMemVLA,RoboMME,RoboMME-Plus,,zero-shot,success rate,2
 actmem-unknown,ActMem,,RoboMemArena,,,task success rate,71.1,,,,,,arxiv:2611.25461,1,,2026-11-22
 actmem-unknown,ActMem,,RoboMemArena,,,completion success rate,80.8,,,,,,arxiv:2611.25461,1,,2026-11-22
 actmem-unknown,ActMem,,RoboMemArena,,,latency per decision,0.6,,s,,,,arxiv:2611.25461,1,below 0.6s even with long histories,2026-11-22
+atom-0-5-human-egocentric-real-robot-simulation-stage-ii,Atom-0.5,Human egocentric + real robot + simulation (Stage II),RoboMemArena,,,Task Success Rate,51.5,,,,,,arxiv:2612.15177,1,average TSR across categories,2026-12-30
+atom-0-5-human-egocentric-real-robot-simulation-stage-ii,Atom-0.5,Human egocentric + real robot + simulation (Stage II),RoboMemArena,,,Cumulative Success Rate,68.4,,,,,,arxiv:2612.15177,1,average CSR across categories,2026-12-30
 baton-unknown,BATON,,RoboMemArena,thousand-step household tasks,,task success rate improvement over SoTA,11.6,,,,,,arxiv:2608.16889,1,11.6 percentage points improvement,2026-08-18
 baton-unknown,BATON,,RoboMemArena,thousand-step household tasks,,cumulative success rate improvement over SoTA,14.9,,,,,,arxiv:2608.16889,1,14.9 percentage points improvement,2026-08-18
 baton-unknown,BATON,,RoboMemArena,,,task success,63.5,,,,,,arxiv:2612.01746,0,against 46.1% for strongest prior method,2026-12-03
@@ -40355,6 +40617,7 @@ ctrl-world-robotwin-2-0,Ctrl-World,RoboTwin 2.0,RoboTwin 2.0,Overall,,LPIPS,0.08
 ctrl-world-robotwin-2-0,Ctrl-World,RoboTwin 2.0,RoboTwin 2.0,Overall,,FVD,64.9,,,,,,arxiv:2606.23296,1,,2026-06-24
 ctrl-world-unknown,Ctrl-World,,RoboTwin 2.0,,,SR MAE,12.92,,,,,,arxiv:2610.12468,0,percentage points; baseline,2026-10-14
 d2-vla-robotwin-2-0,D2-VLA,RoboTwin 2.0,RoboTwin 2.0,,clean,success rate,74.3,,,,,,arxiv:2609.34792,1,,2026-10-02
+dagr-k-3-with-flux-2-4b-robotwin-2-0,DAGR (k=3) with FLUX.2 4B,RoboTwin 2.0,RoboTwin 2.0,avg,,success rate,93.17,,,,,,arxiv:2612.14879,1,proposed method,2026-12-30
 dem-robotwin-2-0,DEM,RoboTwin 2.0,RoboTwin 2.0,,frozen 500-case manifest,success rate,41.0,,,,,,arxiv:2612.07734,1,plusmn 17.0,2026-12-21
 demavla-unknown,DeMaVLA,,RoboTwin 2.0,,clean,success rate,88.42,,,,,,arxiv:2607.04927,1,,2026-07-07
 dense-lss-unknown,Dense LSS,,RoboTwin 2.0,adjust_bottle,,success rate,90.0,,,,,,arxiv:2609.04893,1,in-distribution,2026-09-07
@@ -40574,6 +40837,8 @@ g0-7-full-robot-corpus-human-ego-video,G0.7,Full robot corpus + human ego video,
 galaxea-g-0-5-unknown,Galaxea G-0.5,,RoboTwin 2.0,,Full,success rate,93.28,,,,,,arxiv:2611.02474,0,From Table 1,2026-11-04
 galaxeavla-unknown,GalaxeaVLA,,RoboTwin 2.0,,Clean,success rate,62.72,,,,,,arxiv:2610.36011,0,,2026-10-29
 gam-robotwin-2-0-clean-scene-demonstrations,GAM,RoboTwin 2.0 clean-scene demonstrations,RoboTwin 2.0,,Easy,success rate,62.96,,,,,,arxiv:2609.23863,1,,2026-09-23
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",RoboTwin 2.0,,,Average Success Rate,92.6,,,,,,arxiv:2612.15208,1,,2026-12-30
+genius-holo-multiple-data-sources-vision-language-data-videos-robot-demonstrations-egocentric-human-data,Genius-Holo,"multiple data sources (vision-language data, videos, robot demonstrations, egocentric human data)",RoboTwin 2.0,,Clean,Success Rate,93.5,,,,,,arxiv:2612.15208,1,,2026-12-30
 genvla-robotwin-2-0,GenVLA,RoboTwin 2.0,RoboTwin 2.0,,Average,success rate,47.5,,,,,,arxiv:2611.39395,1,,2026-12-19
 geolam-egocentric-10k-egoverse-ego4d-egolive-egodex-something-something-v2-holoassist-epic-kitchens-100,GeoLAM,"Egocentric-10K, EgoVerse, Ego4D, EgoLive, EgoDex, Something-Something V2, HoloAssist, EPIC-KITCHENS-100",RoboTwin 2.0,Average,,Success Rate,92.6,,,,,,arxiv:2609.17099,1,Clean and Randomized settings,2026-09-16
 geomem-vla-ours-unknown,GeoMem-VLA (ours),,RoboTwin 2.0,,,success rate,91.17,,,,,,arxiv:2610.29866,1,average of Clean and Randomized,2026-10-26
@@ -40630,6 +40895,7 @@ idql-unknown,IDQL,,RoboTwin 2.0,,,success rate,43.0,,,,,,arxiv:2609.22879,0,aver
 iflytek-embodied-omni-multi-source-mixture,iFLYTEK-Embodied-Omni,multi-source mixture,RoboTwin 2.0,,Clean,average success rate,93.68,,,,,,arxiv:2607.02542,1,,2026-07-08
 image-wam-unknown,Image-WAM,,RoboTwin 2.0,,Clean,success rate,85.0,,,,,,arxiv:2610.03391,0,,2026-10-12
 imagewam-bf16-unknown,ImageWAM (bf16),,RoboTwin 2.0,,average,success rate,93.26,,,,,NVIDIA L40S,arxiv:2609.33269,1,Mem: 9.11 GB,2026-10-03
+imagewam-flux-2-4b-reproduced-robotwin-2-0,ImageWAM (FLUX.2 4B-reproduced),RoboTwin 2.0,RoboTwin 2.0,avg,,success rate,93.05,,,,,,arxiv:2612.14879,1,"reproduced baseline, 4-seed average",2026-12-30
 imagewam-libero-robotwin-2-0,ImageWAM,LIBERO + RoboTwin 2.0,RoboTwin 2.0,,Average,success rate,93.45,314.73,ms,,,H100,arxiv:2612.07966,0,native eager E2E latency per chunk,2026-12-21
 imagewam-q-wam-unknown,ImageWAM (Q-WAM),,RoboTwin 2.0,,average,success rate,92.97,1.56,x,,,NVIDIA L40S,arxiv:2609.33269,1,Mem: 2.69 GB,2026-10-03
 imagewam-robotwin-2-0-2-5k-clean-25k-randomized,ImageWAM,"RoboTwin 2.0 (2.5k Clean, 25k Randomized)",RoboTwin 2.0,,Average,success rate,93.38,,,,,,arxiv:2611.37674,0,Quoted from Zhang et al. 2026,2026-12-12
@@ -40742,6 +41008,7 @@ lingbot-va-unknown,LingBot-VA,,RoboTwin 2.0,,Clean,success rate,57.0,,,,,,arxiv:
 lingbot-va-unknown,LingBot-VA,,RoboTwin 2.0,,,success rate,92.3,,,,,,arxiv:2611.36219,0,,2026-12-13
 lingbot-va-unknown,LingBot-VA,,RoboTwin 2.0,,,success rate,75.0,,,,,,arxiv:2612.31771,1,"W42 original, peak KV 6.72 GiB",2026-12-23
 lingbot-va-unknown,LingBot-VA,,RoboTwin 2.0,,clean,task success,0.2,,,,,,arxiv:2612.17052,1,"paired difference vs released (25 video+50 action steps); 95% CI [-1.3, +1.7]",2026-12-28
+lingbot-va-unknown,LingBot-VA,,RoboTwin 2.0,,,Average Success Rate,92.2,,,,,,arxiv:2612.15208,0,strongest baseline,2026-12-30
 lingbot-va-video-only-lcm-lingbot-va,LingBot-VA + Video-only LCM,LingBot-VA,RoboTwin 2.0,,,success rate,78.79,,,,,,arxiv:2606.05254,1,1v/2a average,2026-06-05
 lingbot-va-vita-robotwin-clean,LingBot-VA + VITA,RoboTwin clean,RoboTwin 2.0,,Hard,success rate,31.6,,,,,,arxiv:2610.16641,1,out-of-distribution (C->C+R),2026-10-20
 lingbot-va-vita-robotwin-clean-random,LingBot-VA + VITA,RoboTwin clean+random,RoboTwin 2.0,,,success rate,91.8,,,,,,arxiv:2610.16641,1,"in-distribution (C+R->C+R), average of Easy and Hard",2026-10-20
@@ -41333,6 +41600,7 @@ lingbot-va-unknown,LingBot-VA,,RoboTwin Clean2Random,,Average,average success ra
 starvla-unknown,StarVLA,,RoboTwin Clean2Random,,Average,average success rate,24.85,,,,,,arxiv:2610.02368,0,,2026-10-13
 vigar-2500-robotwin-clean-expert-demonstrations,ViGAR,2500 RoboTwin Clean expert demonstrations,RoboTwin Clean2Random,,Clean,success rate,82.0,,,,,,arxiv:2610.02368,1,,2026-10-13
 vigar-2500-robotwin-clean-expert-demonstrations,ViGAR,2500 RoboTwin Clean expert demonstrations,RoboTwin Clean2Random,,Average,average success rate,74.51,,,,,,arxiv:2610.02368,1,,2026-10-13
+vta-robodojo-open-demos-20-hours,VTA,RoboDojo-Open demos (20 hours),RoboTwin Clean2Random,,,success rate,83.8,,,,,,arxiv:2612.19032,1,,2026-12-30
 x-vla-unknown,X-VLA,,RoboTwin Clean2Random,,Average,average success rate,44.45,,,,,,arxiv:2610.02368,0,,2026-10-13
 ctrl-world-robotwin-real-franka,Ctrl-World,"RoboTwin, Real Franka",RoboTwin+Franka,closed-loop evaluation,,Pearson correlation,0.583,,,,,,arxiv:2610.00575,0,,2026-10-11
 token-world-robotwin-real-franka,Token-World,"RoboTwin, Real Franka",RoboTwin+Franka,closed-loop evaluation,,Pearson correlation,0.794,,,,,,arxiv:2610.00575,1,,2026-10-11
@@ -41508,6 +41776,9 @@ wan2-2-5b-ft-same-as-viewdreamer,Wan2.2-5B (FT),same as ViewDreamer,RoboView-Ben
 wan2-2-5b-ft-same-as-viewdreamer,Wan2.2-5B (FT),same as ViewDreamer,RoboView-Bench,,3-view,FID,9.92,,,,,,arxiv:2611.26981,0,baseline,2026-11-24
 wan2-2-5b-ft-same-as-viewdreamer,Wan2.2-5B (FT),same as ViewDreamer,RoboView-Bench,,3-view,FVD,32.93,,,,,,arxiv:2611.26981,0,baseline,2026-11-24
 wan2-2-5b-ft-same-as-viewdreamer,Wan2.2-5B (FT),same as ViewDreamer,RoboView-Bench,,3-view,CVC,69.316,,,,,,arxiv:2611.26981,0,baseline,2026-11-24
+0-5-droid,π0.5,DROID,RoboVoLo,,,success rate,12.6,,,,,,arxiv:2612.19034,0,Policy alone,2026-12-30
+plami-0-5-droid,PLAMI,π0.5 (DROID),RoboVoLo,,,success rate,55.6,,,,,,arxiv:2612.19034,1,Overall success across 4 suites,2026-12-30
+voloagent-0-5-droid,VoLoAgent,π0.5 (DROID),RoboVoLo,,,success rate,41.8,,,,,,arxiv:2612.19034,0,,2026-12-30
 gpt-6-3-astra-unknown,GPT-6.3 Astra,,RoboWild,,,pass rate,14.3,,,,,,arxiv:2612.35138,1,2/14 passes,2026-12-22
 caching-overall-unknown,Caching (overall),,RoboWorM,mean across all configurations,,mean speedup,1.7,,,,,,arxiv:2610.33807,1,with minimal quality loss (-0.004 RIGIS),2026-10-27
 ctrl-world-unknown,Ctrl-World,,RoboWorM,bimanual multi-view,Markovian,RIGIS,0.803,,,,,,arxiv:2610.33807,1,from Table 2,2026-10-27
@@ -44096,6 +44367,9 @@ uwm-unknown,UWM,,Simulated valve turning,,,Goal Distance (radians),1.29,,,,,,arx
 0-5-unknown,π0.5,,Simulation,,,success rate,8.8,,,,,,arxiv:2607.06678,0,Baseline from prior work,2026-07-10
 adapter-unknown,Adapter+,,Simulation,box pushing,Shifted CoM,success rate,18.0,,,,,,arxiv:2611.13592,1,"mean over 3 seeds, 50 runs each",2026-11-11
 bottleneck-adapter-unknown,Bottleneck adapter,,Simulation,box pushing,Shifted CoM,success rate,12.7,,,,,,arxiv:2611.13592,1,"mean over 3 seeds, 50 runs each",2026-11-11
+depo-50-demonstrations-per-task-sft-rl-on-ood-environment,DEPO,50 demonstrations per task (SFT) + RL on OOD environment,Simulation,dishrack,,success rate,69.0,,,,,,arxiv:2612.15351,1,after 320 training episodes,2026-12-30
+depo-50-demonstrations-per-task-sft-rl-on-ood-environment,DEPO,50 demonstrations per task (SFT) + RL on OOD environment,Simulation,socket,,success rate,91.0,,,,,,arxiv:2612.15351,1,after 320 training episodes,2026-12-30
+depo-50-demonstrations-per-task-sft-rl-on-ood-environment,DEPO,50 demonstrations per task (SFT) + RL on OOD environment,Simulation,stacking,,success rate,79.0,,,,,,arxiv:2612.15351,1,after 240 training episodes,2026-12-30
 diffusion-policy-unknown,Diffusion Policy,,Simulation,box pushing,General dynamics,success rate,96.0,,,,,,arxiv:2611.13592,0,quoted from [3],2026-11-11
 dual-site-adapter-joint-unknown,"Dual-site adapter, joint",,Simulation,box pushing,Shifted CoM,success rate,44.0,,,,,,arxiv:2611.13592,1,"mean over 3 seeds, 50 runs each",2026-11-11
 dual-site-adapter-ours-unknown,Dual-site adapter (Ours),,Simulation,box pushing,Shifted CoM,success rate,56.7,,,,,,arxiv:2611.13592,1,"mean over 3 seeds, 50 runs each",2026-11-11
@@ -44111,6 +44385,7 @@ mem-0-unknown,Mem-0,,Simulation,,,success rate,32.4,,,,,,arxiv:2607.06678,0,Base
 mem-short-task-specific-demonstrations,MEM-short*,Task-specific demonstrations,Simulation,,,success rate,12.8,,,,,,arxiv:2607.06678,1,Reproduced on π0.5 backbone,2026-07-10
 memer-unknown,MemER,,Simulation,,,success rate,10.4,,,,,,arxiv:2607.06678,0,Baseline from prior work,2026-07-10
 nativemem-mixture-of-standard-and-memory-demanding-demonstrations,NativeMEM,Mixture of standard and memory-demanding demonstrations,Simulation,,,success rate,84.0,,,,,,arxiv:2607.06678,1,Average across 5 tasks,2026-07-10
+q-vgm-50-demonstrations-per-task-sft-rl-on-ood-environment,Q-VGM,50 demonstrations per task (SFT) + RL on OOD environment,Simulation,stacking,,success rate,74.0,,,,,,arxiv:2612.15351,0,after 240 training episodes,2026-12-30
 residual-mlp-unknown,Residual MLP,,Simulation,box pushing,Shifted CoM,success rate,10.7,,,,,,arxiv:2611.13592,1,"mean over 3 seeds, 50 runs each",2026-11-11
 vla-50-50-vr-teleoperation-demonstrations,VLA-50,50 VR teleoperation demonstrations,Simulation,humanoid hoisting,,translational placement error (Manhattan),22.44,,,,,,arxiv:2606.00252,1,Table 2,2026-06-04
 vla-50-50-vr-teleoperation-demonstrations,VLA-50,50 VR teleoperation demonstrations,Simulation,humanoid hoisting,,raw angular error,3.85,,,,,,arxiv:2606.00252,1,Table 2,2026-06-04
@@ -44454,6 +44729,27 @@ gr00t-n1-7-f-llm-spa-bench-demonstrations-1-200-episodes,GR00T-N1.7 F-LLM,"Spa-B
 molmoact2-spa-bench-demonstrations-1-200-episodes,MolmoAct2,"Spa-Bench demonstrations (1,200 episodes)",Spa-Bench,,ID,success rate,73.3,,,,,,arxiv:2610.12696,1,88/120 successes; Wilson 95% CI: 64.8–80.4%,2026-10-18
 molmoact2-spa-bench-demonstrations-1-200-episodes,MolmoAct2,"Spa-Bench demonstrations (1,200 episodes)",Spa-Bench,Counting,OOD,success rate,0.0,,,,,,arxiv:2610.12696,1,0/50 trials; all three policies failed every OOD Counting trial,2026-10-18
 vla-0-spa-bench-demonstrations-1-200-episodes,VLA-0,"Spa-Bench demonstrations (1,200 episodes)",Spa-Bench,,ID,success rate,0.0,,,,,,arxiv:2610.12696,1,0/72 successes; partial ID baseline,2026-10-18
+blackbox-mlp-spacecapture,BlackBox-MLP,SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Position Error,6.76,,,,,,arxiv:2612.14830,0,mean ± 0.43 cm,2026-12-30
+blackbox-mlp-spacecapture,BlackBox-MLP,SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Rotation Error,5.9,,,,,,arxiv:2612.14830,0,mean ± 0.18°,2026-12-30
+como-gjm-spacecapture,CoMo-GJM,SpaceCapture,SpaceCapture,Closed-loop capture (ID Static Float),,Capture SR,100.0,,,,,,arxiv:2612.14830,1,50 ep/task,2026-12-30
+como-gjm-spacecapture,CoMo-GJM,SpaceCapture,SpaceCapture,Closed-loop capture (ID Drift Spin),,Capture SR,98.0,,,,,,arxiv:2612.14830,1,50 ep/task,2026-12-30
+como-gjm-spacecapture,CoMo-GJM,SpaceCapture,SpaceCapture,Closed-loop capture (ID Poinsot Tumble),,Capture SR,96.0,,,,,,arxiv:2612.14830,1,50 ep/task,2026-12-30
+como-gjm-spacecapture,CoMo-GJM,SpaceCapture,SpaceCapture,Closed-loop capture (OOD Strong),,Capture SR,72.0,,,,,,arxiv:2612.14830,1,50 ep/task,2026-12-30
+como-wm-full-spacecapture,CoMo-WM (Full),SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Position Error,2.14,,,,,,arxiv:2612.14830,1,mean ± 0.10 cm,2026-12-30
+como-wm-full-spacecapture,CoMo-WM (Full),SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Rotation Error,3.83,,,,,,arxiv:2612.14830,1,mean ± 0.09°,2026-12-30
+como-wm-full-spacecapture,CoMo-WM (Full),SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Mass Pearson r,0.63,,,,,,arxiv:2612.14830,1,± 0.02,2026-12-30
+como-wm-smooth-spacecapture,CoMo-WM (Smooth),SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Position Error,1.1,,,,,,arxiv:2612.14830,1,mean ± 0.00 cm,2026-12-30
+como-wm-smooth-spacecapture,CoMo-WM (Smooth),SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Rotation Error,3.39,,,,,,arxiv:2612.14830,1,mean ± 0.17°,2026-12-30
+como-wm-w-o-ic-cls-spacecapture,CoMo-WM w/o IC-CLS,SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Position Error,20.66,,,,,,arxiv:2612.14830,1,mean ± 22.8 cm,2026-12-30
+como-wm-w-o-ic-cls-spacecapture,CoMo-WM w/o IC-CLS,SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Rotation Error,32.99,,,,,,arxiv:2612.14830,1,mean ± 34.3°,2026-12-30
+delan-se3-spacecapture,DeLaN (SE3),SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Position Error,3.2,,,,,,arxiv:2612.14830,0,mean ± 0.30 cm,2026-12-30
+delan-se3-spacecapture,DeLaN (SE3),SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Rotation Error,5.26,,,,,,arxiv:2612.14830,0,mean ± 0.12°,2026-12-30
+fair-cad-oracle-unknown,Fair CAD Oracle,,SpaceCapture,Closed-loop capture (ID Static Float),,Capture SR,100.0,,,,,,arxiv:2612.14830,0,50 ep/task,2026-12-30
+fair-cad-oracle-unknown,Fair CAD Oracle,,SpaceCapture,Closed-loop capture (ID Drift Spin),,Capture SR,98.0,,,,,,arxiv:2612.14830,0,50 ep/task,2026-12-30
+fair-cad-oracle-unknown,Fair CAD Oracle,,SpaceCapture,Closed-loop capture (ID Poinsot Tumble),,Capture SR,96.0,,,,,,arxiv:2612.14830,0,50 ep/task,2026-12-30
+fair-cad-oracle-unknown,Fair CAD Oracle,,SpaceCapture,Closed-loop capture (OOD Strong),,Capture SR,74.0,,,,,,arxiv:2612.14830,0,50 ep/task,2026-12-30
+softphysics-mlp-spacecapture,SoftPhysics-MLP,SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Position Error,6.47,,,,,,arxiv:2612.14830,0,mean ± 0.43 cm,2026-12-30
+softphysics-mlp-spacecapture,SoftPhysics-MLP,SpaceCapture,SpaceCapture,OOD open-loop (H=25),,Target Rotation Error,5.86,,,,,,arxiv:2612.14830,0,mean ± 0.18°,2026-12-30
 aliased-state-planner-unknown,aliased-state planner,,Spacecraft Inspection,inspection,,KOZ entry rate,0.325,,,,,,arxiv:2611.02922,1,aliased state,2026-11-03
 dreamerv3-unknown,DreamerV3,,Spacecraft Inspection,inspection,,fuel consumption,22.0,,,,,,arxiv:2611.02922,1,range 22-33 m/s across perturbations,2026-11-03
 fuel-aware-planner-unknown,fuel-aware planner,,Spacecraft Inspection,inspection,,fuel consumption,6.8,,,,,,arxiv:2611.02922,1,without drift action,2026-11-03
@@ -46932,6 +47228,8 @@ gpc-100-expert-demos-5-exploration-episodes-nominal-physics,GPC,100 expert demos
 gpc-100-expert-demos-5-exploration-episodes-nominal-physics,GPC,100 expert demos + 5 exploration episodes (nominal physics),UR3e,pushing T-shaped block,80 pairs (4 conditions × 20 poses),time-averaged coverage,0.44,,,,,"UR3e, RealSense D435i",arxiv:2612.22378,0,baseline,2026-12-15
 mras-wm-500-demonstrations-push-t-nominal-physics,MRAS-WM,"500 demonstrations (Push-T, nominal physics)",UR3e,pushing T-shaped block,80 pairs (4 conditions × 20 poses),maximum coverage,0.811,,,,,"UR3e, RealSense D435i",arxiv:2612.22378,1,all conditions combined,2026-12-15
 mras-wm-500-demonstrations-push-t-nominal-physics,MRAS-WM,"500 demonstrations (Push-T, nominal physics)",UR3e,pushing T-shaped block,80 pairs (4 conditions × 20 poses),time-averaged coverage,0.554,,,,,"UR3e, RealSense D435i",arxiv:2612.22378,1,all conditions combined,2026-12-15
+0-5-fine-tuned-on-real-world-tasks,π0.5,fine-tuned on real-world tasks,UR5 Robot,,,success rate,12.0,,,,,UR5 robot with Weiss WSG50 gripper and three fixed Orbbec Fe,arxiv:2612.19034,0,Policy alone,2026-12-30
+plami-0-5-fine-tuned-on-real-world-tasks,PLAMI,π0.5 (fine-tuned on real-world tasks),UR5 Robot,,,success rate,94.0,,,,,UR5 robot with Weiss WSG50 gripper and three fixed Orbbec Fe,arxiv:2612.19034,1,"Overall across 5 tasks, 10 trials each",2026-12-30
 0-ur5-real-world-20-demos-per-task,π0,UR5 real-world (20 demos per task),UR5 real-world,composite manipulation (4 categories),clean,aggregate completion score,21.3,,,,,UR5 arm,arxiv:2609.02531,0,Baseline,2026-09-03
 cosmos-policy-ur5-real-world-20-demos-per-task,Cosmos-Policy,UR5 real-world (20 demos per task),UR5 real-world,composite manipulation (4 categories),clean,aggregate completion score,75.0,,,,,UR5 arm,arxiv:2609.02531,0,Baseline,2026-09-03
 sa-wam-ur5-real-world-20-demos-per-task,SA-WAM,UR5 real-world (20 demos per task),UR5 real-world,composite manipulation (4 categories),clean,aggregate completion score,90.0,,,,,"UR5 arm, Orbbec Femto Mega RGB-D camera",arxiv:2609.02531,1,Percentage of max score,2026-09-03
@@ -47516,6 +47814,12 @@ bigsmall-unknown,BIGSMALL,,VBench,,,Semantic,82.18,,,,,,arxiv:2611.28402,1,Paire
 bigsmall-unknown,BIGSMALL,,VBench,,,Total,84.32,,,,,,arxiv:2611.28402,1,,2026-11-25
 blasst-unknown,BLASST,,VBench,,,sparsity,61.42,,,,,,arxiv:2606.16317,0,Wan 2.2 14B,2026-06-16
 blasst-unknown,BLASST,,VBench,,,speedup,1.32,,,,,,arxiv:2606.16317,0,Wan 2.2 14B,2026-06-16
+blockfit-wan2-2-t2v-a14b,BlockFit,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,PSNR,21.274,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,1,Mean over 5 scenes; exact fraction 19.96%,2026-12-30
+blockfit-wan2-2-t2v-a14b,BlockFit,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,SSIM,0.7571,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,1,Mean over 5 scenes,2026-12-30
+blockfit-wan2-2-t2v-a14b,BlockFit,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,LPIPS,0.08598,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,1,Mean over 5 scenes,2026-12-30
+blockfit-wan2-2-t2v-a14b,BlockFit,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,MSE,511.81,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,1,Mean over 5 scenes,2026-12-30
+blockfit-wan2-2-t2v-a14b,BlockFit,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,VBench++,83.6093,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,1,Mean over 5 scenes,2026-12-30
+blockfit-wan2-2-t2v-a14b,BlockFit,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,DiT latency,160.69,,s,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,1,Mean over 5 scenes; 8 forward passes,2026-12-30
 bounded-attention-adapted-unknown,Bounded Attention (adapted),,VBench,,,subject consistency,0.981,,,,,,arxiv:2609.03586,1,,2026-09-04
 bounded-attention-adapted-unknown,Bounded Attention (adapted),,VBench,,,background consistency,0.981,,,,,,arxiv:2609.03586,1,,2026-09-04
 bounded-attention-adapted-unknown,Bounded Attention (adapted),,VBench,,,aesthetic quality,0.588,,,,,,arxiv:2609.03586,1,,2026-09-04
@@ -47860,6 +48164,7 @@ frame-anchor-minerl-18k,Frame Anchor,MineRL 18k,VBench,,,Imaging Quality,45.38,,
 free-bloom-unknown,Free-Bloom,,VBench,,,Average (7 VBench metrics),75.09,,,,,,arxiv:2605.29509,0,,2026-06-04
 freeswim-unknown,FreeSwim*,,VBench,,,Imaging quality,66.0,,,,,,arxiv:2612.01190,0,"LongLive 2.0 5B, 2560x1408",2026-12-04
 freeswim-unknown,FreeSwim*,,VBench,,,Mean,83.5,,,,,,arxiv:2612.01190,0,"LongLive 2.0 5B, 2560x1408",2026-12-04
+full-attention-wan2-2-t2v-a14b,Full attention,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,DiT latency,235.51,,s,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes; 8 forward passes,2026-12-30
 full-kv-unknown,Full KV,,VBench,,,Total Score,83.99,7.24,FPS,,,NVIDIA H20 96GB,arxiv:2611.11452,1,"Causal Forcing backbone, compression ratio 0.7",2026-11-10
 full-kv-unknown,Full KV,,VBench,,,KV Cache Memory,6.04,,,,,NVIDIA H20 96GB,arxiv:2611.11452,1,"GB, uncompressed reference",2026-11-10
 full-unknown,Full,,VBench,,,Subject Consistency,0.9698,,,,,NVIDIA H100 80G,arxiv:2609.06712,1,,2026-09-09
@@ -48478,6 +48783,7 @@ slotmemory-vidprom,SlotMemory,VidProM,VBench,single-prompt 5s,,Quality Score,84.
 slotmemory-vidprom,SlotMemory,VidProM,VBench,single-prompt 5s,,Semantic Score,81.24,,,,,,arxiv:2605.31033,1,,2026-06-04
 slotmemory-vidprom,SlotMemory,VidProM,VBench,single-prompt 5s,,Dynamic Score,61.11,,,,,,arxiv:2605.31033,1,,2026-06-04
 sol-attn-unknown,Sol-Attn,,VBench,text-to-video generation,,Average VBench,76.13,2.02,x speedup,,,NVIDIA H100,arxiv:2607.24027,1,"Wan2.1-14B, 720p, 81 frames, 85.12% sparsity",2026-07-28
+sol-attn-wan2-2-t2v-a14b,Sol-Attn,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,PSNR,15.603,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes; exact fraction 23.55%,2026-12-30
 sol-h3-unknown,Sol-H3,,VBench,,124 frames,Overall Score,74.6,,,,,,arxiv:2612.22110,1,,2026-12-15
 sol-video-inference-engine-cosmos3-super,Sol Video Inference Engine,Cosmos3-Super,VBench,,,end-to-end speedup,2.27,,x,,,"NVIDIA B200 (4 GPUs, sequence parallelism)",arxiv:2606.23743,1,"Baseline 99.6s, accelerated 43.9s; near-lossless VBench quality",2026-06-24
 sol-video-inference-engine-ltx-2-3,Sol Video Inference Engine,LTX-2.3,VBench,,,end-to-end speedup,2.38,,x,,,NVIDIA B200 (1 GPU),arxiv:2606.23743,1,"Baseline 97.8s, accelerated 41.0s; near-lossless VBench quality",2026-06-24
@@ -48486,6 +48792,12 @@ sophy-wisa-panda-70m,SoPhy,WISA + Panda-70M,VBench,,,Total,83.12,,,,,,arxiv:2612
 sora-unknown,Sora,,VBench,,,Temporal Quality,97.55,,,,,,arxiv:2607.08020,0,,2026-07-10
 spargeattention-unknown,SpargeAttention,,VBench,I2V,,VBench score,88.2,,,,,8×NVIDIA H20,arxiv:2607.16190,0,Top-p=0.90,2026-07-20
 spargeattention-unknown,SpargeAttention,,VBench,I2V,,DiT latency,19.23,,s,,,8×NVIDIA H20,arxiv:2607.16190,0,Top-p=0.90,2026-07-20
+spark-wan2-2-t2v-a14b,Spark,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,PSNR,20.105,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes; exact fraction 19.96%,2026-12-30
+spark-wan2-2-t2v-a14b,Spark,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,SSIM,0.71488,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes,2026-12-30
+spark-wan2-2-t2v-a14b,Spark,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,LPIPS,0.10059,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes,2026-12-30
+spark-wan2-2-t2v-a14b,Spark,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,MSE,663.62,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes,2026-12-30
+spark-wan2-2-t2v-a14b,Spark,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,VBench++,83.6993,,,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes,2026-12-30
+spark-wan2-2-t2v-a14b,Spark,Wan2.2 T2V A14B,VBench,"human category (5 scenes: A-blueprints, B-cucumber, C-bridge, D-dance, E-kettlebell)",,DiT latency,161.11,,s,,,RTX 5060 Ti (16 GB),arxiv:2612.46412,0,Mean over 5 scenes; 8 forward passes,2026-12-30
 sparse-videogen2-unknown,Sparse-VideoGen2,,VBench,text-to-video generation,,Average VBench,75.22,1.85,x speedup,,,NVIDIA H100,arxiv:2607.24027,0,"Wan2.1-14B, 83.66% sparsity",2026-07-28
 sparsevideogen-svg-unknown,SparseVideoGen (SVG),,VBench,,,sparsity,66.0,,,,,,arxiv:2606.16317,0,Wan 2.2 14B; excerpted from Lite paper,2026-06-16
 spawn-worldplay-no-training-hunyuanvideo-backbone,SPAWN,"WorldPlay (no training), HunyuanVideo backbone",VBench,,,Overall Score,0.901,,,,,2x NVIDIA H200,arxiv:2606.02575,1,Table 2,2026-06-04
@@ -51913,6 +52225,14 @@ musync-gs-waymo-open-dataset,muSync-GS,Waymo Open Dataset,Waymo (reconstructed s
 musync-gs-waymo-open-dataset,muSync-GS,Waymo Open Dataset,Waymo (reconstructed sequences),,,Depression NRMSE,0.431,,,,,,arxiv:2608.04412,1,,2026-08-06
 musync-gs-waymo-open-dataset,muSync-GS,Waymo Open Dataset,Waymo (reconstructed sequences),,,Lateral path RMS,0.00266,,,,,,arxiv:2608.04412,1,,2026-08-06
 vace-unknown,VACE,,Waymo (reconstructed sequences),,,Normalized progress RMSE,0.0867,,,,,,arxiv:2608.04412,1,mean over 3 seeds,2026-08-06
+argus-unknown,Argus,,Waymo + Argoverse 2,,single-view,PSNR,11.61,,,,,,arxiv:2612.46997,0,,2026-12-30
+cosmos-unknown,Cosmos,,Waymo + Argoverse 2,,multi-view,PSNR,13.42,,,,,,arxiv:2612.46997,0,,2026-12-30
+imagine360-unknown,Imagine360,,Waymo + Argoverse 2,,single-view,PSNR,10.41,,,,,,arxiv:2612.46997,0,,2026-12-30
+pwp-360-1m-curated-general-domain,PwP†,360-1M (curated general-domain),Waymo + Argoverse 2,,multi-view,PSNR,16.54,,,,,,arxiv:2612.46997,1,,2026-12-30
+pwp-360-1m-curated-general-domain-argoverse-2-waymo-perception-waymo-e2e,PwP,"360-1M (curated general-domain) + Argoverse 2, Waymo Perception, Waymo E2E",Waymo + Argoverse 2,,single-view,PSNR,16.72,,,,,,arxiv:2612.46997,1,,2026-12-30
+pwp-360-1m-curated-general-domain-argoverse-2-waymo-perception-waymo-e2e,PwP,"360-1M (curated general-domain) + Argoverse 2, Waymo Perception, Waymo E2E",Waymo + Argoverse 2,,multi-view,FVD,256.02,,,,,,arxiv:2612.46997,1,,2026-12-30
+pwp-argoverse-2-waymo-perception-waymo-e2e,PwP‡,"Argoverse 2, Waymo Perception, Waymo E2E",Waymo + Argoverse 2,,multi-view,PSNR,15.8,,,,,,arxiv:2612.46997,1,,2026-12-30
+viewpoint-unknown,ViewPoint,,Waymo + Argoverse 2,,single-view,PSNR,9.4,,,,,,arxiv:2612.46997,0,,2026-12-30
 autovla-unknown,AutoVLA,,Waymo E2E,,test,RFS,7.557,,,,,,arxiv:2611.02076,0,From Table 1,2026-11-04
 dvlm-ad-ours-waymo-e2e-training-split,dVLM-AD + Ours,Waymo E2E training split,Waymo E2E,,validation,RFS,7.745,,,,,NVIDIA A6000,arxiv:2611.02076,1,+0.558,2026-11-04
 dvlm-ad-ours-waymo-e2e-training-split,dVLM-AD + Ours,Waymo E2E training split,Waymo E2E,,validation,ADE@3s,1.118,,,,,NVIDIA A6000,arxiv:2611.02076,1,,2026-11-04
@@ -52310,16 +52630,26 @@ ctrl-world-robotwin-2-0,Ctrl-World,RoboTwin 2.0,WorldArena,,test,EWMScore,59.7,,
 ctrlworld-unknown,CtrlWorld,,WorldArena,,,EWMScore,59.7,,,,,,arxiv:2609.00161,0,,2026-09-02
 ctrlworld-unknown,CtrlWorld,,WorldArena,Folding Clothes,,EWMScore-P,53.09,,,,,,arxiv:2610.18697,0,,2026-10-19
 ctrlworld-worldarena,CtrlWorld,WorldArena,WorldArena,,,EWMScore,59.7,,,,,,arxiv:2605.19957,0,Baseline from WorldArena paper,2026-06-04
+dexmal-dw05-robotwin,Dexmal DW05,RoboTwin,WorldArena,mean across datasets,,WorldArena Overall,42.49,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+dexmal-dw05-robotwin,Dexmal DW05,RoboTwin,WorldArena,min across datasets,,WorldArena Overall,30.85,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
 echo-roboworld-source-robot-and-simulator-videos-agibot-robocoin-galaxea-robotwin,Echo-RoboWorld,"Source robot and simulator videos (AgiBot, RoboCOIN, Galaxea, RoboTwin)",WorldArena,Track 1,,AQ,0.4342,,,,,,arxiv:2612.18985,1,,2026-12-14
 echo-roboworld-source-robot-and-simulator-videos-agibot-robocoin-galaxea-robotwin,Echo-RoboWorld,"Source robot and simulator videos (AgiBot, RoboCOIN, Galaxea, RoboTwin)",WorldArena,Track 1,,FID,197.1,,,,,,arxiv:2612.18985,1,,2026-12-14
 echo-roboworld-source-robot-and-simulator-videos-agibot-robocoin-galaxea-robotwin,Echo-RoboWorld,"Source robot and simulator videos (AgiBot, RoboCOIN, Galaxea, RoboTwin)",WorldArena,Track 1,,FVD,1397.0,,,,,,arxiv:2612.18985,1,,2026-12-14
 flowwam-fiveages-unknown,FlowWAM-FiveAges,,WorldArena,,,EWMScore,66.87,,,,,,arxiv:2606.18375,0,Third-party baseline,2026-06-18
+flowwam-robotwin,FlowWAM,RoboTwin,WorldArena,mean across datasets,,WorldArena Overall,52.38,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+flowwam-robotwin,FlowWAM,RoboTwin,WorldArena,min across datasets,,WorldArena Overall,41.59,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
 flowwam-robotwin-2-0-egodex,FlowWAM,"RoboTwin 2.0, EgoDex",WorldArena,,,EWMScore,63.71,,,,,,arxiv:2607.13017,1,,2026-07-15
 ge-sim-2-0-thousands-of-hours-of-real-world-robot-data-teleoperation-contact-rich-interaction-on-robot-policy-deployment,GE-Sim 2.0,"thousands of hours of real-world robot data (teleoperation, contact-rich interaction, on-robot policy deployment)",WorldArena,,,leaderboard rank,1.0,,,,,,arxiv:2605.27491,1,tops the public leaderboard at 2B params,2026-06-04
 genieenvisioner-sim2-0-2b-unknown,GenieEnvisioner-Sim2.0-2B,,WorldArena,,,EWMScore,68.26,,,,,,arxiv:2606.18375,0,Third-party baseline,2026-06-18
 gigaworld-1-unknown,GigaWorld-1,,WorldArena,,,EWMScore,62.34,,,,,,arxiv:2607.13017,0,,2026-07-15
 irasim-worldarena,IRASim,WorldArena,WorldArena,,,EWMScore,58.12,,,,,,arxiv:2605.19957,0,Baseline from WorldArena paper,2026-06-04
+mva-droid,MVA,DROID,WorldArena,mean across datasets,,WorldArena Overall,49.76,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+mva-droid,MVA,DROID,WorldArena,min across datasets,,WorldArena Overall,28.55,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
 mwm-unknown,MWM,,WorldArena,,,EWMScore,66.47,,,,,,arxiv:2606.18375,0,Third-party baseline,2026-06-18
+ours-h3-unknown,Ours (H3),,WorldArena,mean across datasets,,WorldArena Overall,63.93,,,,,,arxiv:2612.45857,1,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+ours-h3-unknown,Ours (H3),,WorldArena,min across datasets,,WorldArena Overall,57.8,,,,,,arxiv:2612.45857,1,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+ours-ltx-unknown,Ours (LTX),,WorldArena,mean across datasets,,WorldArena Overall,61.77,,,,,,arxiv:2612.45857,1,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+ours-ltx-unknown,Ours (LTX),,WorldArena,min across datasets,,WorldArena Overall,54.78,,,,,,arxiv:2612.45857,1,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
 paiworld-agibot-world-robomind-galaxea-robotwin-robocoin-2-5m-clips,PAIWorld,"AgiBot-World, RoboMIND, Galaxea, RoboTwin, RoboCOIN (2.5M clips)",WorldArena,,,EWMScore,70.67,,,,,,arxiv:2606.18375,1,Best overall EWMScore,2026-06-18
 paiworld-agibot-world-robomind-galaxea-robotwin-robocoin-2-5m-clips,PAIWorld,"AgiBot-World, RoboMIND, Galaxea, RoboTwin, RoboCOIN (2.5M clips)",WorldArena,,,Visual Quality,63.05,,,,,,arxiv:2606.18375,1,,2026-06-18
 paiworld-agibot-world-robomind-galaxea-robotwin-robocoin-2-5m-clips,PAIWorld,"AgiBot-World, RoboMIND, Galaxea, RoboTwin, RoboCOIN (2.5M clips)",WorldArena,,,Motion Quality,79.66,,,,,,arxiv:2606.18375,1,Best Motion Quality among all entries,2026-06-18
@@ -52329,6 +52659,12 @@ paiworld-agibot-world-robomind-galaxea-robotwin-robocoin-2-5m-clips,PAIWorld,"Ag
 paiworld-agibot-world-robomind-galaxea-robotwin-robocoin-2-5m-clips,PAIWorld,"AgiBot-World, RoboMIND, Galaxea, RoboTwin, RoboCOIN (2.5M clips)",WorldArena,,,Controllability,74.4,,,,,,arxiv:2606.18375,1,,2026-06-18
 pelican-unify-unknown,Pelican-Unify,,WorldArena,,,EWMScore,66.61,,,,,,arxiv:2606.18375,0,Third-party baseline,2026-06-18
 physisforcing-unknown,PhysisForcing,,WorldArena,"adjust bottle, click bell",,average success rate,24.0,,,,,,arxiv:2611.36916,0,Best baseline,2026-12-01
+physomni-ltx-unknown,PhysOmni (LTX),,WorldArena,mean across datasets,,WorldArena Overall,57.7,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+physomni-ltx-unknown,PhysOmni (LTX),,WorldArena,min across datasets,,WorldArena Overall,52.18,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+physomni-vace-unknown,PhysOmni (VACE),,WorldArena,mean across datasets,,WorldArena Overall,50.21,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+physomni-vace-unknown,PhysOmni (VACE),,WorldArena,min across datasets,,WorldArena Overall,46.22,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+realwonder-unknown,RealWonder,,WorldArena,mean across datasets,,WorldArena Overall,51.99,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
+realwonder-unknown,RealWonder,,WorldArena,min across datasets,,WorldArena Overall,48.65,,,,,,arxiv:2612.45857,0,"Aggregate across RoboTwin, RoboDojo, DROID",2026-12-30
 sparkworld-unknown,SparkWorld,,WorldArena,,,EWMScore,67.29,,,,,,arxiv:2606.18375,0,Third-party baseline,2026-06-18
 thinker-wm-heterogeneous-corpus-20k-hours-egocentric-video-10k-hours-real-robot-data-1k-hours-simulation-data-4k-hours-real-robot-with-aligned-depth,Thinker-WM,"heterogeneous corpus: ~20K hours egocentric video, ~10K hours real-robot data, ~1K hours simulation data (~4K hours real-robot with aligned depth)",WorldArena,,,rank,1.0,,,,,,arxiv:2610.18447,1,Ranked first,2026-10-19
 uniform-mse-libero,Uniform MSE,LIBERO,WorldArena,LIBERO,,EWMScore,57.66,,,,,,arxiv:2608.30897,1,,2026-09-01
@@ -52367,6 +52703,7 @@ lute-unknown,Lute,,WorldArena 2.0 Track 2,Adjust Bottle,,success rate,67.19,,,,,
 wovr-plus-unknown,WOVR-PLUS,,WorldArena 2.0 Track 2,Adjust Bottle,,success rate,68.75,,,,,,arxiv:2608.13489,0,Quoted from leaderboard snapshot,2026-08-14
 raster-u0-xiaomi-robotics-u0,Raster U0,Xiaomi-Robotics-U0,WorldArena RobotWin 2.0,video generation,test set (1000 episodes),Overall score,69.32,,,,,,arxiv:2611.33761,1,,2026-11-26
 scanar-xiaomi-robotics-u0-post-training-data-embodied-mixture,ScanAR,Xiaomi-Robotics-U0 post-training data (embodied mixture),WorldArena RobotWin 2.0,video generation,test set (1000 episodes),Overall score,68.44,,,,,,arxiv:2611.33761,1,16x fewer sequential steps per frame,2026-11-26
+pixelworld-gpt-6-3-astra-unknown,PixelWorld (GPT-6.3-Astra),,WorldArena2,,,Average score,69.92,,,,,,arxiv:2612.47147,1,,2026-12-30
 claude-opus-5-unknown,Claude Opus 5,,WorldAuditBench,,,success rate,28.2,,,2.445,$/task,,arxiv:2609.40325,1,VLM paradigm,2026-10-01
 gemini-3-8-flash-unknown,Gemini 3.8 Flash,,WorldAuditBench,,,success rate,32.4,,,1.382,$/task,,arxiv:2609.40325,1,VLM paradigm,2026-10-01
 gpt-6-astra-unknown,GPT-6 Astra,,WorldAuditBench,,,success rate,42.3,,,2.955,$/task,,arxiv:2609.40325,1,VLM paradigm,2026-10-01
@@ -54382,6 +54719,8 @@ genlpo-unimlvg-nuscenes,GenLPO (UniMLVG),nuScenes,nuScenes,,validation,FVD,29.33
 genlpo-unimlvg-nuscenes,GenLPO (UniMLVG),nuScenes,nuScenes,,validation,FID,5.23,,,,,NVIDIA A100,arxiv:2611.38965,1,9.8% reduction vs baseline,2026-12-01
 genlpo-unimlvg-nuscenes,GenLPO (UniMLVG),nuScenes,nuScenes,,validation,BEVFusion mAP,23.17,,,,,NVIDIA A100,arxiv:2611.38965,1,3.0% improvement vs baseline,2026-12-01
 genlpo-unimlvg-nuscenes,GenLPO (UniMLVG),nuScenes,nuScenes,,validation,BEVFusion NDS,31.09,,,,,NVIDIA A100,arxiv:2611.38965,1,3.1% improvement vs baseline,2026-12-01
+geoauto-nuscenes,GeoAuto,nuScenes,nuScenes,,ST-P3 without ego status,L2 error,0.49,,,,,,arxiv:2612.15210,1,Average L2 error,2026-12-30
+geoauto-nuscenes,GeoAuto,nuScenes,nuScenes,,ST-P3 without ego status,collision rate,0.09,,,,,,arxiv:2612.15210,1,Average collision rate,2026-12-30
 geocotdrive-nuscenes-planninggrounding,GeoCoTDrive,nuScenes + PlanningGrounding,nuScenes,,valset,L2 (m) Avg.,0.32,,,,,,arxiv:2610.10390,1,Average over 1s/2s/3s,2026-10-14
 geocotdrive-nuscenes-planninggrounding,GeoCoTDrive,nuScenes + PlanningGrounding,nuScenes,,valset,Collision (%) Avg.,0.11,,,,,,arxiv:2610.10390,1,Average over 1s/2s/3s,2026-10-14
 geocotdrive-nuscenes-planninggrounding,GeoCoTDrive,nuScenes + PlanningGrounding,nuScenes,,valset,Intersection (%) Avg.,2.02,,,,,,arxiv:2610.10390,1,Average over 1s/2s/3s,2026-10-14
@@ -54590,6 +54929,7 @@ pwm-navsim-v1,PWM,NAVSIM v1,nuScenes,,validation,L2 error (avg),3.99,,,,,,arxiv:
 pwm-navsim-v1,PWM,NAVSIM v1,nuScenes,,validation,Collision rate (avg),0.36,,,,,,arxiv:2607.05133,0,"zero-shot, percentage",2026-07-07
 pwm-unknown,PWM,,nuScenes,,val,L2 (m) avg,0.41,,,,,,arxiv:2611.29125,0,quoted from Table 3,2026-11-28
 pwm-unknown,PWM,,nuScenes,,val,Collision rate (%) avg,0.04,,,,,,arxiv:2611.29125,0,quoted from Table 3,2026-11-28
+pwp-360-1m-curated-general-domain-argoverse-2-waymo-perception-waymo-e2e,PwP,"360-1M (curated general-domain) + Argoverse 2, Waymo Perception, Waymo E2E",nuScenes,,multi-view,PSNR,18.49,,,,,,arxiv:2612.46997,1,,2026-12-30
 qwen2-5vl-7b-nuscenes,Qwen2.5VL-7B†,nuScenes,nuScenes,meta-action prediction,,F1 (forward),94.46,,,,,,arxiv:2607.04637,1,,2026-07-07
 qwen2-5vl-7b-unknown,Qwen2.5VL-7B,,nuScenes,meta-action prediction,,F1 (forward),64.67,,,,,,arxiv:2607.04637,1,,2026-07-07
 qwen3-vl-8b-qlora-unknown,Qwen3-VL-8B (QLoRA),,nuScenes,current ego speed (T2),validation,macro-F1,90.1,,,,,,arxiv:2609.37046,1,"ego-speed readout after QLoRA, 40.9 -> 90.1",2026-09-30
@@ -54725,6 +55065,8 @@ unidrivedreamer-nuscenes,UniDriveDreamer,nuScenes,nuScenes,point-cloud generatio
 unidrivedreamer-nuscenes,UniDriveDreamer,nuScenes,nuScenes,cross-modal consistency,,XMC,72.89,,,,,,arxiv:2612.28461,0,,2026-12-18
 unidrivevla-large-unknown,UniDriveVLA-Large,,nuScenes,,validation,L2 average (ST-P3),0.51,,,,,,arxiv:2606.12396,0,without ego status,2026-06-11
 unidrivevla-large-unknown,UniDriveVLA-Large,,nuScenes,,validation,3-second collision rate (ST-P3),0.21,,,,,,arxiv:2606.12396,0,without ego status,2026-06-11
+unidrivevla-nuscenes,UniDriveVLA,nuScenes,nuScenes,,ST-P3 without ego status,L2 error,0.54,,,,,,arxiv:2612.15210,0,Average L2 error,2026-12-30
+unidrivevla-nuscenes,UniDriveVLA,nuScenes,nuScenes,,ST-P3 without ego status,collision rate,0.17,,,,,,arxiv:2612.15210,0,Average collision rate,2026-12-30
 unified-controlnet-nuscenes,Unified ControlNet,nuScenes,nuScenes,,validation,FVDmulti,24.7,,,,,,arxiv:2612.44723,1,initial-frame-conditioned,2026-12-29
 unified-controlnet-nuscenes,Unified ControlNet,nuScenes,nuScenes,,validation,additional parameters,2468.2,,,,M,32 NVIDIA RTX PRO 5000 Blackwell GPUs,arxiv:2612.44723,1,without cross-view attention,2026-12-29
 unified-controlnet-nuscenes,Unified ControlNet,nuScenes,nuScenes,,validation,peak training memory per GPU,55.1,,,,GB,32 NVIDIA RTX PRO 5000 Blackwell GPUs,arxiv:2612.44723,1,,2026-12-29
@@ -54809,6 +55151,8 @@ vlga-large-nuscenes-train-split-28-130-keyframes,VLGA-Large,"nuScenes train spli
 vlga-large-nuscenes-train-split-28-130-keyframes,VLGA-Large,"nuScenes train split (28,130 keyframes)",nuScenes,,validation,collision at 1s (UniAD),0.0,,,,,,arxiv:2606.12396,1,without ego status,2026-06-11
 vlga-large-nuscenes-train-split-28-130-keyframes,VLGA-Large,"nuScenes train split (28,130 keyframes)",nuScenes,,validation,collision at 2s (UniAD),0.15,,,,,,arxiv:2606.12396,1,without ego status,2026-06-11
 vlga-large-nuscenes-train-split-28-130-keyframes,VLGA-Large,"nuScenes train split (28,130 keyframes)",nuScenes,,validation,collision at 3s (UniAD),0.5,,,,,,arxiv:2606.12396,1,without ego status,2026-06-11
+vlga-nuscenes,VLGA,nuScenes,nuScenes,,ST-P3 without ego status,L2 error,0.52,,,,,,arxiv:2612.15210,0,Average L2 error,2026-12-30
+vlga-nuscenes,VLGA,nuScenes,nuScenes,,ST-P3 without ego status,collision rate,0.14,,,,,,arxiv:2612.15210,0,Average collision rate,2026-12-30
 vlp-unknown,VLP,,nuScenes,,validation,L2,0.55,,,,,,arxiv:2611.32483,0,"average over 1s, 2s, 3s",2026-11-29
 wandrive-nuscenes,WanDrive,nuScenes,nuScenes,,validation,FVDmulti,12.3,,,,,,arxiv:2612.44723,1,"initial-frame-conditioned, 16 frames",2026-12-29
 wandrive-nuscenes,WanDrive,nuScenes,nuScenes,,validation,FIDmulti,3.2,,,,,,arxiv:2612.44723,1,"initial-frame-conditioned, 16 frames",2026-12-29
@@ -54875,6 +55219,7 @@ gr00t-n1-7-adamw-20k-real-robot-three-cube-sequencing-real-robot-5-seen-ordering
 gr00t-n1-7-sam-10k-0-05-real-robot-three-cube-sequencing-real-robot-5-seen-orderings-100-demos,"GR00T N1.7 (SAM 10k, ρ=0.05, real-robot)","three-cube sequencing real-robot (5 seen orderings, 100 demos)",physical SO-101,RGB (held-out),,success rate,80.0,,,,,,arxiv:2611.39429,1,"24/30 trials; Wilson 95% CI [62.7, 90.5]",2026-12-19
 gr00t-n1-7-sam-10k-0-05-real-robot-three-cube-sequencing-real-robot-5-seen-orderings-100-demos,"GR00T N1.7 (SAM 10k, ρ=0.05, real-robot)","three-cube sequencing real-robot (5 seen orderings, 100 demos)",physical SO-101,RBG (seen),,success rate,96.7,,,,,,arxiv:2611.39429,1,"29/30 trials; Wilson 95% CI [83.3, 99.4]",2026-12-19
 gr00t-n1-7-sam-10k-0-05-real-robot-three-cube-sequencing-real-robot-5-seen-orderings-100-demos,"GR00T N1.7 (SAM 10k, ρ=0.05, real-robot)","three-cube sequencing real-robot (5 seen orderings, 100 demos)",physical SO-101,RGB (held-out),,wrong second placements (blue second),3.0,,,,,,arxiv:2611.39429,1,count out of 30 trials,2026-12-19
+nfunc-physical-dynamics-trajectories,NFunc,physical dynamics trajectories,physical dynamics,minimum tipping force estimation,,median relative error,0.58,,,,,,arxiv:2612.46933,1,384 newly sampled objects,2026-12-30
 starvla-oft-physical-hidden-placement-task,StarVLA-OFT,physical hidden-placement task,physical hidden-placement task,full task (sequential),,success rate,20.0,45.0,ms,,,NVIDIA GeForce RTX 5090,arxiv:2608.30643,0,base model,2026-09-01
 temporal-forcing-physical-hidden-placement-task,Temporal Forcing,physical hidden-placement task,physical hidden-placement task,full task (sequential),,success rate,43.3,58.0,ms,,,NVIDIA GeForce RTX 5090,arxiv:2608.30643,1,full-task success from 20.0% baseline,2026-09-01
 cvat-1000-segmented-task-demonstrations-physical-humanoid,CVAT,1000 segmented-task demonstrations (physical humanoid),physical humanoid,severe asymmetric occlusion recovery,,recovery success,30.0,,,,,NVIDIA RTX 4090,arxiv:2608.17453,1,3/10 trials,2026-08-19
@@ -55168,7 +55513,9 @@ dreamzero-unknown,DreamZero,,real-world,Fold towel,,success rate,0.0,,,,,AgileX 
 dreamzero-unknown,DreamZero,,real-world,Spread jam,,success rate,0.0,,,,,AgileX Piper (dual-arm),arxiv:2612.01879,0,20 trials,2026-12-16
 dreamzero-unknown,DreamZero,,real-world,Insert toast,,success rate,10.0,,,,,Franka Research 3 (single-arm),arxiv:2612.01879,0,20 trials,2026-12-16
 dreamzero-unknown,DreamZero,,real-world,Wipe board,,success rate,30.0,,,,,Franka Research 3 (single-arm),arxiv:2612.01879,0,20 trials,2026-12-16
+fast-wam-idm-real-world-demonstrations,Fast-WAM-IDM,real-world demonstrations,real-world,sequential tube insertion + drawer manipulation,,average success rate,14.4,,,,,"Franka arm, RealSense cameras",arxiv:2612.14844,0,32.3 points below PAD,2026-12-30
 fast-wam-real-world,Fast-WAM,real-world,real-world,,,success rate,64.4,,,,,Franka Emika Panda + Intel RealSense D435i,arxiv:2611.11500,0,"58/90 trials, quoted from Fig. 5",2026-11-11
+fast-wam-real-world-demonstrations,Fast-WAM,real-world demonstrations,real-world,sequential tube insertion + drawer manipulation,,average success rate,6.7,,,,,"Franka arm, RealSense cameras",arxiv:2612.14844,0,,2026-12-30
 fast-wam-robocoin-subset-24-600-trajectories-165-hours-real-world-task-demos,Fast-WAM,"RoboCOIN subset (24,600 trajectories, ~165 hours) + real-world task demos",real-world,"Fold Towel, Organize Desktop, Prepare Soy Milk, Store Plate",original,success rate,68.33,,,,,,arxiv:2606.09811,0,baseline,2026-06-09
 fast-wam-unknown,Fast-WAM,,real-world,Standard Tasks (8 tasks),,Average success rate,73.3,,,,,Agibot-G1,arxiv:2608.06994,0,baseline from other paper,2026-08-10
 fast-wam-unknown,Fast-WAM,,real-world,Fold towel,,success rate,20.0,,,,,AgileX Piper (dual-arm),arxiv:2612.01879,0,20 trials,2026-12-16
@@ -55205,6 +55552,7 @@ ours-real-world-demonstrations-40-per-task-easy-setting,Ours,"real-world demonst
 ours-real-world-demonstrations-40-per-task-easy-setting,Ours,"real-world demonstrations (40 per task, easy setting)",real-world,R3 (Rotate and Place),easy,success rate,80.0,,,,,,arxiv:2606.13279,1,cumulative stage-wise final stage success (Fig. 3),2026-06-12
 ovoa-vla-base-only-real-world-demonstrations,OVOA-VLA (Base-only),real-world demonstrations,real-world,in-distribution (6 tasks),,average success rate,77.5,,,,,Franka Research 3,arxiv:2611.26161,1,,2026-11-21
 ovoa-vla-base-only-real-world-demonstrations,OVOA-VLA (Base-only),real-world demonstrations,real-world,spatial shift (3 tasks),,average success rate,58.3,,,,,Franka Research 3,arxiv:2611.26161,1,,2026-11-21
+pad-real-world-demonstrations,PAD,real-world demonstrations,real-world,sequential tube insertion + drawer manipulation,,average success rate,46.7,,,,,"Franka arm, RealSense cameras",arxiv:2612.14844,1,"average across 2 tasks, 3 visual conditions, 90 trials/method",2026-12-30
 physvla-unknown,PhysVLA,,real-world,pick-and-place,,success rate,95.0,,,,,Agilex Piper,arxiv:2606.13886,1,n=20; Baseline 45%,2026-06-15
 physvla-unknown,PhysVLA,,real-world,pick-and-place,,mean trajectory jerk,0.005,,,,,Agilex Piper,arxiv:2606.13886,1,Baseline ≈0.05; 10× smoother,2026-06-15
 pices-unknown,PICES,,real-world,average of three manipulation tasks,,success rate,93.5,,,,,UR10e,arxiv:2610.19656,1,,2026-10-18
@@ -55458,6 +55806,8 @@ dvg-wm-libero-real-world-dataset,DVG-WM,LIBERO + real-world dataset,real-world p
 dvg-wm-libero-real-world-dataset,DVG-WM,LIBERO + real-world dataset,real-world platform (Galaxea A1 & UR7e),,,LPIPS,0.128,,,,,,arxiv:2606.32028,1,,2026-07-01
 dvg-wm-libero-real-world-dataset,DVG-WM,LIBERO + real-world dataset,real-world platform (Galaxea A1 & UR7e),,,FVD,164.78,,,,,,arxiv:2606.32028,1,,2026-07-01
 dvg-wm-libero-real-world-dataset,DVG-WM,LIBERO + real-world dataset,real-world platform (Galaxea A1 & UR7e),,,Mask-IoU,0.57,,,,,,arxiv:2606.32028,1,,2026-07-01
+mt-rwm-unknown,MT-RWM,,real-world quadruped velocity tracking,locomotion across diverse terrains,,forward-velocity tracking error,,,,,,Unitree Go2,arxiv:2612.14899,1,trained with 4M physics-simulator interactions; achieves lower error than PPO baseline with 200M interactions,2026-12-30
+ppo-baseline-unknown,PPO baseline,,real-world quadruped velocity tracking,locomotion across diverse terrains,,forward-velocity tracking error,,,,,,Unitree Go2,arxiv:2612.14899,0,trained with 200M physics-simulator interactions,2026-12-30
 revise-unknown,ReViSE,,real-world retail tasks,,,success rate,51.85,,,,,AGIBOT G2,arxiv:2612.01887,1,"average over 162 trials, after three iterations",2026-12-16
 revise-unknown,ReViSE,,real-world retail tasks,,,instruction-following rate,70.99,,,,,AGIBOT G2,arxiv:2612.01887,1,"average over 162 trials, after three iterations",2026-12-16
 rft-unknown,RFT,,real-world retail tasks,,,success rate,40.12,,,,,AGIBOT G2,arxiv:2612.01887,0,"average over 162 trials, after three iterations",2026-12-16
@@ -55718,6 +56068,7 @@ interdyn-something-something-v2,InterDyn,something-something-v2,something-someth
 interdyn-something-something-v2,InterDyn,something-something-v2,something-something-v2,,test,LPIPS,0.388,,,,,,arxiv:2605.24630,0,,2026-06-04
 interdyn-something-something-v2,InterDyn,something-something-v2,something-something-v2,,test,Motion Fidelity,0.576,,,,,,arxiv:2605.24630,0,,2026-06-04
 interdyn-something-something-v2,InterDyn,something-something-v2,something-something-v2,,test,PCK@20,61.0,,,,,,arxiv:2605.24630,0,,2026-06-04
+nfunc-self-supervised-spectrogram-reconstruction-on-spoken-english-digits,NFunc,self-supervised spectrogram reconstruction on spoken English digits,speech digits,conditional program (unseen speakers),,target-digit recognition accuracy,85.17,,,,,,arxiv:2612.46933,1,After writing program results; baseline 59.21%,2026-12-30
 delta-jepa-stable-worldmodel-image,Delta-JEPA,stable-worldmodel (image),stable-worldmodel,Two-Room,,success rate,100.0,,,,,,arxiv:2608.29434,0,"copied from prior work, 3 seeds",2026-09-01
 delta-jepa-stable-worldmodel-image,Delta-JEPA,stable-worldmodel (image),stable-worldmodel,Reacher,,success rate,81.3,,,,,,arxiv:2608.29434,0,"copied from prior work, 3 seeds",2026-09-01
 delta-jepa-stable-worldmodel-image,Delta-JEPA,stable-worldmodel (image),stable-worldmodel,Push-T,,success rate,89.1,,,,,,arxiv:2608.29434,0,"copied from prior work, 3 seeds",2026-09-01
@@ -56017,6 +56368,9 @@ sft-expert-demonstrations-with-cot-annotations,SFT,expert demonstrations with Co
 sft-expert-demonstrations-with-cot-annotations,SFT,expert demonstrations with CoT annotations,withheld US driving data,,,Overall consistency,31.8,,,,,,arxiv:2607.04681,1,judged by Gemini,2026-07-07
 vlm-judge-expert-demonstrations-with-cot-annotations,VLM-Judge,expert demonstrations with CoT annotations,withheld US driving data,,,ADE,3.8,,,,,,arxiv:2607.04681,1,±0.010,2026-07-07
 vlm-judge-expert-demonstrations-with-cot-annotations,VLM-Judge,expert demonstrations with CoT annotations,withheld US driving data,,,Overall consistency,62.4,,,,,,arxiv:2607.04681,1,judged by Gemini,2026-07-07
+x-vla-wood-rubber-into-cup-source-selection-task,X-VLA,wood/rubber into cup (source-selection task),wood/rubber into cup,source-selection (pick white wood or rubber block and place in central cup),validation,selection accuracy (correct block lifted ≥2cm),47.5,,,,,,arxiv:2612.45925,1,19/40 conditions correct; 21/40 selected other block; 0 ambiguous,2026-12-30
+x-vla-wood-rubber-into-cup-source-selection-task,X-VLA,wood/rubber into cup (source-selection task),wood/rubber into cup,source-selection (left targets),validation,selection accuracy (correct block lifted ≥2cm),70.0,,,,,,arxiv:2612.45925,1,14/20 correct,2026-12-30
+x-vla-wood-rubber-into-cup-source-selection-task,X-VLA,wood/rubber into cup (source-selection task),wood/rubber into cup,source-selection (right targets),validation,selection accuracy (correct block lifted ≥2cm),25.0,,,,,,arxiv:2612.45925,1,5/20 correct,2026-12-30
 0-5-unknown,π0.5,,xArm (real-world),Pick & Place,,progress score,56.7,,,,,xArm,arxiv:2606.30552,0,Quoted from paper comparison,2026-06-30
 0-5-unknown,π0.5,,xArm (real-world),Hang Cups,,progress score,85.0,,,,,xArm,arxiv:2606.30552,0,Quoted from paper comparison,2026-06-30
 0-5-unknown,π0.5,,xArm (real-world),Clean Table,,progress score,63.3,,,,,xArm,arxiv:2606.30552,0,Quoted from paper comparison,2026-06-30
