@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2026-12-31 · **Tracked:** 3496 core · 2484 adjacent ·
-899 news · **56872** benchmark rows across **23988** model
+**Last updated:** 2027-01-01 · **Tracked:** 3521 core · 2500 adjacent ·
+900 news · **57333** benchmark rows across **24185** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7564 results_
+#### LIBERO  ·  _7652 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1974 results_
+#### RoboTwin  ·  _1999 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _489 results_
+#### SimplerEnv  ·  _492 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | BridgeVLA _(RLBench)_ | — | average success rate | 88.2 | 3rd-party |
 | LaST0.5 _(14k hours of heterogeneous robotic data)_ | — | success rate | 88.0 | authors |
 
-#### Meta-World  ·  _320 results_
+#### Meta-World  ·  _343 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | anytime success rate | 98.68 | authors |
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 97.44 | authors |
 
-#### RoboCasa  ·  _941 results_
+#### RoboCasa  ·  _962 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -237,7 +237,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | WMRL->PRL _(ALFWorld)_ | — | success rate | 87.0 | authors |
 | PRL _(ALFWorld)_ | — | success rate | 84.6 | authors |
 
-#### VBench  ·  _2232 results_
+#### VBench  ·  _2249 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -297,11 +297,12 @@ _Model identity = (model, training data); same name on different data is a disti
 | YOLO11x (COCO) _(COCO)_ | person detection and masking | people covered at ≤3.3% false-box frames | 82.0 | authors |
 | Ours (prompt-based) _(takeover records)_ | All | success rate | 78.0 | authors |
 
-#### nuScenes  ·  _682 results_
+#### nuScenes  ·  _686 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
 | DiST-4D | midpoint (α=0.5) | FVMD | 5381.67 | 3rd-party |
+| OmniDrive | — | Inference Latency | 4760.55 | authors |
 | SparseWorld-S _(nuScenes)_ | Inference memory | Inference Memory (IM) | 4397.0 | authors |
 | FreeVS | midpoint (α=0.5) | FVMD | 4216.99 | 3rd-party |
 | SymRegFlow (joint-generated) _(nuScenes)_ | midpoint (α=0.5) | FVMD | 2519.17 | authors |
@@ -310,9 +311,8 @@ _Model identity = (model, training data); same name on different data is a disti
 | R&B-EnCoRe (trajectory-only) _(nuScenes)_ | open-loop planning | Decoding Latency (ms) | 2275.0 | 3rd-party |
 | OpenDriveVLA _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 1640.0 | 3rd-party |
 | OpenDriveVLA _(nuScenes)_ | open-loop planning | Decoding Latency (ms) | 1194.0 | 3rd-party |
-| OpenDriveVLA + Trailblazer _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 996.0 | authors |
 
-#### PushT  ·  _358 results_
+#### PushT  ·  _380 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -342,20 +342,35 @@ _Model identity = (model, training data); same name on different data is a disti
 | ReTranDrive _(NAVSIM navtrain)_ | — | NC | 99.1 | authors |
 | ReTranDrive _(NAVSIM navtrain)_ | — | DAC | 99.0 | authors |
 
-#### Bench2Drive  ·  _247 results_
+#### Bench2Drive  ·  _251 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
+| SimLingo | — | Inference Latency | 1055.23 | authors |
 | BLUE _(SimLingo training set (~400 routes))_ | — | latency | 549.5 | authors |
 | ORION _(Bench2Drive, Chat-B2D)_ | trajectory prediction | decoder latency | 497.52 | authors |
 | CLEAR (InternVL3-1B) _(SimLingo dataset (~3.1M samples))_ | — | Efficiency | 275.4 | authors |
+| DriveDistill-SimLingo _(Bench2Drive)_ | — | Inference Latency | 233.05 | authors |
 | SimLingo+SA _(SimLingo dataset)_ | — | Latency | 214.01 | authors |
 | Reflect-VLA-4B | — | Effi | 212.2 | authors |
 | VLGA _(Bench2Drive train routes)_ | — | Efficiency | 194.63 | authors |
 | VAD _(Bench2Drive)_ | closed-loop driving | Efficiency | 157.94 | 3rd-party |
 | AgentWorld _(Bench2Drive)_ | closed-loop driving | Efficiency | 147.82 | authors |
-| AutoVLA _(Bench2Drive)_ | closed-loop driving | Efficiency | 146.93 | 3rd-party |
-| UniAD-Base _(Bench2Drive)_ | closed-loop driving | Efficiency | 129.21 | 3rd-party |
+
+#### RoboDojo  ·  _236 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| GPT-6 Astra (GAP Direct) | — | CPS | 110.8271 | 3rd-party |
+| FastHarness | Bottle disposal | success rate | 100.0 | authors |
+| GPT-as-Policy | Fold clothes | success rate | 100.0 | 3rd-party |
+| ResWAM _(RoboDojo)_ | — | latency | 99.7 | authors |
+| Streaming-history _(RoboDojo)_ | Cover Blocks | success rate | 98.0 | authors |
+| FastHarness | — | mean success rate | 97.19 | authors |
+| AMP1 (Opus 5.5) | — | success rate | 84.1 | authors |
+| RoboIntervene-Base Monitor | intervention judgment (held-out test) | F1 | 81.9 | authors |
+| GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
+| ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
 
 #### RoboMME  ·  _230 results_
 
@@ -387,21 +402,6 @@ _Model identity = (model, training data); same name on different data is a disti
 | Adaptive-WAM _(NAVSIM)_ | — | end-to-end planning latency | 170.0 | authors |
 | CoPhy _(NAVSIM v1+v2)_ | — | C | 100.0 | authors |
 
-#### RoboDojo  ·  _228 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| GPT-6 Astra (GAP Direct) | — | CPS | 110.8271 | 3rd-party |
-| FastHarness | Bottle disposal | success rate | 100.0 | authors |
-| GPT-as-Policy | Fold clothes | success rate | 100.0 | 3rd-party |
-| ResWAM _(RoboDojo)_ | — | latency | 99.7 | authors |
-| Streaming-history _(RoboDojo)_ | Cover Blocks | success rate | 98.0 | authors |
-| FastHarness | — | mean success rate | 97.19 | authors |
-| AMP1 (Opus 5.5) | — | success rate | 84.1 | authors |
-| RoboIntervene-Base Monitor | intervention judgment (held-out test) | F1 | 81.9 | authors |
-| GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
-| ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
-
 #### DROID  ·  _226 results_
 
 | Model (training data) | Task | Metric | Value | Source |
@@ -417,7 +417,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
 | MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
 
-#### Real-world  ·  _216 results_
+#### Real-world  ·  _219 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -432,7 +432,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | InSight _(50 human pick-and-place demonstrations + 20 successful pour primitives)_ | pour beans into bowl | success rate | 96.0 | authors |
 | π0.5 _(LIBERO)_ | nominal conditions | success rate | 95.6 | authors |
 
-#### Push-T  ·  _207 results_
+#### Push-T  ·  _210 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -462,7 +462,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | QPILOTS-U _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 89.0 | authors |
 | GradPlan _(OGBench play data)_ | cube-single | success rate | 88.9 | authors |
 
-#### TwoRoom  ·  _170 results_
+#### TwoRoom  ·  _172 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -538,6 +538,7 @@ _Not scored; surfaced for techniques transferable to WAM._
 - **[Zhen-Yu Wu](https://www.semanticscholar.org/author/2257436035)** (3 papers) — Research on world-action models for robotic manipulation, focusing on disentangled video generation for efficient world modeling, closed-loop policy improvement from deployment rollouts, and real-robot reinforcement learning via world-model simulation.
 
 ## 📰 Embodied / Physical-AI News
+- [Is your organization ready for robots?](https://www.therobotreport.com/is-your-organization-ready-for-robots/) — _The Robot Report_
 - [Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI](https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/) — _The Robot Report_
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — _Hugging Face - Blog_
 - [10 robotics funding deals worth more than $1B in 2026](https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/) — _The Robot Report_
@@ -552,7 +553,6 @@ _Not scored; surfaced for techniques transferable to WAM._
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — _Hugging Face - Blog_
 - [The 2026 robotics year in review](https://www.therobotreport.com/the-2026-robotics-year-in-review/) — _The Robot Report_
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — _Hugging Face - Blog_
-- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) — _Hugging Face - Blog_
 
 ---
 _Generated by [Awesome-Embodied&MM](https://github.com/wzii/Awesome_Embodied_MM)._
