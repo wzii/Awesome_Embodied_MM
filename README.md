@@ -4,8 +4,8 @@
 > (VLA) models, action-conditioned video/world generation, robot foundation models, and
 > embodied/physical AI. Auto-generated; do not edit by hand.
 
-**Last updated:** 2027-01-01 · **Tracked:** 3521 core · 2500 adjacent ·
-900 news · **57333** benchmark rows across **24185** model
+**Last updated:** 2027-01-02 · **Tracked:** 3521 core · 2500 adjacent ·
+900 news · **57911** benchmark rows across **24387** model
 variants · **30** authors
 
 > Scoring: two layers — general (novelty/soundness/impact) + WAM-specific. Top-4 WAM metrics
@@ -87,7 +87,7 @@ Numbers are as reported; `authors` = self-reported, `3rd-party` = quoted compari
 _Model identity = (model, training data); same name on different data is a distinct row. `authors` = self-reported, `3rd-party` = quoted. Higher is better for success-rate-style metrics._
 
 
-#### LIBERO  ·  _7652 results_
+#### LIBERO  ·  _7776 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -102,7 +102,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | VLA-0 _(LIBERO-10)_ | — | median end-to-end latency | 6300.0 | authors |
 | ECoT | — | inference latency | 6070.0 | 3rd-party |
 
-#### CALVIN  ·  _308 results_
+#### CALVIN  ·  _309 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -117,7 +117,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | SAPS (Cosine) _(CALVIN)_ | long-horizon chains (5 subtasks) | subtask success rate (ST-SR) | 94.85 | authors |
 | VLM4VLA + Ours _(CALVIN ABC)_ | — | success rate (1 task) | 94.4 | authors |
 
-#### RoboTwin  ·  _1999 results_
+#### RoboTwin  ·  _2045 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -132,7 +132,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | Motus (Native) | — | GPU inference time per replan | 1455.69 | authors |
 | REACT | — | mean jerk norm | 1219.0 | authors |
 
-#### SimplerEnv  ·  _492 results_
+#### SimplerEnv  ·  _500 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -144,8 +144,8 @@ _Model identity = (model, training data); same name on different data is a disti
 | actuation-slack refresh | pick-coke | serve latency p50 | 100.0 | authors |
 | ForeAct _(SimplerEnv-Bridge)_ | Eggplant in Basket | success rate | 100.0 | authors |
 | AAPT _(HouseCat6D, GraspNet-1Billion (500K examples))_ | Eggplant | success rate | 100.0 | authors |
+| HorizonPrune _(DB-OFT)_ | Put Eggplant in Yellow Basket | success rate | 98.3 | authors |
 | H-VLA _(FractalData (fine-tuned))_ | Google Robot (VM), Drawer+Apple | success rate | 98.0 | authors |
-| OpenVLA-7b | Pick up | failure rate (FR) | 97.5 | authors |
 
 #### RLBench  ·  _132 results_
 
@@ -162,7 +162,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | BridgeVLA _(RLBench)_ | — | average success rate | 88.2 | 3rd-party |
 | LaST0.5 _(14k hours of heterogeneous robotic data)_ | — | success rate | 88.0 | authors |
 
-#### Meta-World  ·  _343 results_
+#### Meta-World  ·  _347 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -192,7 +192,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | anytime success rate | 98.68 | authors |
 | FlowMPC _(expert trajectories from SAC policy on PickCube-v1)_ | PickCube-v1 | end success rate | 97.44 | authors |
 
-#### RoboCasa  ·  _962 results_
+#### RoboCasa  ·  _991 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -312,7 +312,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | OpenDriveVLA _(nuScenes)_ | open-loop planning | End-to-End Latency (ms) | 1640.0 | 3rd-party |
 | OpenDriveVLA _(nuScenes)_ | open-loop planning | Decoding Latency (ms) | 1194.0 | 3rd-party |
 
-#### PushT  ·  _380 results_
+#### PushT  ·  _390 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -372,6 +372,21 @@ _Model identity = (model, training data); same name on different data is a disti
 | GPT-as-Policy | — | mean success rate | 80.0 | 3rd-party |
 | ProgressFlip _(expert demonstrations + human intervention data)_ | stack bowls | success rate | 80.0 | authors |
 
+#### DROID  ·  _232 results_
+
+| Model (training data) | Task | Metric | Value | Source |
+|-----------------------|------|--------|------:|:------:|
+| DreamZero | — | Bradley-Terry Elo | 1580.0 | authors |
+| π0.5 | — | Bradley-Terry Elo | 1539.0 | authors |
+| GR00T N1.7 | — | Bradley-Terry Elo | 1500.0 | authors |
+| MolmoAct2 | — | Bradley-Terry Elo | 1456.0 | authors |
+| GR00T N1.6 | — | Bradley-Terry Elo | 1453.0 | authors |
+| Wan2.2 TI2V 5B _(DROID 700-sample pick-and-place subset)_ | — | inference time | 400.0 | 3rd-party |
+| π0-FAST _(DROID (zero-shot))_ | average across three tasks (successful trajectories only) | action steps length | 269.0 | 3rd-party |
+| MiniWorld-3B _(DROID)_ | — | Trajectory Accuracy improvement | 249.0 | authors |
+| MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
+| MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
+
 #### RoboMME  ·  _230 results_
 
 | Model (training data) | Task | Metric | Value | Source |
@@ -402,20 +417,20 @@ _Model identity = (model, training data); same name on different data is a disti
 | Adaptive-WAM _(NAVSIM)_ | — | end-to-end planning latency | 170.0 | authors |
 | CoPhy _(NAVSIM v1+v2)_ | — | C | 100.0 | authors |
 
-#### DROID  ·  _226 results_
+#### OGBench  ·  _227 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
-| DreamZero | — | Bradley-Terry Elo | 1580.0 | authors |
-| π0.5 | — | Bradley-Terry Elo | 1539.0 | authors |
-| GR00T N1.7 | — | Bradley-Terry Elo | 1500.0 | authors |
-| MolmoAct2 | — | Bradley-Terry Elo | 1456.0 | authors |
-| GR00T N1.6 | — | Bradley-Terry Elo | 1453.0 | authors |
-| Wan2.2 TI2V 5B _(DROID 700-sample pick-and-place subset)_ | — | inference time | 400.0 | 3rd-party |
-| π0-FAST _(DROID (zero-shot))_ | average across three tasks (successful trajectories only) | action steps length | 269.0 | 3rd-party |
-| MiniWorld-3B _(DROID)_ | — | Trajectory Accuracy improvement | 249.0 | authors |
-| MiniWorld-3B _(DROID)_ | — | Depth Accuracy improvement | 238.0 | authors |
-| MiniWorld-3B _(DROID)_ | — | LPIPS improvement | 216.0 | authors |
+| Te-LAWM _(OGBench datasets)_ | pointmaze-medium-navigate-v0 | success rate | 99.0 | authors |
+| IQL _(OGBench datasets)_ | cube-single-noisy-v0 | success rate | 99.0 | 3rd-party |
+| CoFi | PointMaze-Giant | success rate | 96.0 | authors |
+| MAC-v2 _(various)_ | visual-puzzle-3x3 | success rate | 95.0 | authors |
+| ProWorld _(OGBench)_ | PushT | success rate | 94.0 | authors |
+| CGSE, re-anchoring _(OGBench play data)_ | cube-single | success rate | 91.2 | authors |
+| CGSE, chaining _(OGBench play data)_ | cube-single | success rate | 90.9 | authors |
+| CGSE _(OGBench play data)_ | cube-single | success rate | 90.7 | authors |
+| QPILOTS-M _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 90.0 | authors |
+| No world model _(OGBench play data)_ | cube-single | success rate | 89.3 | authors |
 
 #### Real-world  ·  _219 results_
 
@@ -432,7 +447,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | InSight _(50 human pick-and-place demonstrations + 20 successful pour primitives)_ | pour beans into bowl | success rate | 96.0 | authors |
 | π0.5 _(LIBERO)_ | nominal conditions | success rate | 95.6 | authors |
 
-#### Push-T  ·  _210 results_
+#### Push-T  ·  _213 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|
@@ -447,22 +462,7 @@ _Model identity = (model, training data); same name on different data is a disti
 | LeWM _(public LeWM datasets (Push-T, OGBench-Cube, Reacher, Two-Room))_ | — | success rate | 96.0 | authors |
 | F-JEPA | — | success rate | 96.0 | authors |
 
-#### OGBench  ·  _182 results_
-
-| Model (training data) | Task | Metric | Value | Source |
-|-----------------------|------|--------|------:|:------:|
-| CoFi | PointMaze-Giant | success rate | 96.0 | authors |
-| MAC-v2 _(various)_ | visual-puzzle-3x3 | success rate | 95.0 | authors |
-| ProWorld _(OGBench)_ | PushT | success rate | 94.0 | authors |
-| CGSE, re-anchoring _(OGBench play data)_ | cube-single | success rate | 91.2 | authors |
-| CGSE, chaining _(OGBench play data)_ | cube-single | success rate | 90.9 | authors |
-| CGSE _(OGBench play data)_ | cube-single | success rate | 90.7 | authors |
-| QPILOTS-M _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 90.0 | authors |
-| No world model _(OGBench play data)_ | cube-single | success rate | 89.3 | authors |
-| QPILOTS-U _(OGBench dataset)_ | all 50 tasks | aggregate success rate (offline → online) | 89.0 | authors |
-| GradPlan _(OGBench play data)_ | cube-single | success rate | 88.9 | authors |
-
-#### TwoRoom  ·  _172 results_
+#### TwoRoom  ·  _176 results_
 
 | Model (training data) | Task | Metric | Value | Source |
 |-----------------------|------|--------|------:|:------:|

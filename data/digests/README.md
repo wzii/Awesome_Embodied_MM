@@ -3,6 +3,7 @@
 Daily issues (newest first). Each links that day's new papers & news.
 
 - ⭐ [Issue 0 — Inaugural backlog](issue-00.md)
+- [2027-01-02](2027-01-02.md)
 - [2027-01-01](2027-01-01.md)
 - [2026-12-31](2026-12-31.md)
 - [2026-12-30](2026-12-30.md)
